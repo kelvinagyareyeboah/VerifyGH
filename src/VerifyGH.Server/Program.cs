@@ -4,7 +4,7 @@ d.rd.RequiredLength = 6;
 // 4. JWT Authentication & Token Validation
 var jwtSettings = builder.Configuration.GetSection("J
 var secretKey = jwtSettings["Secret"] ?? "VerifyGH_De
-builder.Services.AddAuthentication
+builder
 {
     options.DefaultAuthenticateScheme = JwtBearerDefaults.Authens
     
