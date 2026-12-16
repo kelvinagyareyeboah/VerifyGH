@@ -1,5 +1,5 @@
 
-var isSqlite = connectionString.Contains(".db", StringComparison.Ordin
+vate = connectionString.Contains(".db", StringComparison.Ordin
                || string.Equiguration["DatabaseProvider"],
     {
         options.UseSqlite(connectionString);
