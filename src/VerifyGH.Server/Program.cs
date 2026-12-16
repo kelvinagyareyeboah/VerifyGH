@@ -1,6 +1,4 @@
-d.
-    options.Password.RequireNonAlphanumeric = false;
-    options.Password.RequiredLength = 6;
+d.rd.RequiredLength = 6;
     options.Us = true;
     options.SignIn.RequireConfirmedAccount = false;
 })
