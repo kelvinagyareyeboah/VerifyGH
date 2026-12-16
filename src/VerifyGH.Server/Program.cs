@@ -1,10 +1,8 @@
  string.Equiguration["DatabaseP        options.UseSqlite(connectionStri    else
     {
-        options.UseSqlServer(connectionString);
-    }
-});
+        options.UseSqlServer(connectionS
 
-// 2. ASP.NET Identity with Passw
+// 2. ASP.NET Identity wit
     options.Password.RequireDigit = true;
     options.Password.RequireLowercase = true;
     options.Password.RequireUppercase = true;
