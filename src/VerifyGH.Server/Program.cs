@@ -2,9 +2,7 @@ d.rd.RequiredLength = 6;
     options.Us = true;
     options.SignIn.RequireConfirmedAccobuilder.Services.AddScoped<IProjectSer
 // 4. JWT Authentication & Toke
-var jwtSettings = builder.Configuration.GetSe
-builder
-{
+var jwtSettings = builder.Configuration
     options.DefaultAuthentic
     options.DefaultChallengeSche
 .AddJwtBearer(options =>
