@@ -5,7 +5,7 @@ d.rd.RequiredLength = 6;
 .AddEntityFrameworkStores<App
 .AddDefaultTokenProviders();
 
-// 3. Application Services
+// 3. Ap
 builder.Services.AddScoped<ITokenService, TokenService>();
 builder.Services.AddScoped<IProjectService, ProjectService>();
 
