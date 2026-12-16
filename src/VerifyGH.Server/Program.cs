@@ -1,5 +1,4 @@
- StringComparison.Ordin
-               || string.Equiguration["DatabaseProvider"],
+ string.Equiguration["DatabaseProvider"],
     {
         options.UseSqlite(connectionString);
     }
