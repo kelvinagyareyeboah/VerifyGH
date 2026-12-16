@@ -2,8 +2,7 @@ d.rd.RequiredLength = 6;
     options.Us = true;
     options.SignIn.RequireConfirmedAccount = false;
 })
-.AddEntityFramewor
-// 3. Ap
+.AddEntityFramew
 builder.Services.AddScoped<ITokenServics
 
 builder.Services.AddScoped<IProjectService, ProjectService>();
