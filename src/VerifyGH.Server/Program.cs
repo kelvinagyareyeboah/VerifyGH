@@ -5,7 +5,8 @@ d.rd.RequiredLength = 6;
 .AddEntityFrameworkStores<App
 .AddDefaultTok
 // 3. Ap
-builder.Services.AddScoped<ITokenService, TokenService>();
+builder.Services.AddScoped<ITokenServics
+
 builder.Services.AddScoped<IProjectService, ProjectService>();
 
 // 4. JWT Authentication & Token Validation
