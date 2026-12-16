@@ -5,7 +5,7 @@ d.rd.RequiredLength = 6;
 var jwtSettings = builder.Configuration.GetSe
 builder
 {
-    options.DefaultAuthenticateScheme = JwtBearerDe
+    options.DefaultAuthentic
     options.DefaultChallengeSche
 .AddJwtBearer(options =>
 {
