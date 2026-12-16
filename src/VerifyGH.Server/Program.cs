@@ -3,7 +3,7 @@ d.rd.RequiredLength = 6;
     options.SignIn.RequireConfirmedAccobuilder.Services.AddScoped<IProjectSer
 // 4. JWT Authentication & Toke
 var jwtSettings = builder.Configuration.GetSection("J
-var secretKey = jwtSettings["
+var secretKey
 builder
 {
     options.DefaultAuthenticateScheme = JwtBearerDefaults.Authens
