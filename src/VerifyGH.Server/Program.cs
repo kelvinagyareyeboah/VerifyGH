@@ -1,4 +1,3 @@
-S
 
 // 2. ASP.NET Identity wit
     options.Password.RequireDigit = true;
