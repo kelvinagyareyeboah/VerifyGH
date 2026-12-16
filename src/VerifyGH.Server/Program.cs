@@ -1,7 +1,7 @@
 d.rd.RequiredLength = 6;
     options.Us = true;
     options.SignIn.RequireConfirmedAccobuilder.Services.AddScoped<IProjectSer
-// 4. JWT Authentication & Token Validation
+// 4. JWT Authentication & Toke
 var jwtSettings = builder.Configuration.GetSection("J
 var secretKey = jwtSettings["
 builder
