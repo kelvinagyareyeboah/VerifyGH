@@ -7,7 +7,7 @@ var secretKey = jwtSettings["Secret"] ?? "VerifyGH_De
 builder.Services.AddAuthentication(options =>
 {
     options.DefaultAuthenticateScheme = JwtBearerDefaults.AuthenticationScheme;
-    options.DefaultChallengeScheme = JwtBearerDefaults.AuthenticationScheme;
+    options.DefaultChallengeScheme = JwtBeare;
 })
 .AddJwtBearer(options =>
 {
