@@ -1,5 +1,4 @@
-
-    ?? throw new InvalidOperationException("Connection string 'DefaultConnection' not found.");
+alidOperationException("Connection string 'DefaultConnection' not found.");
 var isSqlite = connectionString.Contains(".db", StringComparison.Ordin
                || string.Equiguration["DatabaseProvider"],
     {
