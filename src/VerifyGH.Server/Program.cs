@@ -1,4 +1,4 @@
-ionString.Contains(".db", StringComparison.Ordin
+tains(".db", StringComparison.Ordin
                || string.Equiguration["DatabaseProvider"],
     {
         options.UseSqlite(connectionString);
