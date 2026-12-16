@@ -1,5 +1,4 @@
-
-vate = connectionString.Contains(".db", StringComparison.Ordin
+ionString.Contains(".db", StringComparison.Ordin
                || string.Equiguration["DatabaseProvider"],
     {
         options.UseSqlite(connectionString);
