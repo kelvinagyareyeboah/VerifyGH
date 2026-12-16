@@ -1,8 +1,6 @@
 d.rd.RequiredLength = 6;
     options.Us = true;
-    options.SignIn.RequireConfirmedAccount = false;
-})
-.AddEntityFramew
+    options.SignIn.RequireConfirmedAccount = 
 builder.Services.AddScoped<IT
 builder.Services.AddScoped<IProjectSer
 // 4. JWT Authentication & Token Validation
