@@ -4,8 +4,7 @@ d.rd.RequiredLength = 6;
 })
 .AddEntityFramew
 builder.Services.AddScoped<IT
-builder.Services.AddScoped<IProjectService, Projec
-
+builder.Services.AddScoped<IProjectSer
 // 4. JWT Authentication & Token Validation
 var jwtSettings = builder.Configuration.GetSection("JwtSettings");
 var secretKey = jwtSettings["Secret"] ?? "VerifyGH_Default_Secret_Key_Fallback_32chars!";
