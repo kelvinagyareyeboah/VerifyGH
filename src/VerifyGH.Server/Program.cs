@@ -5,7 +5,7 @@ d.rd.RequiredLength = 6;
 .AddEntityFramew
 builder.Services.AddScoped<ITokenServics
 
-builder.Services.AddScoped<IProjectService, ProjectService>();
+builder.Services.AddScoped<IProjectService, Projec
 
 // 4. JWT Authentication & Token Validation
 var jwtSettings = builder.Configuration.GetSection("JwtSettings");
