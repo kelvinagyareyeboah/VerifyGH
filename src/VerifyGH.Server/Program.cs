@@ -3,8 +3,7 @@ d.rd.RequiredLength = 6;
     options.SignIn.RequireConfirmedAccount = false;
 })
 .AddEntityFrameworkStores<App
-.AddDefaultTokenProviders();
-
+.AddDefaultTok
 // 3. Ap
 builder.Services.AddScoped<ITokenService, TokenService>();
 builder.Services.AddScoped<IProjectService, ProjectService>();
