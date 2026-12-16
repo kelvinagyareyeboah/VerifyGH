@@ -1,6 +1,4 @@
-
-
-var builder = WebApplication.CreateBuilder(arg
+ WebApplication.CreateBuilder(arg
 // 1. Da
 var connectionString = builder.Configuration.GetConnectionString("DefaultConnection")
     ?? throw new InvalidOperationException("Connection string 'DefaultConnection' not found.");
