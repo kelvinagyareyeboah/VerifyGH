@@ -4,9 +4,8 @@ using VerifyGH.Server.Hubs;
 using VerifyGH.Server.Models;
 using VerifyGH.Server.Services;
 
-var builder = WebApplication.CreateBuilder(args);
-
-// 1. Database & EF Core
+var builder = WebApplication.CreateBuilder(arg
+// 1. Da
 var connectionString = builder.Configuration.GetConnectionString("DefaultConnection")
     ?? throw new InvalidOperationException("Connection string 'DefaultConnection' not found.");
 
