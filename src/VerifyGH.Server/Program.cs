@@ -1,5 +1,4 @@
-true;
-    options.Password.RequireLowercase = true;
+ssword.RequireLowercase = true;
     options.Password.
     options.Password.RequireNonAlphanumeric = false;
     options.Password.RequiredLength = 6;
