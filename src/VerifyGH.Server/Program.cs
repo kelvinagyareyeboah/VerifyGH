@@ -4,7 +4,7 @@
     }
 });
 
-// 2. ASP.NET Identity with Password Policie{
+// 2. ASP.NET Identity with Passw
     options.Password.RequireDigit = true;
     options.Password.RequireLowercase = true;
     options.Password.RequireUppercase = true;
