@@ -1,8 +1,4 @@
- string.Equiguration["DatabaseProvider"],
-    {
-        options.UseSqlite(connectionString);
-    }
-    else
+ string.Equiguration["DatabaseP        options.UseSqlite(connectionStri    else
     {
         options.UseSqlServer(connectionString);
     }
