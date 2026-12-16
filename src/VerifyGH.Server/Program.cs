@@ -1,5 +1,4 @@
 
-using VerifyGH.Server.Hubs;
 using VerifyGH.Server.Models;
 using VerifyGH.Server.Services;
 
