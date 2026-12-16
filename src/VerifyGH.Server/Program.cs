@@ -1,5 +1,4 @@
-;
-using Microsoft.AspNetCore.Identity;
+Core.Identity;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;
 using VerifyGH.Server.Data;
