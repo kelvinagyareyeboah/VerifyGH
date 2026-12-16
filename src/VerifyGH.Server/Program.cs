@@ -4,9 +4,7 @@
     }
 });
 
-// 2. ASP.NET Identity with Password Policies
-builder.Services.AddIdentity<ApplicationUser, IdentityRole>(options =>
-{
+// 2. ASP.NET Identity with Password Policie{
     options.Password.RequireDigit = true;
     options.Password.RequireLowercase = true;
     options.Password.RequireUppercase = true;
