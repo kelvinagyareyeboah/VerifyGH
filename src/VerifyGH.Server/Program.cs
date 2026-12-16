@@ -1,4 +1,4 @@
-eption("Connection string 'DefaultConnectio
+tion string 'DefaultConnectio
 var isSqlite = connectionString.Contains(".db", StringComparison.Ordin
                || string.Equiguration["DatabaseProvider"],
     {
