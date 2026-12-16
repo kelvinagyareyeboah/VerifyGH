@@ -3,8 +3,7 @@
 var connectionString = builder.Configuration.GetConnectionString("DefaultConnection")
     ?? throw new InvalidOperationException("Connection string 'DefaultConnection' not found.");
 var isSqlite = connectionString.Contains(".db", StringComparison.Ordin
-               || string.Equals(builder.Configuration["DatabaseProvider"], "Sqlite", StringComparison.OrdinalIgnoreCase);
-
+               || string.Equals(builder.Configuration["DatabaseProvider"], "Sqlite", StringComparison.Ord
 builder.Services.AddDbContext<ApplicationDbContext>(options =>
 {
     if (isSqlite)
