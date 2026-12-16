@@ -1,4 +1,4 @@
-ring = builder.Configuration.GetConnectionString("DefaultConnection")
+der.Configuration.GetConnectionString("DefaultConnection")
     ?? throw new InvalidOperationException("Connection string 'DefaultConnection' not found.");
 var isSqlite = connectionString.Contains(".db", StringComparison.Ordin
                || string.Equals(builder.Configuration["DatabaseProvider"],
