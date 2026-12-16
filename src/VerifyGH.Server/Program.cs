@@ -6,7 +6,8 @@ var jwtSettings = builder.Configuration.GetSection("J
 var secretKey = jwtSettings["Secret"] ?? "VerifyGH_De
 builder.Services.AddAuthentication
 {
-    options.DefaultAuthenticateScheme = JwtBearerDefaults.AuthenticationScheme;
+    options.DefaultAuthenticateScheme = JwtBearerDefaults.Authens
+    
     options.DefaultChallengeScheme = JwtBeare;
 })
 .AddJwtBearer(options =>
