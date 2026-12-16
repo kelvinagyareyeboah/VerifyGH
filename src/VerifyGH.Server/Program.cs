@@ -1,4 +1,4 @@
-alidOperationException("Connection string 'DefaultConnectio
+eption("Connection string 'DefaultConnectio
 var isSqlite = connectionString.Contains(".db", StringComparison.Ordin
                || string.Equiguration["DatabaseProvider"],
     {
