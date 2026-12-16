@@ -3,7 +3,7 @@ d.rd.RequiredLength = 6;
     options.SignIn.RequireConfirmedAccobuilder.Services.AddScoped<IProjectSer
 // 4. JWT Authentication & Token Validation
 var jwtSettings = builder.Configuration.GetSection("J
-var secretKey = jwtSettings["Secret"] ?? "VerifyGH_De
+var secretKey = jwtSettings["
 builder
 {
     options.DefaultAuthenticateScheme = JwtBearerDefaults.Authens
