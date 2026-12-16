@@ -1,5 +1,4 @@
-
-// 2. ASP.NET Identity wit
+it
     options.Password.RequireDigit = true;
     options.Password.RequireLowercase = true;
     options.Password.
