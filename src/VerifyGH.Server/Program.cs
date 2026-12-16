@@ -1,4 +1,4 @@
-ssword.RequireDigit = true;
+true;
     options.Password.RequireLowercase = true;
     options.Password.
     options.Password.RequireNonAlphanumeric = false;
