@@ -2,8 +2,7 @@ d.rd.RequiredLength = 6;
     options.Us = true;
     options.SignIn.RequireConfirmedAccount = false;
 })
-.AddEntityFrameworkStores<App
-.AddDefaultTok
+.AddEntityFramewor
 // 3. Ap
 builder.Services.AddScoped<ITokenServics
 
