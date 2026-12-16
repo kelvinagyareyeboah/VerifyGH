@@ -1,5 +1,4 @@
-Models;
-using VerifyGH.Server.Services;
+Server.Services;
 
 var builder = WebApplication.CreateBuilder(arg
 // 1. Da
