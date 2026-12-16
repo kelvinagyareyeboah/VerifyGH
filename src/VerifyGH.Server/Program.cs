@@ -8,8 +8,7 @@ builder
 {
     options.DefaultAuthenticateScheme = JwtBearerDefaults.Authens
     
-    options.DefaultChallengeScheme = JwtBeare;
-})
+    options.DefaultChallengeSche
 .AddJwtBearer(options =>
 {
     options.RequireHttpsMetadata = false;
