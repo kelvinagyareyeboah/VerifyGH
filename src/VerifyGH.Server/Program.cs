@@ -4,7 +4,7 @@ d.
     options.Us = true;
     options.SignIn.RequireConfirmedAccount = false;
 })
-.AddEntityFrameworkStores<ApplicationDbContext>()
+.AddEntityFrameworkStores<App
 .AddDefaultTokenProviders();
 
 // 3. Application Services
