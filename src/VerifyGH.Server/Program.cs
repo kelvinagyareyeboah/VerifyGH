@@ -1,8 +1,6 @@
 d.rd.RequiredLength = 6;
     options.Us = true;
-    options.SignIn.RequireConfirmedAccount = 
-builder.Services.AddScoped<IT
-builder.Services.AddScoped<IProjectSer
+    options.SignIn.RequireConfirmedAccobuilder.Services.AddScoped<IProjectSer
 // 4. JWT Authentication & Token Validation
 var jwtSettings = builder.Configuration.GetSection("JwtSettings");
 var secretKey = jwtSettings["Secret"] ?? "VerifyGH_De
