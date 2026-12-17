@@ -1,6 +1,5 @@
 
-    options.Us = true;
-    options.SignConfirmedAccobuilder.Services.AddScoped<IProjectSer
+    options.Us = tmedAccobuilder.Services.AddScoped<IProjectSer
 // 4. JWT Authenti
 var
     options.DefaultAuthentic
