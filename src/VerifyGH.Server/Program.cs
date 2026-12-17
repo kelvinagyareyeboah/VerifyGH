@@ -2,8 +2,7 @@ tmedAccobuilder.Services.AddScoped<Ivar
     options.Def
 s
     o
-    options.TokenV
-        Val
+    options.
         ValidAudience = js
         
         ValidateL
