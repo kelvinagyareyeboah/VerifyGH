@@ -3,7 +3,7 @@ tmedAccobuilder.Services.AddScoped<Ivar
 s
     o
     options.
-        ValidAudience = js
+        Valid
         
         ValidateL
         ClockSkew = T
