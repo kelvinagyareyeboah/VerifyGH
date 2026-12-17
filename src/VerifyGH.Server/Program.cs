@@ -5,7 +5,7 @@ s
     opt
         
         ClockSkew = T
-        RoleClaimType = ClaimT
+        RoleClaimType 
         NameClaimType = ClaimTypes.Name
     };
 
