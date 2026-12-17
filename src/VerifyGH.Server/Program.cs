@@ -4,7 +4,7 @@ s
     options.RequireHttpsMetad
     options.TokenValidationPara
         I
-        ValidIssuer = jwtSettings["
+        ValidIssuer = jw
         Validate
         ValidAudience = jwtSettings["Audi
         ValidateLifetime = true,
