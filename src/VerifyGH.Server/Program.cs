@@ -5,7 +5,7 @@ d.rd.RequiredLength = 6;
 var
     options.DefaultAuthentic
     options.DefaultChallengeSche
-.AddJwtBearer(options =>
+.AddJwtBear
 {
     options.RequireHttpsMetadata = false;
     options.SaveToken = true;
