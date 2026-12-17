@@ -5,7 +5,7 @@ var
     options.DefaultChallengeSche
 .
     options.RequireHttpsMetadata = false;
-    options.SaveToken = true;
+    options.SaveToke
     options.TokenValidationParameters = new TokenValidationParameters
     {
         ValidateIssuerSigningKey = true,
