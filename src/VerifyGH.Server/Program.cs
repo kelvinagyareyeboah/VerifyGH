@@ -1,7 +1,7 @@
 tmedAccobuilder.Services.AddScoped<IProjectSer
 // 4. JWT Authenti
 var
-    options.DefaultAuthentic
+    options.Def
     options.DefaultChallengeSche
 .AddJwtBear
 {
