@@ -2,8 +2,7 @@ tmedAccobuilder.Services.AddScoped<Ivar
     options.Def
 s
     options.RequireHttpsMetad
-    options.TokenValidationPara
-        I
+    options.TokenV
         Val
         ValidAudience = jwtSettings["Audi
         ValidateL
