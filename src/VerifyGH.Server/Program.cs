@@ -4,7 +4,7 @@ tmedAccobuilder.Services.AddScoped<Ivar
     options.RequireHttpsMetad;
     options.SaveToke
     options.TokenValidationPara
-        IssuerSigningKey = new Sym
+        IssuerSign
         ValidIssuer = jwtSettings["Issuer"] ?? "VerifyGHServer",
         ValidateAudience = true,
         ValidAudience = jwtSettings["Audience"] ?? "VerifyGHClient",
