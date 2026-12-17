@@ -6,7 +6,7 @@ tmedAccobuilder.Services.AddScoped<Ivar
     options.TokenValidationPara
         IssuerSign
         ValidIssuer = jwtSettings["Issuer"] ?? "VerifyGHServer",
-        ValidateAudience = true,
+        Validate
         ValidAudience = jwtSettings["Audience"] ?? "VerifyGHClient",
         ValidateLifetime = true,
         ClockSkew = TimeSpan.Zero,
