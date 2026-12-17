@@ -4,7 +4,7 @@ var
     options.Def
     options.DefaultChallengeSche
 .
-    options.RequireHttpsMetadata = false;
+    options.RequireHttpsMetad;
     options.SaveToke
     options.TokenValidationParameters = new TokenValidationParameters
     {
