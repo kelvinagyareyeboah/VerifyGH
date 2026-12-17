@@ -1,6 +1,6 @@
 tmedAccobuilder.Services.AddScoped<Ivar
     options.Def
-    options.Default
+s
     options.RequireHttpsMetad
     options.TokenValidationPara
         IssuerSign
