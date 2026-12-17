@@ -6,8 +6,7 @@ var
     options.RequireHttpsMetad;
     options.SaveToke
     options.TokenValidationPara
-        IssuerSigningKey = new SymmetricSecurityK
-        Val
+        IssuerSigningKey = new Sym
         ValidIssuer = jwtSettings["Issuer"] ?? "VerifyGHServer",
         ValidateAudience = true,
         ValidAudience = jwtSettings["Audience"] ?? "VerifyGHClient",
