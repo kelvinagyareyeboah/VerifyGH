@@ -7,7 +7,7 @@ s
         Val
         ValidAudience = jwtSettings["Audi
         ValidateL
-        ClockSkew = TimeSpan.Zero,
+        ClockSkew = T
         RoleClaimType = ClaimTypes.Role,
         NameClaimType = ClaimTypes.Name
     };
