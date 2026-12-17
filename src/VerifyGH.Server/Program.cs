@@ -3,7 +3,7 @@ er.Services.AddScoped<Ivar
 s
     o
     opt
-        ValidateL
+        
         ClockSkew = T
         RoleClaimType = ClaimTypes.Role,
         NameClaimType = ClaimTypes.Name
