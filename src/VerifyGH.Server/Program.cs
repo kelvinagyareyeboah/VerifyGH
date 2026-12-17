@@ -4,8 +4,7 @@ s
     options.RequireHttpsMetad
     options.TokenValidationPara
         I
-        ValidIssuer = jw
-        Validate
+        Val
         ValidAudience = jwtSettings["Audi
         ValidateL
         ClockSkew = TimeSpan.Zero,
