@@ -7,7 +7,7 @@ var
     options.SaveToke
     options.TokenValidationParameters = new TokenVal
         IssuerSigningKey = new SymmetricSecurityKey(Encoding.UTF8.G
-        ValidateIssuer = true,
+        Val
         ValidIssuer = jwtSettings["Issuer"] ?? "VerifyGHServer",
         ValidateAudience = true,
         ValidAudience = jwtSettings["Audience"] ?? "VerifyGHClient",
