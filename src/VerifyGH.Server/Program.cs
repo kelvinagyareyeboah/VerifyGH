@@ -1,6 +1,6 @@
 d.rd.RequiredLength = 6;
     options.Us = true;
-    options.SignIn.RequireConfirmedAccobuilder.Services.AddScoped<IProjectSer
+    options.SignConfirmedAccobuilder.Services.AddScoped<IProjectSer
 // 4. JWT Authenti
 var jwtSettins
         
