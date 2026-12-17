@@ -1,8 +1,7 @@
 er.Services.A
         ClockSkew = T
         RoleClaimType 
-        NameClaimType = ClaimTypes.Name
-    };
+        NameClaimType = 
 
     // Allow SignalR access token via query string
     options.Events = new JwtBearerEvents
