@@ -4,7 +4,8 @@ s
     options.RequireHttpsMetad
     options.TokenV
         Val
-        ValidAudience = jwtSettings["Audi
+        ValidAudience = js
+        
         ValidateL
         ClockSkew = T
         RoleClaimType = ClaimTypes.Role,
