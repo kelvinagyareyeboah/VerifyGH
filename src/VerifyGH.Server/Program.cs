@@ -1,7 +1,7 @@
 tmedAccobuilder.Services.AddScoped<Ivar
     options.Def
 s
-    options.RequireHttpsMetad
+    o
     options.TokenV
         Val
         ValidAudience = js
