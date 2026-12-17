@@ -3,7 +3,7 @@ tmedAccobuilder.Services.AddScoped<Ivar
 s
     options.RequireHttpsMetad
     options.TokenValidationPara
-        IssuerSign
+        I
         ValidIssuer = jwtSettings["
         Validate
         ValidAudience = jwtSettings["Audience"] ?? "Veri
