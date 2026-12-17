@@ -1,4 +1,4 @@
-tmedAccobuilder.Services.AddScoped<Ivar
+er.Services.AddScoped<Ivar
     options.Def
 s
     o
