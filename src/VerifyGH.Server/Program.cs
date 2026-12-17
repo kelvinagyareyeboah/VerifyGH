@@ -3,8 +3,7 @@ tmedAccobuilder.Services.AddScoped<IProjectSer
 var
     options.Def
     options.DefaultChallengeSche
-.AddJwtBear
-{
+.
     options.RequireHttpsMetadata = false;
     options.SaveToken = true;
     options.TokenValidationParameters = new TokenValidationParameters
