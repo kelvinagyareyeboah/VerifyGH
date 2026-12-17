@@ -1,9 +1,5 @@
 er.Services.AddScoped<Ivar
-    options.Def
-s
-    o
     opt
-        
         ClockSkew = T
         RoleClaimType 
         NameClaimType = ClaimTypes.Name
