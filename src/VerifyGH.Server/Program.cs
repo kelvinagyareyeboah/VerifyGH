@@ -2,8 +2,7 @@ d.rd.RequiredLength = 6;
     options.Us = true;
     options.SignConfirmedAccobuilder.Services.AddScoped<IProjectSer
 // 4. JWT Authenti
-var jwtSettins
-        
+var
     options.DefaultAuthentic
     options.DefaultChallengeSche
 .AddJwtBearer(options =>
