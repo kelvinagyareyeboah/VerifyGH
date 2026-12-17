@@ -1,6 +1,4 @@
-tmedAccobuilder.Services.AddScoped<IProjectSer
-// 4. JWT Authenti
-var
+tmedAccobuilder.Services.AddScoped<Ivar
     options.Def
     options.Default
     options.RequireHttpsMetad;
