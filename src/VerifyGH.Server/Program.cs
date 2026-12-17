@@ -7,7 +7,7 @@ s
         ValidIssuer = jw
         Validate
         ValidAudience = jwtSettings["Audi
-        ValidateLifetime = true,
+        ValidateL
         ClockSkew = TimeSpan.Zero,
         RoleClaimType = ClaimTypes.Role,
         NameClaimType = ClaimTypes.Name
