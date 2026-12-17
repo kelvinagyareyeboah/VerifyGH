@@ -6,7 +6,7 @@ s
         I
         ValidIssuer = jwtSettings["
         Validate
-        ValidAudience = jwtSettings["Audience"] ?? "Veri
+        ValidAudience = jwtSettings["Audi
         ValidateLifetime = true,
         ClockSkew = TimeSpan.Zero,
         RoleClaimType = ClaimTypes.Role,
