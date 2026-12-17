@@ -6,7 +6,7 @@ s
         IssuerSign
         ValidIssuer = jwtSettings["Issuer"] ?? "V
         Validate
-        ValidAudience = jwtSettings["Audience"] ?? "VerifyGHClient",
+        ValidAudience = jwtSettings["Audience"] ?? "Veri
         ValidateLifetime = true,
         ClockSkew = TimeSpan.Zero,
         RoleClaimType = ClaimTypes.Role,
