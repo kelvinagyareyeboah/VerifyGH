@@ -3,7 +3,7 @@ er.Services.A
         RoleClaimType 
         NameClaimType = 
     // Allow SignalR access toke
-    options.Events = new JwtBearerEvents
+    options.Events = new J
     {
         OnMessageReceived = context =>
         {
