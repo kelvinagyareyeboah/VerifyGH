@@ -2,8 +2,7 @@ tmedAccobuilder.Services.AddScoped<IProjectSer
 // 4. JWT Authenti
 var
     options.Def
-    options.DefaultChallengeSche
-.
+    options.Default
     options.RequireHttpsMetad;
     options.SaveToke
     options.TokenValidationParameters = new TokenValidationParameters
