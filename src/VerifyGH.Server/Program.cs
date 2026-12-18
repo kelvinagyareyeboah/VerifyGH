@@ -3,8 +3,7 @@ text.Request.Query["access_token"];
             if (!string.IsNullOrEmpty(accessToke
 builder.
 // 7. OpenAPI / Swagger
-builder.Services.AddOpenApi();
-
+builder.Servic
 var app = builder.Build();
 
 // Seed Identity Roles (Student, Lecturer, Employer, Admin) and default admin
