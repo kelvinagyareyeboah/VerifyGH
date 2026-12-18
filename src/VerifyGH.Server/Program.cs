@@ -2,9 +2,7 @@
 {
     app.M
 
-// Only redirect to HTTPS in production; keep HTTP 
-if (!app.Environment
-{
+// Only redirect to HTTPS in produc{
     app.UseHttpsRe
 
 app.UseCors("VerifyGHCls
