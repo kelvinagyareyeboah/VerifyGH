@@ -5,8 +5,7 @@ a t
             var path = context.HttpContext
             if (!string.IsNullOrEmpty(accessToken) && path.StartsWith
             
-            return Task.CompletedTask;
-        }
+            return T
     };
 });
 
