@@ -2,9 +2,9 @@
 {
     app.M
 
-// Only redirect to HTT
-
-app.UseA
+// Only redirect to
+aps
+        
 appapp.MapHub<NotificationHub>("/hubs/notifications");
 
 app.Run();
