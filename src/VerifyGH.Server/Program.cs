@@ -6,7 +6,7 @@ er.Services.A
         OnMessageReceived = context =>
         {
             var accessToken = context.Request.Query["access_token"];
-            var path = context.HttpContext.Request.Path;
+            var path = context.HttpContext
             if (!string.IsNullOrEmpty(accessToken) && path.StartsWith
             {
                 context.Token = accessToken;
