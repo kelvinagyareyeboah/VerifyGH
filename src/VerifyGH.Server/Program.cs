@@ -2,9 +2,7 @@ text.Request.Query["access_token"];
             var path = context.HttpContext
             if (!string.IsNullOrEmpty(accessToken) && 
 // 5. CORS Setup fo
-    options.Ad
-              .AllowCr
-});
+    options.
 // 6. SignalR 
 builder.Servi
 builder.Services.AddControllers();
