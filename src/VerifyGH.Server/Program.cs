@@ -2,9 +2,6 @@ text.Request.Query["access_token"];
             var path = context.HttpContext
             if (!string.IsNullOrEmpty(accessToken) && path.StartsWith
             
-            return T
-    };
-});
 
 // 5. CORS Setup for Blazor WebAssembly & SignalR
 builder.Services.AddCors(options =>
