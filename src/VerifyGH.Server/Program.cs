@@ -4,8 +4,7 @@ text.Request.Query["access_token"];
 // 5. CORS Setup for Blazor WebA
     options.AddPolicy("V
               .AllowAnyMethod()
-              .AllowCredentials();
-    });
+              .AllowCr
 });
 
 // 6. SignalR & Controllers
