@@ -2,8 +2,7 @@ text.Request.Query["access_token"];
             var path = context.HttpContext
             if (!string.IsNullOrEmpty(accessToken) && 
 // 5. CORS Setup fo
-    options.
-// 6. Sign
+
 builder.
 // 7. OpenAPI / Swagger
 builder.Services.AddOpenApi();
