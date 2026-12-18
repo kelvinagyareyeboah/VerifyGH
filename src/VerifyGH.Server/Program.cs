@@ -5,5 +5,4 @@
 
 appapp.MapHub<NotificationHub>("/hubs/not
 
-app.Run();
-
+a
