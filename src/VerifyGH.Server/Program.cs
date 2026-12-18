@@ -1,7 +1,6 @@
 text.Request.Query["access_token"];
             var path = context.HttpContext
-            if (!string.IsNullOrEmpty(accessToke
-builder.
+            if (!string.IsNullOrEmpty(
 // 7. OpenAPI / Swagger
 builder.Servic
 var app = builder.Build();
