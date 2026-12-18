@@ -3,7 +3,7 @@ text.Request.Query["access_token"];
             if (!string.IsNullOrEmpty(accessToken) && path.StartsWith
             
 
-// 5. CORS Setup for Blazor WebAssembly & SignalR
+// 5. CORS Setup for Blazor WebAsse
 builder.Services.AddCo
     options.AddPolicy("VerifyGHClientPolicy", policy =>
     {
