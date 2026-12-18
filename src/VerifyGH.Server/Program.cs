@@ -7,7 +7,8 @@ if (!app.Environment
 {
     app.UseHttpsRe
 
-app.UseCors("VerifyGHClientPolicy");
+app.UseCors("VerifyGHCls
+            
 
 app.UseAuthentication();
 app.UseAuthorization();
