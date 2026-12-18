@@ -1,11 +1,7 @@
 
 catch
     var logger = app.Services.GetRequiredService<ILogger<Program>>();
-    logger.LogWarning(ex, "An error occurred while seeding Identity roles. Pleami applied.");
-}
-
-// Configure the HTTP request pipeline
-if (app.Environment.IsDevelopment())
+    logger.LogWarning(ex, "An error occurred while seeding Identity roles. Pleami appif (app.Environment.IsDevelopment())
 {
     app.M
 
