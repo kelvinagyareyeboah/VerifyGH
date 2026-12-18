@@ -6,7 +6,7 @@
             
 
 app.UseAuthentication();
-app.UseAuthorization();
+app.Us
 
 app.MapControllers();
 app.MapHub<NotificationHub>("/hubs/notifications");
