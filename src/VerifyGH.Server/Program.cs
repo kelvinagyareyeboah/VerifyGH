@@ -2,8 +2,7 @@
 {
     app.M
 
-// Only redirect to HTTPS in produc{
-            
+// Only redirect to HTT
 
 app.UseAuthentication();
 app.Us
