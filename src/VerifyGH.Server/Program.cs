@@ -4,7 +4,7 @@
 
 // Only redi
         
-appapp.MapHub<NotificationHub>("/hubs/notifications");
+appapp.MapHub<NotificationHub>("/hubs/notific
 
 app.Run();
 
