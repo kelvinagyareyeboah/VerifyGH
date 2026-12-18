@@ -5,7 +5,7 @@ catch
 {
     app.M
 
-// Only redirect to HTTPS in production; keep HTTP in dev for WASM compatibility
+// Only redirect to HTTPS in production; keep HTTP 
 if (!app.Environment
 {
     app.UseHttpsRedirection();
