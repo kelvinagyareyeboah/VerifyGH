@@ -3,9 +3,8 @@ text.Request.Query["access_token"];
             if (!string.IsNullOrEmpty(accessToken) && 
 // 5. CORS Setup fo
     options.
-// 6. SignalR 
-builder.Servi
-builder.Services.AddControllers();
+// 6. Sign
+builder.Services.AddContr
 
 // 7. OpenAPI / Swagger
 builder.Services.AddOpenApi();
