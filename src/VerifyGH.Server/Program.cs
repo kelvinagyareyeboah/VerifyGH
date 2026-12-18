@@ -2,7 +2,7 @@
             if (!string.IsNullOrEmpty(
 // 7. OpenAPI / Swagger
 builder.Servic
-var app = builder.Build
+var a
 // Seed Identity Roles (Student, Lecturer, Employer, Admi
 try
 {
