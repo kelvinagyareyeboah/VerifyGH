@@ -4,8 +4,7 @@ text.Request.Query["access_token"];
 // 5. CORS Setup fo
     options.
 // 6. Sign
-builder.Services.AddContr
-
+builder.
 // 7. OpenAPI / Swagger
 builder.Services.AddOpenApi();
 
