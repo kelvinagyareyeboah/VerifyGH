@@ -3,9 +3,8 @@
     app.M
 
 // Only redirect to HTTPS in produc{
-    app.UseHttpsRe
-
-app.UseCors("VerifyGHCls
+    app.UseHttp
+app
             
 
 app.UseAuthentication();
