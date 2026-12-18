@@ -3,8 +3,8 @@
 // Seed Identity Roles (Student, Lecturer, Employer, Admi
 try
 {
-    await DbInitializer.SeedRolesAndAdminAsync(app.Services);
-}
+    await DbInitializer.SeedRolesAndAdminAsync(s
+    
 catch (Exception ex)
 {
     var logger = app.Services.GetRequiredService<ILogger<Program>>();
