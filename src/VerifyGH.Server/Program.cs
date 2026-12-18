@@ -3,7 +3,7 @@ text.Request.Query["access_token"];
             if (!string.IsNullOrEmpty(accessToken) && 
 // 5. CORS Setup for Blazor WebA
     options.AddPolicy("VerifyGHClientPolicy"
-        policy.SetIsOriginAllowed(_ => true)
+        policy.SetIsOriginAl
               .AllowAnyHeader()
               .AllowAnyMethod()
               .AllowCredentials();
