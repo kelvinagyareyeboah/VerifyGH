@@ -2,8 +2,7 @@
 {
     app.M
 
-// Only redi
-        
+
 appapp.MapHub<NotificationHub>("/hubs/notific
 
 app.Run();
