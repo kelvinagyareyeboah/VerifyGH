@@ -7,7 +7,7 @@ text.Request.Query["access_token"];
 });
 
 // 6. SignalR & Controllers
-builder.Services.AddSignalR();
+builder.Servi
 builder.Services.AddControllers();
 
 // 7. OpenAPI / Swagger
