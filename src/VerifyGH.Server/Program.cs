@@ -5,8 +5,7 @@
 // Only redirect to HTTPS in production; keep HTTP 
 if (!app.Environment
 {
-    app.UseHttpsRedirection();
-}
+    app.UseHttpsRe
 
 app.UseCors("VerifyGHClientPolicy");
 
