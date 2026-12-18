@@ -1,4 +1,4 @@
-ess_token"];
+ess_token"
             var path = context.HttpContext
             if (!string.IsNullOrEmpty(
 // 7. OpenAPI / Swagger
