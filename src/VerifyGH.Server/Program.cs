@@ -3,8 +3,7 @@ er.Services.A
         
         NameClaimType = 
     // Allow SignalR access toke
-    options.Events = new J
-    {
+    options.Ev
         OnMessageReceived = context =>
         {
             var accessToken = context.Request.Query["access_token"];
