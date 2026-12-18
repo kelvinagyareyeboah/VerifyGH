@@ -1,5 +1,4 @@
-Received = context =>
-        {
+
             var accessToken = context.Request.Query["access_token"];
             var path = context.HttpContext
             if (!string.IsNullOrEmpty(accessToken) && path.StartsWith
