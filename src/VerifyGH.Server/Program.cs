@@ -5,8 +5,7 @@ text.Request.Query["access_token"];
     options.Ad
               .AllowCr
 });
-
-// 6. SignalR & Controllers
+// 6. SignalR 
 builder.Servi
 builder.Services.AddControllers();
 
