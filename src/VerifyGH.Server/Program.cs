@@ -3,9 +3,8 @@ text.Request.Query["access_token"];
             if (!string.IsNullOrEmpty(
 // 7. OpenAPI / Swagger
 builder.Servic
-var app = builder.Build();
-
-// Seed Identity Roles (Student, Lecturer, Employer, Admin) and default admin
+var app = builder.Build
+// Seed Identity Roles (Student, Lecturer, Employer, Admi
 try
 {
     await DbInitializer.SeedRolesAndAdminAsync(app.Services);
