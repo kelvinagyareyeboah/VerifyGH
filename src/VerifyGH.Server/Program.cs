@@ -1,6 +1,4 @@
 
-{
-    await DbInitializer.S
 catch
     var logger = app.Services.GetRequiredService<ILogger<Program>>();
     logger.LogWarning(ex, "An error occurred while seeding Identity roles. Pleami applied.");
