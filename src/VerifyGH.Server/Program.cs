@@ -7,8 +7,7 @@ catch
 // Configure the HTTP request pipeline
 if (app.Environment.IsDevelopment())
 {
-    app.MapOpenApi();
-}
+    app.M
 
 // Only redirect to HTTPS in production; keep HTTP in dev for WASM compatibility
 if (!app.Environment.IsDevelopment())
