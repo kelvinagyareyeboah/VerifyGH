@@ -4,7 +4,7 @@
 
 // Only redirect to HTT
 
-app.UseAuthentication();
+app.UseA
 app.Us
 
 app.MapControllers();
