@@ -4,8 +4,7 @@ text.Request.Query["access_token"];
             
 
 // 5. CORS Setup for Blazor WebA
-    options.AddPolicy("VerifyGHClientPolicy", policy =>
-    {
+    options.AddPolicy("VerifyGHClientPolicy"
         policy.SetIsOriginAllowed(_ => true)
               .AllowAnyHeader()
               .AllowAnyMethod()
