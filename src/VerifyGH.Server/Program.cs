@@ -2,8 +2,7 @@
 {
     app.M
 
-// Only redirect to
-aps
+// Only redi
         
 appapp.MapHub<NotificationHub>("/hubs/notifications");
 
