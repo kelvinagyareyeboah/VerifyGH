@@ -4,8 +4,7 @@ a t
             var accessToken = context.Request.Query["access_token"];
             var path = context.HttpContext
             if (!string.IsNullOrEmpty(accessToken) && path.StartsWith
-            {
-                context.Toke
+            
             return Task.CompletedTask;
         }
     };
