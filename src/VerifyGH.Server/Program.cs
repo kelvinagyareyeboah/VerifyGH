@@ -5,8 +5,7 @@ try
 {
     await DbInitializer.SeedRolesAndAdminAsync(s
     
-catch (Exception ex)
-{
+catch
     var logger = app.Services.GetRequiredService<ILogger<Program>>();
     logger.LogWarning(ex, "An error occurred while seeding Identity roles. Please ensure database migrations have been applied.");
 }
