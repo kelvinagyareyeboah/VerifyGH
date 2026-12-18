@@ -1,6 +1,4 @@
 er.Services.A
-        ClockSkew = T
-        
         Name
     // Allow SignalR access t
         OnMessageReceived = context =>
