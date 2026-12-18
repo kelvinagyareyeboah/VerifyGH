@@ -1,6 +1,6 @@
 er.Services.A
         ClockSkew = T
-        RoleClaimType 
+        
         NameClaimType = 
     // Allow SignalR access toke
     options.Events = new J
