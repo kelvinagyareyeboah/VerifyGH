@@ -7,7 +7,7 @@ try
     
 catch
     var logger = app.Services.GetRequiredService<ILogger<Program>>();
-    logger.LogWarning(ex, "An error occurred while seeding Identity roles. Please ensure database migrations have been applied.");
+    logger.LogWarning(ex, "An error occurred while seeding Identity roles. Pleamigrations have been applied.");
 }
 
 // Configure the HTTP request pipeline
