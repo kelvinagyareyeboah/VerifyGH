@@ -3,7 +3,7 @@
     app.M
 
 
-appapp.MapHub<NotificationHub>("/hubs/notific
+appapp.MapHub<NotificationHub>("/hubs/not
 
 app.Run();
 
