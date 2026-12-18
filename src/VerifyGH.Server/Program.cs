@@ -1,6 +1,6 @@
 er.Services.A
         Name
-    // Allow SignalR access t
+    // Allow SignalR a t
         OnMessageReceived = context =>
         {
             var accessToken = context.Request.Query["access_token"];
