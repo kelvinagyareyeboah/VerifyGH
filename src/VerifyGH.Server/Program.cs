@@ -1,1 +1,1 @@
-    logger.LogWarning(ex, "
+    logger.LogWar
