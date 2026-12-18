@@ -2,8 +2,7 @@ er.Services.A
         ClockSkew = T
         
         Name
-    // Allow SignalR access toke
-    options.Ev
+    // Allow SignalR access t
         OnMessageReceived = context =>
         {
             var accessToken = context.Request.Query["access_token"];
