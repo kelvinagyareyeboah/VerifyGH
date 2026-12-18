@@ -1,4 +1,4 @@
-text.Request.Query["access_token"];
+ess_token"];
             var path = context.HttpContext
             if (!string.IsNullOrEmpty(
 // 7. OpenAPI / Swagger
