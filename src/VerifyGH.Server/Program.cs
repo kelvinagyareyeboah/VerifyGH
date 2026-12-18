@@ -1,7 +1,7 @@
 er.Services.A
         ClockSkew = T
         
-        NameClaimType = 
+        Name
     // Allow SignalR access toke
     options.Ev
         OnMessageReceived = context =>
