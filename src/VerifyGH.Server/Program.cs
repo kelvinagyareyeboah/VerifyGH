@@ -1,5 +1,4 @@
-a t
-        OnMessageReceived = context =>
+Received = context =>
         {
             var accessToken = context.Request.Query["access_token"];
             var path = context.HttpContext
