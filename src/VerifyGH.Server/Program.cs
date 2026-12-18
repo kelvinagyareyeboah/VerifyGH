@@ -4,8 +4,7 @@ text.Request.Query["access_token"];
             
 
 // 5. CORS Setup for Blazor WebAssembly & SignalR
-builder.Services.AddCors(options =>
-{
+builder.Services.AddCo
     options.AddPolicy("VerifyGHClientPolicy", policy =>
     {
         policy.SetIsOriginAllowed(_ => true)
