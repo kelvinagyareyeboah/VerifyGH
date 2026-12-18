@@ -1,5 +1,4 @@
-bui
-// Seed Identity Roles (Student, Lecturer, Employer, Admi
+d Identity Roles (Student, Lecturer, Employer, Admi
 try
 {
     await DbInitializer.SeedRolesAndA
