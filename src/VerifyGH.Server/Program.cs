@@ -1,5 +1,4 @@
-ess_token"
-            var path = context.HttpContext
+context.HttpContext
             if (!string.IsNullOrEmpty(
 // 7. OpenAPI / Swagger
 builder.Servic
