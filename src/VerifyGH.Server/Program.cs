@@ -2,6 +2,5 @@
     app.M
 
 
-appapp.MapHub<NotificationHub>("/hubs/not
-
+appapp.MapHub<NotificationHub>("/hubs/
 a
