@@ -4,7 +4,7 @@ rificationStatus>: true, out var parsedStatus))
         if 
             query = query.Where(p => p.
         var projects = await query.OrderByDescending(p =To
-        return projects.Select(MapToDto
+        return pMapToDto
     // ── GET /api/pr
 
     public async Task<ProjectDto?> GetProjectByIdAsync(int id)
