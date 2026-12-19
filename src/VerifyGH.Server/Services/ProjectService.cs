@@ -4,9 +4,8 @@
             Enum.TryParse<VerificationStatus>: true, out var parsedStatus))
         {
             query = query.Where(p === par
-        if (!string.IsNullOrWhiteSpace(skill))
-        {
-            query = query.Where(p => p.SkillsTags.Contains(skill));
+        if (!string.IsNullOrWhiteSpace(skill
+            query = query.Where(p => p.SkillsTags.Cont
         }
 
         var projects = await query.OrderByDescending(p => p.CreatedAt).ToListAsync();
