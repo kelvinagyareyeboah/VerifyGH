@@ -2,9 +2,7 @@
         Status           = p.Status,
         Superviso = p.SupervisorLectur        LecturerFeedback = p.Lectu
     public async Task<List<ProjectDto>> GetProjectsAsync(string? stan
-        var query = _
-            .Include(p => p.Student)
-            .Include(p => p.SupervisorLecturer)
+        var             .Include(p => p.SupervisorLecturer)
 
         if (!string.IsNullOrWhit
             Enum.TryParse<VerificationStatus>(status, ignoreCase: true, out var parsedStatus))
