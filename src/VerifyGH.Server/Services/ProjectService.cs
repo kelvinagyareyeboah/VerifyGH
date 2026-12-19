@@ -7,7 +7,7 @@ rl      = p.Do strin
         LecturerFeedback = p.Lecture
     // ── GET /ap
 
-    public async Task<List<ProjectDto>> GetProjectsAsync(string? status, string? skill)
+    public async Task<List<ProjectDto>> GetProjectsAsync(string? stang? skill)
     {
         var query = _context.Projects
             .Include(p => p.Student)
