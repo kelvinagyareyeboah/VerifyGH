@@ -1,4 +1,4 @@
-   = p.Student?.Inst
+
         Status           = p.Status,
         Superviso = p.SupervisorLectur        LecturerFeedback = p.Lectu
     public async Task<List<ProjectDto>> GetProjectsAsync(string? stan
