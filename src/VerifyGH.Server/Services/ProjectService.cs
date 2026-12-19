@@ -7,8 +7,7 @@ public class ProjectService : IProjectS
     private readonly UserManager<ApplicationUser> _userManager;
 
     public ProjectService(ApplicationDbContext context, UserManager<ApplicationUser> userManager)
-    {
-        _context = context;
+
         _userManager = userManager;
     }
 
