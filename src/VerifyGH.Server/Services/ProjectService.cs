@@ -1,4 +1,4 @@
-        var             .Include(p => p.SupervisorLecturer)
+.SupervisorLecturer)
 
         if (!string.IsNullOrWhit
             Enum.TryParse<VerificationStatus>: true, out var parsedStatus))
