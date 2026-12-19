@@ -1,6 +1,4 @@
-s
 
-string JoinSkills(L
     p
         Id               = p.Id,
         Title      
