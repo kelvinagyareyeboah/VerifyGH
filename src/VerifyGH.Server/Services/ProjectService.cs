@@ -6,9 +6,7 @@ public class ProjectService : IProjectS
     private readonly ApplicationDbContext _context;
     private readonly UserManager<ApplicationUser> _userManager;
 
-    public ProjectService(ApplicationDbContext context, UserManager<ApplicationUser> userManager)
-
-        _use
+    public ProjectService(ApplicationDbContext context, UserManager<ApplicationUser
     }
 
     // ── Helpers ──────────────────────────────────────────────────────────────
