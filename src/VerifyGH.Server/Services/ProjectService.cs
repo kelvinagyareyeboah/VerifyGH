@@ -1,4 +1,4 @@
-eedback = p.Lectu
+eedbac
     public async Task<List<ProjectDto>> GetProjectsAsync(string? stan
         var             .Include(p => p.SupervisorLecturer)
 
