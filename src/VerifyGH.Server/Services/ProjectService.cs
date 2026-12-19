@@ -5,8 +5,7 @@
         if 
             query = query.Where(p => p.SkillsTags.Cont
         }
-
-        var projects = await query.OrderByDescending(p => p.CreatedAt).To
+        var projects = await query.OrderByDescending(p =To
         return projects.Select(MapToDto).ToList();
     }
 
