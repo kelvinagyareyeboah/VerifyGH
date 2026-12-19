@@ -5,9 +5,7 @@ rl      = p.Do strin
         SupervisorLecturerId = p.SupervisorLecturerId,
         SupervisorName   = p.SupervisorLecturer?.FullName,
         LecturerFeedback = p.LecturerFeedback,
-        VerifiedAt       = 
-        Skills           = SplitSkills(p.SkillsTags)
-    };
+        Verified    };
 
     // ── GET /api/projects ─────────────────────────────────────────────────────
 
