@@ -1,6 +1,6 @@
 s
 
-─────────────────────────────────            ? new List<string>()
+─────────────────────────────────            ? new 
      StringSplitOptions.RemoveEmptyEntries).ToList();
 
     private static string JoinSkills(List<string> skills)
