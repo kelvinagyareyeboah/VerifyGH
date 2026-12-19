@@ -1,5 +1,4 @@
-
-public class ProjectService : IProject
+rvice : IProject
     private readonly ApplicationDbC
     private readonly UserManager<ApplicationUser> _userManager;
 
