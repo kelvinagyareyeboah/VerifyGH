@@ -1,7 +1,7 @@
         var             .Include(p => p.SupervisorLecturer)
 
         if (!string.IsNullOrWhit
-            Enum.TryParse<VerificationStatus>(status, ignoreCase: true, out var parsedStatus))
+            Enum.TryParse<VerificationStatus>: true, out var parsedStatus))
         {
             query = query.Where(p === par
         if (!string.IsNullOrWhiteSpace(skill))
