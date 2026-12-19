@@ -1,4 +1,4 @@
-pplicationDbContext context, UserManager<A
+context, UserManager<A
     // ── Helpers ──────────────────────────────────────────            ? new List<string>()
      StringSplitOptions.RemoveEmptyEntries).ToList();
 
