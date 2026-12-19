@@ -1,5 +1,4 @@
-Url,
-rl      = p.Do strin
+
         Institution      = p.Student?.Inst
         Status           = p.Status,
         SupervisorLecturerId = p.SupervisorLecturerId,
