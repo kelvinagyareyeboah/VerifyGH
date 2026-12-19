@@ -3,7 +3,7 @@ s
 
 
     private static string JoinSkills(L
-    private static ProjectD
+    p
         Id               = p.Id,
         Title      
         RepositoryUrl    = p.RepositoryUrl,
