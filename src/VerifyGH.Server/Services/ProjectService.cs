@@ -5,9 +5,8 @@ rl      = p.Do strin
         SupervisorLecturerId = p.SupervisorLecturerId,
         SupervisorName   = p.SupervisorLecturer?.FullName,
         LecturerFeedback = p.Lecturer
-        Verified    };
-
-    // ── GET /api/projects ─────────────────────────────────────────────────────
+        Verified    }
+    // ── GET /ap
 
     public async Task<List<ProjectDto>> GetProjectsAsync(string? status, string? skill)
     {
