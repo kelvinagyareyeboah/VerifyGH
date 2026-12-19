@@ -3,7 +3,7 @@ s
 ─────────────────────────────────            ? new 
      StringSplitOptions.RemoveEmptyEntries).ToList();
 
-    private static string JoinSkills(List<string> skills)
+    private static string JoinSkills(List<s
         => string.Join('|', skills.Select(s => s.Trim()).Where(s => !string.IsNullOrEmpty(s)));
 
     private static ProjectDto MapToDto(Project p) => new()
