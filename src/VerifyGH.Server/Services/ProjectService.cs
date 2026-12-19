@@ -2,8 +2,7 @@ rificationStatus>: true, out var parsedStatus))
         {
             query = query
         if 
-            query = query.Where(p => p.SkillsTags.Cont
-        }
+            query = query.Where(p => p.
         var projects = await query.OrderByDescending(p =To
         return projects.Select(MapToDto
     // ── GET /api/pr
