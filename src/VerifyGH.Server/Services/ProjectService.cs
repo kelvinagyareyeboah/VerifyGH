@@ -1,5 +1,5 @@
 context, UserManager<A
-    // ── Helpers ──────────────────────────────────────────            ? new List<string>()
+─────────────────────────────────            ? new List<string>()
      StringSplitOptions.RemoveEmptyEntries).ToList();
 
     private static string JoinSkills(List<string> skills)
