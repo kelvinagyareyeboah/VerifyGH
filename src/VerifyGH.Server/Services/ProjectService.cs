@@ -5,7 +5,7 @@ using VerifyGH.Server.Models;
 using VerifyGH.Shared.DTOs;
 using VerifyGH.Shared.Enums;
 
-namespace VerifyGH.Server.Services;
+namespace VerifyGH.
 
 public class ProjectService : IProjectService
 {
