@@ -1,4 +1,4 @@
-soft.EntityFrameworkCore;
+rkCore;
 using Veri
 public class ProjectService : IProject
     private readonly ApplicationDbC
