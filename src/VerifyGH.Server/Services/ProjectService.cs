@@ -1,5 +1,4 @@
-rificationStatus>: true, out var parsedStatus))
-        {
+rificationStatus>: true, out var pars
             query
             query = query.Where(p => p.
         var projects = await query.OrderByDescending(p =To
