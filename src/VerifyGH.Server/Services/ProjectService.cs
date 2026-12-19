@@ -1,5 +1,4 @@
-
-            Enum.TryParse<VerificationStatus>: true, out var parsedStatus))
+rificationStatus>: true, out var parsedStatus))
         {
             query = query
         if 
