@@ -4,7 +4,7 @@
             Enum.TryParse<VerificationStatus>: true, out var parsedStatus))
         {
             query = query
-        if (!string.IsNullOrWhiteSpace(skill
+        if (!string.IsNullOrWhiteSp
             query = query.Where(p => p.SkillsTags.Cont
         }
 
