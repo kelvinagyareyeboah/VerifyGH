@@ -1,5 +1,4 @@
-
-    private readonly UserManager<ApplicationUser> _userManager;
+anager<ApplicationUser> _userManager;
 
     public ProjectService(ApplicationDbContext context, UserManager<ApplicationUser
     }
