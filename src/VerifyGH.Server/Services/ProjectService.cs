@@ -7,7 +7,7 @@ s
         Id               = p.Id,
         Title      
         RepositoryUrl    = p.RepositoryUrl,
-        LiveDemoUrl      = p.LiveDemoUrl,
+        LiveDemoU
         DocumentUrl      = p.DocumentUrl,
         CreatedAt        = p.CreatedAt,
         StudentId        = p.StudentUserId,
