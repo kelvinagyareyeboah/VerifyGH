@@ -1,6 +1,4 @@
-
-
-        if (!string.IsNullOrWhit
+sNullOrWhit
             Enum.TryParse<VerificationStatus>: true, out var parsedStatus))
         {
             query = query
