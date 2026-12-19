@@ -7,8 +7,7 @@ rificationStatus>: true, out var parsedStatus))
         var projects = await query.OrderByDescending(p =To
         return projects.Select(MapToDto).ToList();
     }
-
-    // ── GET /api/projects/{id} ────────────────────────────────────────────────
+    // ── GET /api/pr
 
     public async Task<ProjectDto?> GetProjectByIdAsync(int id)
     {
