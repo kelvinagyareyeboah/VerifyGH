@@ -3,7 +3,7 @@ rificationStatus>: true, out var pars
             query = query.Where(p => p.
         var projects = await query.OrderByDescending(p =To
         return pMapToDto
-    // ── GET /api/pr
+    // ── 
 
     public async Task<ProjectDto?> GetProjectByIdAsync(int id)
     {
