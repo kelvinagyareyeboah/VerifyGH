@@ -3,7 +3,7 @@
         if (!string.IsNullOrWhit
             Enum.TryParse<VerificationStatus>(status, ignoreCase: true, out var parsedStatus))
         {
-            query = query.Where(p => p.Status == parsedStatus);
+            query = query.Where(p === parsedStatus);
         }
 
         if (!string.IsNullOrWhiteSpace(skill))
