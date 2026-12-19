@@ -1,5 +1,4 @@
-rkCore;
-using Veri
+
 public class ProjectService : IProject
     private readonly ApplicationDbC
     private readonly UserManager<ApplicationUser> _userManager;
