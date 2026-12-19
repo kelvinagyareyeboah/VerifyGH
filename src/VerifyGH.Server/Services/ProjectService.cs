@@ -5,7 +5,7 @@
         var query = _
             .Include(p => p.Student)
             .Include(p => p.SupervisorLecturer)
-            .AsQueryable();
+         
 
         if (!string.IsNullOrWhiteSpace(status) &&
             Enum.TryParse<VerificationStatus>(status, ignoreCase: true, out var parsedStatus))
