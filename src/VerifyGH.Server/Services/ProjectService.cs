@@ -1,4 +1,4 @@
-Url    = p.RepositoryUrl,
+Url,
 
         DocumentUrl      = p.DocumentUrl,
         CreatedAt        = p.CreatedAt,
