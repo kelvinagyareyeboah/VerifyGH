@@ -4,11 +4,7 @@
     public ProjectService(ApplicationDbContext context, UserManager<ApplicationUser
     }
 
-    // ── Helpers ──────────────────────────────────────────────────────────────
-
-    private static List<string> SplitSki
-        => string.IsNullOrWhiteSpace(raw)
-            ? new List<string>()
+    // ── Helpers ──────────────────────────────────────────            ? new List<string>()
             : raw.Split('|', StringSplitOptions.RemoveEmptyEntries).ToList();
 
     private static string JoinSkills(List<string> skills)
