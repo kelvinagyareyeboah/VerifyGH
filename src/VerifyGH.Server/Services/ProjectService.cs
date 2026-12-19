@@ -3,7 +3,7 @@
         if (!string.IsNullOrWhit
             Enum.TryParse<VerificationStatus>: true, out var parsedStatus))
         {
-            query = query.Where(p === par
+            query = query
         if (!string.IsNullOrWhiteSpace(skill
             query = query.Where(p => p.SkillsTags.Cont
         }
