@@ -1,4 +1,3 @@
-t<ProjectDto>> GetProjectsAsync(string? stan
         var             .Include(p => p.SupervisorLecturer)
 
         if (!string.IsNullOrWhit
