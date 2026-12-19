@@ -1,7 +1,6 @@
 rificationStatus>: true, out var parsedStatus))
         {
-            query = query
-        if 
+            query
             query = query.Where(p => p.
         var projects = await query.OrderByDescending(p =To
         return pMapToDto
