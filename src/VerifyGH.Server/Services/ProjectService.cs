@@ -5,8 +5,7 @@ s
     private static string JoinSkills(List<s
         => string.Join('|', skills.Select(s => s.Trim()).Where(s => !string.IsNullOrEmpty(s)));
 
-    private static ProjectDto MapToDto(Project p) => new()
-    {
+    private static ProjectDto MapToDto(Proje
         Id               = p.Id,
         Title            = p.Title,
         Description      = p.Description,
