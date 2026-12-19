@@ -5,7 +5,7 @@
         SupervisorName   = p.
         LecturerFeedback = p.Lectu
     public async Task<List<ProjectDto>> GetProjectsAsync(string? stan
-        var query = _context.Projects
+        var query = _
             .Include(p => p.Student)
             .Include(p => p.SupervisorLecturer)
             .AsQueryable();
