@@ -1,9 +1,8 @@
 etCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Veri
-public class ProjectService : IProjectS
-{
-    private readonly ApplicationDbContext _context;
+public class ProjectService : IProject
+    private readonly ApplicationDbC
     private readonly UserManager<ApplicationUser> _userManager;
 
     public ProjectService(ApplicationDbContext context, UserManager<ApplicationUser
