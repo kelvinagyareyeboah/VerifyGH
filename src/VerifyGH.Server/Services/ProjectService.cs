@@ -1,6 +1,6 @@
 Url,
 
-        DocumentUrl      = p.Do string.Empty,
+        DocumentUrl      = p.Do strin
         Institution      = p.Student?.Institution,
         Status           = p.Status,
         SupervisorLecturerId = p.SupervisorLecturerId,
