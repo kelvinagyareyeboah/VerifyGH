@@ -1,6 +1,6 @@
 pplicationDbContext context, UserManager<A
     // ── Helpers ──────────────────────────────────────────            ? new List<string>()
-            : raw.Split('|', StringSplitOptions.RemoveEmptyEntries).ToList();
+     StringSplitOptions.RemoveEmptyEntries).ToList();
 
     private static string JoinSkills(List<string> skills)
         => string.Join('|', skills.Select(s => s.Trim()).Where(s => !string.IsNullOrEmpty(s)));
