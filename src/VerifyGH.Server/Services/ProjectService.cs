@@ -1,4 +1,4 @@
-.SupervisorLecturer)
+rLecturer)
 
         if (!string.IsNullOrWhit
             Enum.TryParse<VerificationStatus>: true, out var parsedStatus))
