@@ -3,11 +3,8 @@
         Status           = p.Status,
         Superviso = p.SupervisorLecturerId,
         SupervisorName   = p.Supervisor
-        LecturerFeedback = p.Lecture
-    
-
-    public async Task<List<ProjectDto>> GetProjectsAsync(string? stang? skill)
-    {
+        LecturerFeedback = p.Lectu
+    public async Task<List<ProjectDto>> GetProjectsAsync(string? stan
         var query = _context.Projects
             .Include(p => p.Student)
             .Include(p => p.SupervisorLecturer)
