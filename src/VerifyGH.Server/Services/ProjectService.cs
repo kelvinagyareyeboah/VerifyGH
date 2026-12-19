@@ -1,5 +1,5 @@
 
-        Status           = p.Status,
+        Status           = p.Sta
         Superviso = p.SupervisorLectur        LecturerFeedback = p.Lectu
     public async Task<List<ProjectDto>> GetProjectsAsync(string? stan
         var             .Include(p => p.SupervisorLecturer)
