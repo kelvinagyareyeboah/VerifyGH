@@ -1,5 +1,4 @@
-eedbac
-    public async Task<List<ProjectDto>> GetProjectsAsync(string? stan
+t<ProjectDto>> GetProjectsAsync(string? stan
         var             .Include(p => p.SupervisorLecturer)
 
         if (!string.IsNullOrWhit
