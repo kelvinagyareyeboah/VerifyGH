@@ -1,6 +1,4 @@
 
-    p
-        Id               = p.Id,
         Title      
         RepositoryUrl    = p.RepositoryUrl,
 
