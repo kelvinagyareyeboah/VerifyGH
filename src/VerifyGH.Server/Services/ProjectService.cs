@@ -1,5 +1,4 @@
-rvice : IProject
-    private readonly ApplicationDbC
+rvice : IProjectlicationDbC
     private readonly UserManager<ApplicationUser> _userManager;
 
     public ProjectService(ApplicationDbContext context, UserManager<ApplicationUser
