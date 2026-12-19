@@ -4,7 +4,7 @@ rl      = p.Do strin
         Status           = p.Status,
         SupervisorLecturerId = p.SupervisorLecturerId,
         SupervisorName   = p.SupervisorLecturer?.FullName,
-        LecturerFeedback = p.LecturerFeedback,
+        LecturerFeedback = p.Lecturer
         Verified    };
 
     // ── GET /api/projects ─────────────────────────────────────────────────────
