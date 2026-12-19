@@ -1,6 +1,4 @@
-
-
-    public ProjectService(ApplicationDbContext context, UserManager<ApplicationUser
+pplicationDbContext context, UserManager<ApplicationUser
     }
 
     // ── Helpers ──────────────────────────────────────────            ? new List<string>()
