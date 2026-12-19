@@ -1,9 +1,6 @@
 Url,
 
-        DocumentUrl      = p.DocumentUrl,
-        CreatedAt        = p.CreatedAt,
-        StudentId        = p.StudentUserId,
-        StudentName      = p.Student?.FullName ?? string.Empty,
+        DocumentUrl      = p.Do string.Empty,
         Institution      = p.Student?.Institution,
         Status           = p.Status,
         SupervisorLecturerId = p.SupervisorLecturerId,
