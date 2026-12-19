@@ -5,9 +5,8 @@
         var query = _
             .Include(p => p.Student)
             .Include(p => p.SupervisorLecturer)
-         
 
-        if (!string.IsNullOrWhiteSpace(status) &&
+        if (!string.IsNullOrWhit
             Enum.TryParse<VerificationStatus>(status, ignoreCase: true, out var parsedStatus))
         {
             query = query.Where(p => p.Status == parsedStatus);
