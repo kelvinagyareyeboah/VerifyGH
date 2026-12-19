@@ -1,9 +1,7 @@
 
         Institution      = p.Student?.Inst
         Status           = p.Status,
-        Superviso = p.SupervisorLecturerId,
-        SupervisorName   = p.
-        LecturerFeedback = p.Lectu
+        Superviso = p.SupervisorLectur        LecturerFeedback = p.Lectu
     public async Task<List<ProjectDto>> GetProjectsAsync(string? stan
         var query = _
             .Include(p => p.Student)
