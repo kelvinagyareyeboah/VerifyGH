@@ -1,4 +1,4 @@
-sNullOrWhit
+
             Enum.TryParse<VerificationStatus>: true, out var parsedStatus))
         {
             query = query
