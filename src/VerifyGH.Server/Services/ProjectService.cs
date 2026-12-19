@@ -1,5 +1,4 @@
-
-        Status        ectur        LecturerFeedback = p.Lectu
+eedback = p.Lectu
     public async Task<List<ProjectDto>> GetProjectsAsync(string? stan
         var             .Include(p => p.SupervisorLecturer)
 
