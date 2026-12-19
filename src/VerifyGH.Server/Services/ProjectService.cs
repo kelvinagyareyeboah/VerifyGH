@@ -5,7 +5,7 @@ rl      = p.Do strin
         SupervisorLecturerId = p.SupervisorLecturerId,
         SupervisorName   = p.SupervisorLecturer?.FullName,
         LecturerFeedback = p.LecturerFeedback,
-        VerifiedAt       = p.VerifiedAt,
+        VerifiedAt       = 
         Skills           = SplitSkills(p.SkillsTags)
     };
 
