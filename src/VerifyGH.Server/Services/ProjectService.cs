@@ -1,6 +1,4 @@
-pplicationDbContext context, UserManager<ApplicationUser
-    }
-
+pplicationDbContext context, UserManager<A
     // ── Helpers ──────────────────────────────────────────            ? new List<string>()
             : raw.Split('|', StringSplitOptions.RemoveEmptyEntries).ToList();
 
