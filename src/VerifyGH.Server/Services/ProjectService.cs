@@ -5,9 +5,8 @@ using VerifyGH.Server.Models;
 using VerifyGH.Shared.DTOs;
 using VerifyGH.Shared.Enums;
 
-namespace VerifyGH.
-
-public class ProjectService : IProjectService
+namesp
+public class ProjectService : IProjectS
 {
     private readonly ApplicationDbContext _context;
     private readonly UserManager<ApplicationUser> _userManager;
