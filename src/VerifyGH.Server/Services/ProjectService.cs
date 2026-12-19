@@ -6,7 +6,7 @@ rvice : IProjectlicationDbC
 
     // ── Helpers ──────────────────────────────────────────────────────────────
 
-    private static List<string> SplitSkills(string raw)
+    private static List<string> SplitSki
         => string.IsNullOrWhiteSpace(raw)
             ? new List<string>()
             : raw.Split('|', StringSplitOptions.RemoveEmptyEntries).ToList();
