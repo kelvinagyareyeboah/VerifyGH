@@ -1,7 +1,7 @@
 
         Institution      = p.Student?.Inst
         Status           = p.Status,
-        SupervisorLecturerId = p.SupervisorLecturerId,
+        Superviso = p.SupervisorLecturerId,
         SupervisorName   = p.Supervisor
         LecturerFeedback = p.Lecture
     // ── GET /ap
