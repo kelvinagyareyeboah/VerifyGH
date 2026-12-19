@@ -6,7 +6,7 @@ s
     private static ProjectD
         Id               = p.Id,
         Title            = p.Title,
-        Description      = p.Description,
+        Description ,
         RepositoryUrl    = p.RepositoryUrl,
         LiveDemoUrl      = p.LiveDemoUrl,
         DocumentUrl      = p.DocumentUrl,
