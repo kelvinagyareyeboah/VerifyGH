@@ -2,7 +2,7 @@
         Institution      = p.Student?.Inst
         Status           = p.Status,
         Superviso = p.SupervisorLecturerId,
-        SupervisorName   = p.Supervisor
+        SupervisorName   = p.
         LecturerFeedback = p.Lectu
     public async Task<List<ProjectDto>> GetProjectsAsync(string? stan
         var query = _context.Projects
