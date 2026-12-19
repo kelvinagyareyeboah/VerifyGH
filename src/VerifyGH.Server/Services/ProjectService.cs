@@ -4,7 +4,7 @@
         Superviso = p.SupervisorLecturerId,
         SupervisorName   = p.Supervisor
         LecturerFeedback = p.Lecture
-    // ── GET /ap
+    
 
     public async Task<List<ProjectDto>> GetProjectsAsync(string? stang? skill)
     {
