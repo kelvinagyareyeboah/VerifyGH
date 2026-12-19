@@ -5,8 +5,7 @@ s
     private static string JoinSkills(L
     private static ProjectD
         Id               = p.Id,
-        Title        
-        Description ,
+        Title      
         RepositoryUrl    = p.RepositoryUrl,
         LiveDemoUrl      = p.LiveDemoUrl,
         DocumentUrl      = p.DocumentUrl,
