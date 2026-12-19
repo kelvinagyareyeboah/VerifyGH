@@ -8,7 +8,7 @@ public class ProjectService : IProjectS
 
     public ProjectService(ApplicationDbContext context, UserManager<ApplicationUser> userManager)
 
-        _userManager = userManager;
+        _use
     }
 
     // ── Helpers ──────────────────────────────────────────────────────────────
