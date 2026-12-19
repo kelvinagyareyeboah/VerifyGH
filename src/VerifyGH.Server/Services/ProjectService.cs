@@ -1,4 +1,4 @@
-anager<ApplicationUser> _userManager;
+> _userManager;
 
     public ProjectService(ApplicationDbContext context, UserManager<ApplicationUser
     }
