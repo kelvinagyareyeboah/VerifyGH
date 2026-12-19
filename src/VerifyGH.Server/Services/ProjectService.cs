@@ -1,6 +1,6 @@
 Url,
 rl      = p.Do strin
-        Institution      = p.Student?.Institution,
+        Institution      = p.Student?.Inst
         Status           = p.Status,
         SupervisorLecturerId = p.SupervisorLecturerId,
         SupervisorName   = p.SupervisorLecturer?.FullName,
