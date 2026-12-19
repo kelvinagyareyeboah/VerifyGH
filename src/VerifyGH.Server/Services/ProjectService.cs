@@ -1,8 +1,6 @@
 s
 
-
-
-    private static string JoinSkills(L
+string JoinSkills(L
     p
         Id               = p.Id,
         Title      
