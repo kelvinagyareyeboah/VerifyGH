@@ -4,8 +4,7 @@ rl      = p.Do strin
         Status           = p.Status,
         SupervisorLecturerId = p.SupervisorLecturerId,
         SupervisorName   = p.SupervisorLecturer?.FullName,
-        LecturerFeedback = p.Lecturer
-        Verified    }
+        LecturerFeedback = p.Lecture
     // ── GET /ap
 
     public async Task<List<ProjectDto>> GetProjectsAsync(string? status, string? skill)
