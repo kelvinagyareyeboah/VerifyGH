@@ -1,6 +1,4 @@
-
-        Title      
-        RepositoryUrl    = p.RepositoryUrl,
+Url    = p.RepositoryUrl,
 
         DocumentUrl      = p.DocumentUrl,
         CreatedAt        = p.CreatedAt,
