@@ -4,8 +4,7 @@ ager.FindByEmailAsync(
             {
                 supervisor = await _userManager.FindByEmailAsync("jabdulai@            if (supervisor is null && raw.Contains
 
-            if (super                resolvedSupervisorId = sup
-            }
+            if (super                resolvedSup
         }
 
         if (resolvedSupervisorId is null && string.IsNullOrWhiteSpace(dto.SupervisorLecturerId))
