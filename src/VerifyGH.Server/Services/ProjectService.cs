@@ -3,9 +3,7 @@ rificationStatus>: true, out var pars
             query = query.W> p.
         var projects = await query.OrderByDescending(p =To
     public async Task<ProjectDto?> GetProject
-        return project is null ? n
-    }
-
+        return project 
     // ── POST /api/projects ───────────────────────────────────────
     public async Task<(ProjectDto? project, string? error)> CreateProjectAsync(
         CreateProjectDto dto, string studentUserId)
