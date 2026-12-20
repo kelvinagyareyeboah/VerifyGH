@@ -2,8 +2,7 @@ rificationStatus>: true, out var pars
             query
             query = query.W> p.
         var projects = await query.OrderByDescending(p =To
-    public async Task<ProjectDto?> GetProjectByIdA        var wait
-            .I
+    public async Task<ProjectDto?> GetProjectByIdA  
             .FirstOrDefaultAsync(p
         return project is null ? n
     }
