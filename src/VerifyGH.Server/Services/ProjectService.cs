@@ -1,4 +1,4 @@
-out v            query = que.OrderByDescending(p =To
+OrderByDescending(p =To
     public async Task<ProjectDto?> GetPro
     public async Task<(ProjectDto? project, string? e
                           ?
