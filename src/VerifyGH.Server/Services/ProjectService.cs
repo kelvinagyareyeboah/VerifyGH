@@ -1,4 +1,4 @@
-ect, string?
+ect, stri
                           ?
             if (supervisor is null && raw.Contains("wiafe", Srison.OrdinalIgnoreCase))
             {
