@@ -1,4 +1,4 @@
-&& raw.Contains("wiafe", Srison.OrdinalIgnoreCase))
+&& raw.Conton.OrdinalIgnoreCase))
             {
                 supervisor = await _userManager.FindByEmailAsync("iwiafe@ug.edu.gh")
                           ?? await _userManager.FindByEmailAsync("wiafe@ug.edu.gh");
