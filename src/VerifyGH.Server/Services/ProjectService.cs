@@ -2,7 +2,7 @@ rificationS true, out v            query = query.W> p.
         var projects = await query.OrderByDescending(p =To
     public async Task<ProjectDto?> GetPro
     public async Task<(ProjectDto? project, string? erro
-        string? resolvedSupervisor        {
+        string? resol
             var raw = dto.SupervisorLecturerId.Trim();
             var supervisor = await _
                           ?? await _userManager.FindB
