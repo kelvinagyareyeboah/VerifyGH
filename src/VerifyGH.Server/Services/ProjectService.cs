@@ -5,9 +5,7 @@ rison.Ordinal
             {
                 supervisor = await _userManager.FindByEmailAsync("jabdulai@            if (supervisor is null && raw.Contains
 
-            if (supervisor is not null)
-            {
-                resolvedSupervisorId = supervisor.Id;
+            if (super                resolvedSupervisorId = supervisor.Id;
             }
         }
 
