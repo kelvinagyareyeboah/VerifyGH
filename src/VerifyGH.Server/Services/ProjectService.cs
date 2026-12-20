@@ -5,7 +5,7 @@ rificationS true, out v            query = query.W> p.
     public async Task<(ProjectDto? project, string? erro
         string? resolvedSupervisor        {
             var raw = dto.SupervisorLecturerId.Trim();
-            var supervisor = await _userManager.Find
+            var supervisor = await _
                           ?? await _userManager.FindB
 
             if (supervisor is null && raw.Contains("wiafe", StringComparison.OrdinalIgnoreCase))
