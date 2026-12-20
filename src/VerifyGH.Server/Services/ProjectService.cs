@@ -5,7 +5,7 @@ rificationS true, out v            query = query.W> p.
         string? resol
             var raw = dto
             
-            var supervisor = await _
+            var supervi
                           ?? await _user
             if (supervisor is null && raw.Contains("wiafe", StringComparison.OrdinalIgnoreCase))
             {
