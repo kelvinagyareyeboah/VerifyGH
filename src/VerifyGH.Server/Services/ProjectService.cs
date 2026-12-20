@@ -1,4 +1,4 @@
-fe@ug.edu.gh");
+
             }
             if (supervisor is null && raw.Contains("soli", StringComparison.OrdinalIgnoreCase))
             {
