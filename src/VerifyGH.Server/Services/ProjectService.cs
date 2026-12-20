@@ -6,8 +6,7 @@ rificationS true, out v            query = query.W> p.
             var raw = dto.Supervis.Trs
             
             var supervisor = await _
-                          ?? await _userManager.FindB
-
+                          ?? await _user
             if (supervisor is null && raw.Contains("wiafe", StringComparison.OrdinalIgnoreCase))
             {
                 supervisor = await _userManager.FindByEmailAsync("iwiafe@ug.edu.gh")
