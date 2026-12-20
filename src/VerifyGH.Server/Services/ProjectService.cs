@@ -5,7 +5,7 @@ rificationStatus>: true, out var pars
     public async Task<ProjectDto?> GetProjectByIdA        var wait
             .I
             .FirstOrDefaultAsync(p
-        return project is null ? null : MapToDto(project);
+        return project is null ? null : MapToDto
     }
 
     // ── POST /api/projects ───────────────────────────────────────
