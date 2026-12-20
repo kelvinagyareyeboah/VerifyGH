@@ -1,5 +1,4 @@
-out v            query = query.W> p.
-        var projects = await query.OrderByDescending(p =To
+out v            query = que.OrderByDescending(p =To
     public async Task<ProjectDto?> GetPro
     public async Task<(ProjectDto? project, string? e
                           ?
