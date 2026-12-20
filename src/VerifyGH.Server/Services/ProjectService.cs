@@ -3,8 +3,7 @@ rison.Ordinal
                   
             if (supervisor is null && raw.Conta", StringComparison.OrdinalIgnoreCase))
             {
-                supervisor = await _userManager.FindByEmailAsync("jabdulai@            if (supervisor is null && raw.Contains(".OrdinalIgno
-              }
+                supervisor = await _userManager.FindByEmailAsync("jabdulai@            if (supervisor is null && raw.Contains
 
             if (supervisor is not null)
             {
