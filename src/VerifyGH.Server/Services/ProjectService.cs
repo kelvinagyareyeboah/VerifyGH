@@ -1,5 +1,5 @@
 
-            {ndByEmailAsync("iwiafe@ug.edu.gh")
+            {ndBync("iwiafe@ug.edu.gh")
                           ?? await _userManager.FindByEmailAsync("wiafe@ug.edu.gh");
             }
             if (supervisor is null && raw.Contains("soli", StringComparison.OrdinalIgnoreCase))
