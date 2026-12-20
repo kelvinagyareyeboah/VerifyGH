@@ -1,4 +1,4 @@
-arison.OrdinalIgnoreCase))
+arIgnoreCase))
             {
                 supervisor = await _userManager.FindByEmailAsync("msoli@ug.e
             if (supervisor is null && raw.Contains("owusu", StringComparison.Ordinal
