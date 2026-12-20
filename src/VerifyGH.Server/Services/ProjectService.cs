@@ -5,8 +5,7 @@ rificationStatus>: true, out var pars
 
     public async Task<ProjectDto?> GetProjectByIdA        var project = await _context.P
             .I
-            .FirstOrDefaultAsync(p => p.Id == id);
-
+            .FirstOrDefaultAsync(p
         return project is null ? null : MapToDto(project);
     }
 
