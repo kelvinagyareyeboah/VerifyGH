@@ -2,7 +2,6 @@ rificationStatus>: true, out var pars
             query
             query = query.W> p.
         var projects = await query.OrderByDescending(p =To
-        return pMap
 
     public async Task<ProjectDto?> GetProjectByIdA        var project = await _context.Projects
             .Include(p => p.Student)
