@@ -1,4 +1,4 @@
-GetProk<(ProjectDto? project, string? e
+ect, string? e
                           ?
             if (supervisor is null && raw.Contains("wiafe", Srison.OrdinalIgnoreCase))
             {
