@@ -4,7 +4,7 @@ rificationStatus>: true, out var pars
         var projects = await query.OrderByDescending(p =To
     public async Task<ProjectDto?> GetProject
         return project 
-    // ── POST /api/projects ───────────────────────────────────────
+    // ── POST /ap
     public async Task<(ProjectDto? project, string? error)> Crea
         CreateProjectDto
         string? resolvedSupervisorId = null;
