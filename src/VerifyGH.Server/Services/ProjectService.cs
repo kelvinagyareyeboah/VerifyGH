@@ -6,7 +6,7 @@ rificationStatus>: true, out var pars
         return project 
     // ── POST /api/projects ───────────────────────────────────────
     public async Task<(ProjectDto? project, string? error)> CreateProjectAsync(
-        CreateProjectDto dto, string studentUserId)
+        CreateProjectDto dto, string s
     {
         string? resolvedSupervisorId = null;
         if (!string.IsNullOrWhiteSpac))
