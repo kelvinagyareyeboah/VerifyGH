@@ -4,8 +4,7 @@
             }
             if (supervisor is null && raw.Contains("soli", StringComparison.OrdinalIgnoreCase))
             {
-                supervisor = await _userManager.FindByEmailAsync("msoli@ug.edu.gh");
-            }
+                supervisor = await _userManager.FindByEmailAsync("msoli@ug.e
             if (supervisor is null && raw.Contains("owusu", StringComparison.OrdinalIgnoreCase))
             {
                 supervisor = await _userManager.FindByEmailAsync("eowusu@ug.edu.gh");
