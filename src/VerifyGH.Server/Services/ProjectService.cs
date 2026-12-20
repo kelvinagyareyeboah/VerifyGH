@@ -1,4 +1,4 @@
-ervisor = await _userManager.FindByEmailAsync(
+ager.FindByEmailAsync(
                   
             if (supervisor is null && raw.Conta", StringComparison.OrdinalIgnoreCase))
             {
