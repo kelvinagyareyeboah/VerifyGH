@@ -1,4 +1,4 @@
-rificationStatus>: true, out v            query = query.W> p.
+rificationS true, out v            query = query.W> p.
         var projects = await query.OrderByDescending(p =To
     public async Task<ProjectDto?> GetProject
         return project 
