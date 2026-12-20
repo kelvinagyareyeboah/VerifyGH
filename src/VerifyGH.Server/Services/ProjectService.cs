@@ -1,7 +1,6 @@
 rificationS true, out v            query = query.W> p.
         var projects = await query.OrderByDescending(p =To
-    public async Task<ProjectDto?> GetProject
-        return project 
+    public async Task<ProjectDto?> GetProjec
     // ── POST /ap
     public async Task<(ProjectDto? project, string? error)> Crea
         CreateProjectDto
