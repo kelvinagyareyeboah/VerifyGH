@@ -7,9 +7,7 @@ rificationStatus>: true, out var pars
     // ── POST /ap
     public async Task<(ProjectDto? project, string? error)> Crea
         CreateProjectDto
-        string? resolvedSupervisorId = null;
-        if (!string.IsNullOrWhiteSpac))
-        {
+        string? resolvedSupervisor        {
             var raw = dto.SupervisorLecturerId.Trim();
             var supervisor = await _userManager.FindByIdAsync(raw)
                           ?? await _userManager.FindByEmailAsync(raw);
