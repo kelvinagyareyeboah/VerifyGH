@@ -5,7 +5,7 @@ rificationStatus>: true, out var pars
 
     public async Task<ProjectDto?> GetProjectByIdA        var project = await _context.Projects
             .Includ
-            .Include(p => p.Supe
+            .I
             .FirstOrDefaultAsync(p => p.Id == id);
 
         return project is null ? null : MapToDto(project);
