@@ -1,5 +1,4 @@
-rison.Ordinal
-                supervisor = await _userManager.FindByEmailAsync(
+ervisor = await _userManager.FindByEmailAsync(
                   
             if (supervisor is null && raw.Conta", StringComparison.OrdinalIgnoreCase))
             {
