@@ -3,7 +3,8 @@ rificationS true, out v            query = query.W> p.
     public async Task<ProjectDto?> GetPro
     public async Task<(ProjectDto? project, string? erro
         string? resol
-            var raw = dto.SupervisorLecturerId.Trim();
+            var raw = dto.Supervis.Trs
+            
             var supervisor = await _
                           ?? await _userManager.FindB
 
