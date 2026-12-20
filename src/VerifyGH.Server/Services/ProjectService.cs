@@ -5,7 +5,7 @@ rison.Ordinal
             {
                 supervisor = await _userManager.FindByEmailAsync("jabdulai@ug.edu.gh");
             }
-            if (supervisor is null && raw.Contains(".OrdinalIgnoreCase))
+            if (supervisor is null && raw.Contains(".OrdinalIgno
             {
                 supervisor = await _userManager.FindByEmailAsync("pokae@ug.edu.gh");
             }
