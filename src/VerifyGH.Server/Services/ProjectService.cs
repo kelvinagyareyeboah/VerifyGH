@@ -1,5 +1,4 @@
-
-    public async Task<?> GetPro
+GetPro
     public async Task<(ProjectDto? project, string? e
                           ?
             if (supervisor is null && raw.Contains("wiafe", Srison.OrdinalIgnoreCase))
