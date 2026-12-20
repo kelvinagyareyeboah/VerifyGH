@@ -1,6 +1,6 @@
 rificationStatus>: true, out var pars
             query
-            query = query.Where(p => p.
+            query = query.W> p.
         var projects = await query.OrderByDescending(p =To
         return pMap
 
