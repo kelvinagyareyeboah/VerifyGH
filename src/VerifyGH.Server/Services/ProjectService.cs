@@ -3,7 +3,7 @@ rificationS true, out v            query = query.W> p.
     public async Task<ProjectDto?> GetPro
     public async Task<(ProjectDto? project, string? e
                           ?
-            if (supervisor is null && raw.Contains("wiafe", StringComparison.OrdinalIgnoreCase))
+            if (supervisor is null && raw.Contains("wiafe", Srison.OrdinalIgnoreCase))
             {
                 supervisor = await _userManager.FindByEmailAsync("iwiafe@ug.edu.gh")
                           ?? await _userManager.FindByEmailAsync("wiafe@ug.edu.gh");
