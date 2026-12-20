@@ -1,8 +1,7 @@
 ntains("soli", StringComparison.OrdinalIgnoreCase))
             {
                 supervisor = await _userManager.FindByEmailAsync("msoli@ug.e
-            if (supervisor is null && raw.Contains("owusu", StringComparison.OrdinalIgnoreCase))
-            {
+            if (supervisor is null && raw.Contains("owusu", StringComparison.Ordinal
                 supervisor = await _userManager.FindByEmailAsync(
             if (supervisor is null && raw.Contains("abdulai", StringComparison.OrdinalIgnoreCase))
             {
