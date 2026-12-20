@@ -2,8 +2,7 @@ rificationS true, out v            query = query.W> p.
         var projects = await query.OrderByDescending(p =To
     public async Task<ProjectDto?> GetPro
     public async Task<(ProjectDto? project, string? er
-            var raw = dto
-            
+        
             var supervi
                           ?
             if (supervisor is null && raw.Contains("wiafe", StringComparison.OrdinalIgnoreCase))
