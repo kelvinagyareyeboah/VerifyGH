@@ -8,8 +8,7 @@ rificationStatus>: true, out var pars
         return project is null ? null : MapToDto(project);
     }
 
-    // ── POST /api/projects ────────────────────────────────────────────────────
-
+    // ── POST /api/projects ───────────────────────────────────────
     public async Task<(ProjectDto? project, string? error)> CreateProjectAsync(
         CreateProjectDto dto, string studentUserId)
     {
