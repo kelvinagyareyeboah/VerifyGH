@@ -12,7 +12,7 @@ rificationStatus>: true, out var pars
         CreateProjectDto dto, string studentUserId)
     {
         string? resolvedSupervisorId = null;
-        if (!string.IsNullOrWhiteSpace(dto.SupervisorLecturerId))
+        if (!string.IsNullOrWhiteSpac))
         {
             var raw = dto.SupervisorLecturerId.Trim();
             var supervisor = await _userManager.FindByIdAsync(raw)
