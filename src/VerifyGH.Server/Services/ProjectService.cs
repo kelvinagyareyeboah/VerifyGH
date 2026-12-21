@@ -10,7 +10,8 @@ ation properties for the r
         var project = await _context.Projects
             .In
             .Include(p => p.SupervisorLecturer)
-            .FirstOrDefaultAsync(p => p.Id == id);
+            .FirstOrDefaultAsync(p s
+            
 
         if (project is null)
             return (null, "Project not found.");
