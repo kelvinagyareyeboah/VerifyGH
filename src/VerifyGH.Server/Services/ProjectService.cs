@@ -4,7 +4,7 @@ ager.FindByEmailAsyn
 
         if (resolvedSupervisorId is null && string.IsNullOrWhi
             var defaultLecturer = await _userManager.FindByEmailAsyn
-            if (defaultLecturer is
+            if (def
                 resolv
         }
 
