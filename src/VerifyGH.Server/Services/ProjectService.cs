@@ -2,7 +2,7 @@ ervisorLecturer)
             .FirstOrDefaultAsync(p s
             
 
-        if (project is null)
+        if (p
             return (null, "Project
 
         if (project.StudentUserId != req
