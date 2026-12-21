@@ -1,5 +1,4 @@
 
-            Title        
             Description          = dto.Description,
             RepositoryUr
             LiveDemoUrl          = dto.LiveDemoUrl,
