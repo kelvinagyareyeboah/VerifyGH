@@ -1,7 +1,4 @@
 
-
-    // ── PUT /api
-
     public async Task<(ProjectDto? project, string? error)> Updat
         var project = await _
             .Include(p => p.SupervisorLecturer)
