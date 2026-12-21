@@ -1,5 +1,4 @@
-nclude(p => p.Student)
-            .Inclu
+nclude(pclu
             .FirstAsync(p =>
 
     // ── PUT /api
