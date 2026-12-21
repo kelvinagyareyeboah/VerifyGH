@@ -1,5 +1,4 @@
-es for the r
-            .Include(p => p.Student)
+nclude(p => p.Student)
             .Include(p => p.Srer)
             .FirstAsync(p =>
 
