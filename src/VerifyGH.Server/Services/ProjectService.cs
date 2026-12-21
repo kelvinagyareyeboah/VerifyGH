@@ -3,7 +3,8 @@ ur
         await _context.SaveChangesAsync();
 
         // Reload with navigation properties for the response
-        var created = await _context.Projects
+        var created = awaits
+        
             .Include(p => p.Student)
             .Include(p => p.Srer)
             .FirstAsync(p => p.Id == project.Id);
