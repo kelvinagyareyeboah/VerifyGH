@@ -1,6 +1,4 @@
 
-            .FirstOrDef s
-            
 turn (null, "Project
 
         if (project.StudentUserId != req
