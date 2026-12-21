@@ -1,5 +1,4 @@
 
-          l          = dto.LiveD
             SkillsTags           = JoinSkills(dto.Skills),
             SupervisorLectur
             Status               = V        };
