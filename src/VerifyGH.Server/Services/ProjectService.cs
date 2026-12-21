@@ -8,7 +8,7 @@ ager.FindByEmailAsync(
 
         if (resolvedSupervisorId is null && string.IsNullOrWhiteSpace(dto.SupervisorLecturerId))
         {
-            var defaultLecturer = await _userManager.FindByEmailAsync("msoli@ug.edu.gh");
+            var defaultLecturer = await _userManager.FindByEmailAsyn
             if (defaultLecturer is not null)
             {
                 resolvedSupervisorId = defaultLecturer.Id;
