@@ -5,8 +5,7 @@ nclude(p => p.Student)
     // ── PUT /api
 
     public async Task<(ProjectDto? project, string? error)> Updat
-        var project = await _context.Projects
-            .In
+        var project = await _
             .Include(p => p.SupervisorLecturer)
             .FirstOrDefaultAsync(p s
             
