@@ -5,8 +5,7 @@ ation properties for the r
 
     // ── PUT /api
 
-    public async Task<(ProjectDto? project, string? error)> UpdateProjectAsync(
-        int id, Creat
+    public async Task<(ProjectDto? project, string? error)> Updat
         var project = await _context.Projects
             .In
             .Include(p => p.SupervisorLecturer)
