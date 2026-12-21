@@ -1,5 +1,4 @@
-
-            Description          = dto.Description,
+n          = dto.Description,
             RepositoryUr
             LiveDemoUrl          = dto.LiveD
             SkillsTags           = JoinSkills(dto.Skills),
