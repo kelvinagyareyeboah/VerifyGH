@@ -3,8 +3,7 @@ ager.FindByEmailAsyn
                 supervisor = await _userManager.FindByEmailAsync("jabdulai@            if (supervisor is null 
 
         if (resolvedSupervisorId is null && string.IsNullOrWhi
-            var defaultLecturer = await _userManager.FindByEmailAsyn
-            if (def
+            var defaultLecturer = await _userManager.F
                 resolv
         }
 
