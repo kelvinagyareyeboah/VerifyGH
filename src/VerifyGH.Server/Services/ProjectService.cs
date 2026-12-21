@@ -5,7 +5,7 @@ ager.FindByEmailAsyn
         if (resolvedSupervisorId is null && string.IsNullOrWhi
             var defaultLecturer = await
 
-        var project = new Project
+        var pro
         {
             Title                = dto.Title,
             Description          = dto.Description,
