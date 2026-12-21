@@ -1,8 +1,7 @@
 
             Description          = dto.Description,
             RepositoryUr
-            LiveDemoUrl          = dto.LiveDemoUrl,
-            DocumentUrl   
+            LiveDemoUrl          = dto.LiveD
             SkillsTags           = JoinSkills(dto.Skills),
             SupervisorLectur
             StudentUserId    
