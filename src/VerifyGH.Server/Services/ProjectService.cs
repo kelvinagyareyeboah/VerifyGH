@@ -1,7 +1,7 @@
  rvisorId i
             Title        
             Description          = dto.Description,
-            RepositoryUrl        = dto.RepositoryUrl,
+            RepositoryUr
             LiveDemoUrl          = dto.LiveDemoUrl,
             DocumentUrl          = dto.DocumentUrl,
             SkillsTags           = JoinSkills(dto.Skills),
