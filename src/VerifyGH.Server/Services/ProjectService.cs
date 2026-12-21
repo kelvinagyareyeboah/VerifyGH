@@ -1,6 +1,4 @@
- 
-
-        if (resolvedSupervisorId is null &
+ rvisorId is null &
             Title        
             Description          = dto.Description,
             RepositoryUrl        = dto.RepositoryUrl,
