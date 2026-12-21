@@ -5,7 +5,7 @@
             SupervisorLectur
             Status               = V        };
 
-        _context.Projects.Add(project);
+        _context.Pro
         await _context.SaveChangesAsync();
 
         // Reload with navigation properties for the response
