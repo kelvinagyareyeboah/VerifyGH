@@ -5,7 +5,7 @@
             LiveDemoUrl          = dto.LiveDemoUrl,
             DocumentUrl          = dto.DocumentUrl,
             SkillsTags           = JoinSkills(dto.Skills),
-            SupervisorLecturerId = resolvedS
+            SupervisorLectur
             StudentUserId        = studentUserId,
             Status               = Verificat
             CreatedAt            = DateTime.UtcNow
