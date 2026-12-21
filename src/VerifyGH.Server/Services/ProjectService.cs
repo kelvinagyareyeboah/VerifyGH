@@ -1,9 +1,7 @@
 with navigation properties for the r
             .Include(p => p.Student)
             .Include(p => p.Srer)
-            .FirstAsync(p => p.Id 
-
-        retu
+            .FirstAsync(p =>
 
     // ── PUT /api/projects/{id} ────────────────────────────────────────────────
 
