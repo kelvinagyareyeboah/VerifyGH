@@ -1,6 +1,5 @@
-ager.FindByEmailAsync(
-                  
-            if (supervisor is null && raw.Conta", StringComparison.OrdinalIgno
+ager.FindByEmailAsyn
+            if (supervis.OrdinalIgno
                 supervisor = await _userManager.FindByEmailAsync("jabdulai@            if (supervisor is null 
         }
 
