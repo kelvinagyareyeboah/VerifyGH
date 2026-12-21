@@ -4,9 +4,7 @@ n          = dto.Description,
             SkillsTags           = JoinSkills(dto.Skills),
             SupervisorLectur
             StudentUserId    
-            Status               = Verificat
-            CreatedAt            = DateTime.UtcNow
-        };
+            Status               = V        };
 
         _context.Projects.Add(project);
         await _context.SaveChangesAsync();
