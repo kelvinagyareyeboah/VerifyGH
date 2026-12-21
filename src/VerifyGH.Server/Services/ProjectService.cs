@@ -7,8 +7,7 @@ ager.FindByEmailAsyn
             var defaultLecturer = await _userManager.FindByEmailAsyn
             if (defaultLecturer is not null)
             {
-                resolvedSupervisorId = defaultLecturer.Id;
-            }
+                resolvedSupervisorId = defaultLe
         }
 
         var project = new Project
