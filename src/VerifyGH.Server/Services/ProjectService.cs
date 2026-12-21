@@ -1,4 +1,4 @@
-rn (null, "You are not authorised to edit this
+ are not authorised to edit this
         if (projec
         if (!string.IsNullOrWhiteSpace(dto.SupervisorLecturerId))
         {
