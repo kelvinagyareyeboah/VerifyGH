@@ -1,4 +1,4 @@
-ait _userManager.FindByEmailAsync("jabdulai@            if (supervisor is null 
+ager.FindByEmailAsync("jabdulai@            if (supervisor is null 
 
         if (resolvedSupervisorId is null &
             Title        
