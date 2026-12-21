@@ -5,7 +5,7 @@
             DocumentUrl   
             SkillsTags           = JoinSkills(dto.Skills),
             SupervisorLectur
-            StudentUserId        = studentUserId,
+            StudentUserId    
             Status               = Verificat
             CreatedAt            = DateTime.UtcNow
         };
