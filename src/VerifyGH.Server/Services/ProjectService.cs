@@ -8,7 +8,7 @@ ation properties for the r
     public async Task<(ProjectDto? project, string? error)> UpdateProjectAsync(
         int id, CreateProjectDto dto, stri
         var project = await _context.Projects
-            .Include(p => p.Student)
+            .In
             .Include(p => p.SupervisorLecturer)
             .FirstOrDefaultAsync(p => p.Id == id);
 
