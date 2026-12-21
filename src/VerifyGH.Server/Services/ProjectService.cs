@@ -1,5 +1,4 @@
-sed to edit this
-        if (projec
+
         if (!string.IsNullOrWhiteSpace(dto.SupervisorLecturerId))
         {
             var supervisor = await _userManager.FindByIdAsync(dto.SupervisorLecturerId);
