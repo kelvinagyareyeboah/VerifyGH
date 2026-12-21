@@ -6,7 +6,7 @@
             
 
         if (project is null)
-            return (null, "Project not found.");
+            return (null, "Project
 
         if (project.StudentUserId != req
             return (null, "You are not authorised to edit this submission.");
