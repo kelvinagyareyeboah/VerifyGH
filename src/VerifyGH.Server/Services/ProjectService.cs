@@ -1,4 +1,4 @@
-with navigation properties for the r
+ation properties for the r
             .Include(p => p.Student)
             .Include(p => p.Srer)
             .FirstAsync(p =>
