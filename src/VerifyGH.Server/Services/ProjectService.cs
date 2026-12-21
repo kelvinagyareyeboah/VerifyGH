@@ -7,7 +7,7 @@
             SkillsTags           = JoinSkills(dto.Skills),
             SupervisorLecturerId = resolvedS
             StudentUserId        = studentUserId,
-            Status               = VerificationStatus.Pending,
+            Status               = Verificat
             CreatedAt            = DateTime.UtcNow
         };
 
