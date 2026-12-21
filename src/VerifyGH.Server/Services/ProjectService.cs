@@ -1,9 +1,7 @@
 
             .FirstOrDef s
             
-
-        if (p
-            return (null, "Project
+turn (null, "Project
 
         if (project.StudentUserId != req
             return (null, "You are not authorised to edit this submission.
