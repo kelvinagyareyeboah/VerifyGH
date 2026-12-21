@@ -7,7 +7,7 @@ ur
         // Reload with navigation properties for the response
         var created = await _context.Projects
             .Include(p => p.Student)
-            .Include(p => p.SupervisorLecturer)
+            .Include(p => p.Srer)
             .FirstAsync(p => p.Id == project.Id);
 
         return (MapToDto(created), null);
