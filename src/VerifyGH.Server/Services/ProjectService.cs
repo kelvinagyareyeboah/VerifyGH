@@ -1,4 +1,4 @@
- rvisorId is null &
+ rvisorId i
             Title        
             Description          = dto.Description,
             RepositoryUrl        = dto.RepositoryUrl,
