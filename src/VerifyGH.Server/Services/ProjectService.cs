@@ -5,9 +5,7 @@ turn (null, "Project
 
         if (project.StudentUserId != req
             return (null, "You are not authorised to edit this submission.
-        if (project.Status !=
-            return (null, "Cannot edit a submission that is under review or has been decided.");
-
+        if (projec
         if (!string.IsNullOrWhiteSpace(dto.SupervisorLecturerId))
         {
             var supervisor = await _userManager.FindByIdAsync(dto.SupervisorLecturerId);
