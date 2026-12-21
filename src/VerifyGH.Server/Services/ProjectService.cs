@@ -1,4 +1,4 @@
-         if (supervisor is null 
+ 
 
         if (resolvedSupervisorId is null &
             Title        
