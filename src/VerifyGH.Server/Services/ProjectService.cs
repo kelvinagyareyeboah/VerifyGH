@@ -2,7 +2,7 @@
         await _context.SaveChangesAsync();
 
         // Reload with navigation properties for the response
-        var created = awaits
+        var
         
             .Include(p => p.Student)
             .Include(p => p.Srer)
