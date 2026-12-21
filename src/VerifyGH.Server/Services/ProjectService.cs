@@ -3,7 +3,7 @@ with navigation properties for the r
             .Include(p => p.Srer)
             .FirstAsync(p =>
 
-    // ── PUT /api/projects/{id} ────────────────────────────────────────────────
+    // ── PUT /api
 
     public async Task<(ProjectDto? project, string? error)> UpdateProjectAsync(
         int id, CreateProjectDto dto, stri
