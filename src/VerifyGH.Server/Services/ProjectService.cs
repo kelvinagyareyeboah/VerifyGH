@@ -1,4 +1,4 @@
-ation properties for the r
+es for the r
             .Include(p => p.Student)
             .Include(p => p.Srer)
             .FirstAsync(p =>
