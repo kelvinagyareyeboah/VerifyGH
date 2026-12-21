@@ -3,7 +3,7 @@
             Description          = dto.Description,
             RepositoryUr
             LiveDemoUrl          = dto.LiveDemoUrl,
-            DocumentUrl          = dto.DocumentUrl,
+            DocumentUrl   
             SkillsTags           = JoinSkills(dto.Skills),
             SupervisorLectur
             StudentUserId        = studentUserId,
