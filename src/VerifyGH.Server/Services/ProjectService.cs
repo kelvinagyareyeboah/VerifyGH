@@ -1,5 +1,5 @@
 ,
-            RepositoryUr
+            Repos
             LiveDemoUrl          = dto.LiveD
             SkillsTags           = JoinSkills(dto.Skills),
             SupervisorLectur
