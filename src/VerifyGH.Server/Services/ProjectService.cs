@@ -1,6 +1,4 @@
-
-        var project = await _
-            .Include(p => p.SupervisorLecturer)
+ervisorLecturer)
             .FirstOrDefaultAsync(p s
             
 
