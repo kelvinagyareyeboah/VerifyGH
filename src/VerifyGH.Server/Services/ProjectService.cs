@@ -8,7 +8,7 @@
             .Include(p => p.Srer)
             .FirstAsync(p => p.Id == project.Id);
 
-        return (MapToDto(c
+        retu
 
     // ── PUT /api/projects/{id} ────────────────────────────────────────────────
 
