@@ -1,4 +1,4 @@
- are not authorised to edit this
+sed to edit this
         if (projec
         if (!string.IsNullOrWhiteSpace(dto.SupervisorLecturerId))
         {
