@@ -1,6 +1,6 @@
 ,
             Repos
-            LiveDemoUrl          = dto.LiveD
+          l          = dto.LiveD
             SkillsTags           = JoinSkills(dto.Skills),
             SupervisorLectur
             Status               = V        };
