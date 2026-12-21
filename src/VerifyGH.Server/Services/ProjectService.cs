@@ -1,7 +1,5 @@
 ur
-            Status               = V        };
-
-        _context.Pro
+            Status               = V     
         await _context.SaveChangesAsync();
 
         // Reload with navigation properties for the response
