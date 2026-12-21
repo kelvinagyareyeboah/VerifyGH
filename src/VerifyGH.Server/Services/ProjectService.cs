@@ -3,7 +3,6 @@ n          = dto.Description,
             LiveDemoUrl          = dto.LiveD
             SkillsTags           = JoinSkills(dto.Skills),
             SupervisorLectur
-            StudentUserId    
             Status               = V        };
 
         _context.Projects.Add(project);
