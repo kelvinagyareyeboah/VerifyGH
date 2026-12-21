@@ -8,7 +8,7 @@
         if (project is null)
             return (null, "Project not found.");
 
-        if (project.StudentUserId != requestingUserId)
+        if (project.StudentUserId != req
             return (null, "You are not authorised to edit this submission.");
 
         if (project.Status != VerificationStatus.Pending)
