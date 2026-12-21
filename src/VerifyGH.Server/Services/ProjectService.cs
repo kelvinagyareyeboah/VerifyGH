@@ -1,5 +1,4 @@
-erId != req
-            return (null, "You are not authorised to edit this
+rn (null, "You are not authorised to edit this
         if (projec
         if (!string.IsNullOrWhiteSpace(dto.SupervisorLecturerId))
         {
