@@ -1,6 +1,4 @@
-
-            SkillsTags           = JoinSkills(dto.Skills),
-            SupervisorLectur
+ur
             Status               = V        };
 
         _context.Pro
