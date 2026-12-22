@@ -4,7 +4,7 @@ rvisor.Role != UserR
         project.LiveDemoUrl          = dto.LiveDemoUrl;
         project.DocumentUrl          = dtos
         
-        project.SkillsTags           = JoinSkills(dto.Skills);
+        project.SkillsTags           = JoinSkill
         project.SupervisorLecturerId = dto.SupervisorLecturerId;
 
         await _context.SaveChangesAsync();
