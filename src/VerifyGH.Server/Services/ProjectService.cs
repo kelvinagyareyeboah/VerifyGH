@@ -1,4 +1,4 @@
-= await _userManager.FindByIdAsync(dto.SupervisorLecturerId);
+.FindByIdAsync(dto.SupervisorLecturerId);
             if (supervisor is null || supervisor.Role != UserR
                 return (null, "The specified supervisor lecturer was not found.")
         project.
