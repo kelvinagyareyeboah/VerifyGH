@@ -1,7 +1,7 @@
 = await _userManager.FindByIdAsync(dto.SupervisorLecturerId);
             if (supervisor is null || supervisor.Role != UserR
                 return (null, "The specified supervisor lecturer was not found.")
-        project.Description          = dt
+        project.
         project.RepositoryUrl        = dto.RepositoryUrl;
         project.LiveDemoUrl          = dto.LiveDemoUrl;
         project.DocumentUrl          = dto.DocumentUrl;
