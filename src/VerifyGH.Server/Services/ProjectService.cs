@@ -1,5 +1,4 @@
-
-        if (!string.IsNullOrWhiteSpace(dto.SupervisorLecturerId))
+OrWhiteSpace(dto.SupervisorLecturerId))
         {
             var supervisor = await _userManager.FindByIdAsync(dto.SupervisorLecturerId);
             if (supervisor is null || supervisor.Role != UserRole.Lecturer)
