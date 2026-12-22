@@ -1,4 +1,4 @@
-.FindByIdAsync(dto.SupervisorLecturerId);
+.SupervisorLecturerId);
             if (supervisor is null || supervisor.Role != UserR
                 return (null, "The specified supervisor lecturer was not found.")
         project.
