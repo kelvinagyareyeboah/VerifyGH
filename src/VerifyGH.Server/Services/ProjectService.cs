@@ -1,4 +1,4 @@
-rvisor.Role != UserR
+
                 return (null, "The specified supervisor lecturer was not foun
         project.RepositoryUrl        = dto.RepositoryUrl;
         proje
