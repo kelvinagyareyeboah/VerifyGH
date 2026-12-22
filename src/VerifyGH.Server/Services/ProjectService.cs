@@ -1,5 +1,4 @@
-;
-            if (supervisor is null || supervisor.Role != UserR
+ is null || supervisor.Role != UserR
                 return (null, "The specified supervisor lecturer was not found.")
         project.
         project.RepositoryUrl        = dto.RepositoryUrl;
