@@ -6,7 +6,7 @@
                 return (null, "The specified supervisor lecturer was not found.");
         
         project.Title        
-        project.Description          = dto.Description;
+        project.Description          = dt
         project.RepositoryUrl        = dto.RepositoryUrl;
         project.LiveDemoUrl          = dto.LiveDemoUrl;
         project.DocumentUrl          = dto.DocumentUrl;
