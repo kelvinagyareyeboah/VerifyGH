@@ -4,7 +4,8 @@
         project.
         project.RepositoryUrl        = dto.RepositoryUrl;
         project.LiveDemoUrl          = dto.LiveDemoUrl;
-        project.DocumentUrl          = dto.DocumentUrl;
+        project.DocumentUrl          = dtos
+        
         project.SkillsTags           = JoinSkills(dto.Skills);
         project.SupervisorLecturerId = dto.SupervisorLecturerId;
 
