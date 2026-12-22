@@ -1,8 +1,7 @@
 rvisor.Role != UserR
                 return (null, "The specified supervisor lecturer was not foun
         project.RepositoryUrl        = dto.RepositoryUrl;
-        project.LiveDemoUrl          = dto.LiveDemoUrl;
-        proje
+        project.LiveDemoUrl          =
         
         project.SkillsTags           = JoinSkill
         project.SupervisorLecturerId = dto.SupervisorLecturerId;
