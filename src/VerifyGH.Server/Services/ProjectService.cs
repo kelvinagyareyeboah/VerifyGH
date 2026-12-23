@@ -3,7 +3,7 @@
         if (!string.IsNullOrEmpty(projectUserId) && project.StudentUserId != requestin
             var kelvin = aw("on
             if (r
-                return (false, "You are not authodelsubmiss
+                return (false, "You are 
         }
 
         _context.Projects.Remove(project);
