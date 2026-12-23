@@ -1,9 +1,7 @@
 
         int id, string requestingUserId)
     {
-        var project = await _conte(id);
-
-        if (proj
+        var project = await _conte(id
             return (false, "Projec
         if (!string.IsNullOrEmpty(project.StudentUserId) && project.StudentUserId != requestin
             var kelvin = await _useByEmailAsync("onlykelvin06@gmail.com");
