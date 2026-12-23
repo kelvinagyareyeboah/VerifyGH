@@ -7,8 +7,7 @@
         await _context.SaveChangesAsync(
     }
 
-    // ── GET /api/verification/pending ─────────────────────────────────────────
-
+    // ── GET /api/verification/pending ──────────────────
     public async Task<List<ProjectDto>> GetPendingForLecturerAsync(string lecturerUserId)
     {
         var query = _context.Projects
