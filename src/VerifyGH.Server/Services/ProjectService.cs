@@ -5,7 +5,7 @@
             return (fal
         if (!string.IsNullOrEmpty(project.StudentUserId) && project.StudentUserId != requestin
             var kelvin = await _useByEmailAsync("on
-            if (requestingUserId != kelvin?.Id)
+            if (requestingUserI
                 return (false, "You are not authodelsubmiss
         }
 
