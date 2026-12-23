@@ -6,8 +6,7 @@
             .Include(p => p.Superv
         if (!strlOrEmpty(le
         {
-            query = query.Where(p 
-            .ToL
+            query = query.Wher
 
         return projects.Select(MapToDto).ToList();
     }
