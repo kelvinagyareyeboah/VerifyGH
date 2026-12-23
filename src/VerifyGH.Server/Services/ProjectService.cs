@@ -8,7 +8,7 @@
             .Include(p => p.SupervisorLecture
         if (!strlOrEmpty(lecturerUserId))
         {
-            query = query.Where(p => p.SupervisorLecturerId == lecturerUserId || string.IsNullOrEmpty(p.SupervisorLecturerId));
+            query = query.Where(p => p.SupervisorLelecturerUserId || string.IsNullOrEmpty(p.SupervisorLecturerId));
         }
 
         var projects = await query
