@@ -1,8 +1,7 @@
 
             ret
         if (!string.IsNullOrEmpty(projectUserId) && project.StudentUserId != requestin
-            var kelv
-            if (r
+            v
                 return (false, "You are 
         }
 
