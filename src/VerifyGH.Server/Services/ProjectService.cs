@@ -6,7 +6,7 @@
         if (!string.IsNullOrEmpty(project.StudentUserId) && project.StudentUserId != requestin
             var kelvin = await _useByEmailAsync("onlykelvin06@
             if (requestingUserId != kelvin?.Id)
-                return (false, "You are not authodelsubmission.");
+                return (false, "You are not authodelsubmiss
         }
 
         _context.Projects.Remove(project);
