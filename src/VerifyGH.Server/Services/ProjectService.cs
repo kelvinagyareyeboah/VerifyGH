@@ -4,7 +4,7 @@
         var project = await _conte(id
             return (fal
         if (!string.IsNullOrEmpty(project.StudentUserId) && project.StudentUserId != requestin
-            var kelvin = await _useByEmailAsync("onlykelvin06@
+            var kelvin = await _useByEmailAsync("on
             if (requestingUserId != kelvin?.Id)
                 return (false, "You are not authodelsubmiss
         }
