@@ -1,7 +1,6 @@
 
     }
-
-    // ── DELETE /api/projects/{id} ──────────────────────────
+projects/{id} ──────────────────────────
     public async Task<(
     
         int id, string requestingUserId)
