@@ -5,8 +5,7 @@
     // ── GET /api/v
     public async Task<List<ProjectDto>> GetPendingForLe
         var query = _context.Proje
-            .Include(p => p.SupervisorLecturer)
-            .AsQu
+            .Include(p => p.SupervisorLecture
         if (!string.IsNullOrEmpty(lecturerUserId))
         {
             query = query.Where(p => p.SupervisorLecturerId == lecturerUserId || string.IsNullOrEmpty(p.SupervisorLecturerId));
