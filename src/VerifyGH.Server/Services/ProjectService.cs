@@ -2,7 +2,7 @@
     }
 
     // ── DELETE /api/projects/{id} ──────────────────────────
-    public async Task<(bool success, ss
+    public async Task<(
     
         int id, string requestingUserId)
     {
