@@ -1,5 +1,4 @@
-
-        project.RepositoryUrl        = dto.Rep
+       = dto.Rep
         project.SupervisorLecturerId = dto.SupervisorLecturerI
         await _context.Save
         return (MapToDto
