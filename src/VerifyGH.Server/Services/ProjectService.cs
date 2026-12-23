@@ -1,6 +1,6 @@
 
             ret
-        if (!string.IsNullOrEmpty(project.StudentUserId) && project.StudentUserId != requestin
+        if (!string.IsNullOrEmpty(projectUserId) && project.StudentUserId != requestin
             var kelvin = aw("on
             if (requestingUserI
                 return (false, "You are not authodelsubmiss
