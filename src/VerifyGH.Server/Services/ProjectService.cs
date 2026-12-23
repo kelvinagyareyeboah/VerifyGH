@@ -5,7 +5,7 @@
         var query = _cont
             .Include(p
             query =
-        return projects.Select(MapToDto).ToList();
+        return projects.Select(MapToDt
     }
 
     // ── POST /api/verification/{id}/review ────────────────────────────────────
