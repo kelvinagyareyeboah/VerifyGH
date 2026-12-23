@@ -3,8 +3,7 @@
     // ── GET /api/v
     public async Task<
         var query = _cont
-            .Include(p
-            query =
+            .In
         return projects.Select(MapToDt
     }
 
