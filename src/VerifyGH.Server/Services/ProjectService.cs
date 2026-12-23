@@ -4,8 +4,7 @@
     public async Task<
         var query = _cont
             .Include(p
-            query = query.Wher
-
+            query =
         return projects.Select(MapToDto).ToList();
     }
 
