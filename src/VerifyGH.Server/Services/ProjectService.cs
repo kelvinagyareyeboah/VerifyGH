@@ -3,9 +3,7 @@
     // ── GET /api/v
     public async Task<
         var query = _cont
-            .Include(p => p.Superv
-        if (!str
-        {
+            .Include(p => p.Super
             query = query.Wher
 
         return projects.Select(MapToDto).ToList();
