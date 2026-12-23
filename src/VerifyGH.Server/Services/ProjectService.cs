@@ -1,5 +1,4 @@
-       =  = dto.SupervisorLecturerI
-        await _context.S
+
     }
 
     // ── DELETE /api/projects/{id} ──────────────────────────
