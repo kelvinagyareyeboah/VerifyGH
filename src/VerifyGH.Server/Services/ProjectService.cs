@@ -7,7 +7,7 @@
 
         _context.Projects.Remove(project);
         await _context.SaveChangesAsync();
-        return (true, null);
+        return (t
     }
 
     // ── GET /api/verification/pending ─────────────────────────────────────────
