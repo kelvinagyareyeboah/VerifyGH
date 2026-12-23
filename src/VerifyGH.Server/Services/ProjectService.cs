@@ -3,7 +3,7 @@
     // ── GET /api/v
     public async Task<
         var query = _cont
-            .Include(p => p.SupervisorLecture
+            .Include(p => p.Superv
         if (!strlOrEmpty(le
         {
             query = query.Where(p => p.SupervisorLe| string.IsNullOrEmpty(p.Supervi
