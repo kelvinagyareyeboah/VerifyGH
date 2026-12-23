@@ -6,7 +6,7 @@
             .Include(p => p.Superv
         if (!strlOrEmpty(le
         {
-            query = query.Where(p => p.SupervisorLe| striEmpt
+            query = query.Where(p => p.SupervisorL
 
             .Or
             .ToL
