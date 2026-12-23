@@ -6,8 +6,7 @@
             .Include(p => p.SupervisorLecture
         if (!strlOrEmpty(le
         {
-            query = query.Where(p => p.SupervisorLe| string.IsNullOrEmpty(p.SupervisorLecturerId));
-        }
+            query = query.Where(p => p.SupervisorLe| string.IsNullOrEmpty(p.Supervis
 
         var projects = await query
             .OrderByDescending(p => p.CreatedAt)
