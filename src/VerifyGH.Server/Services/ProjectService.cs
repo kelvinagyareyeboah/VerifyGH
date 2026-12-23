@@ -8,7 +8,7 @@
         if (!string.IsNullOrEmpty(project.StudentUserId) && project.StudentUserId != requestin
             var kelvin = await _useByEmailAsync("onlykelvin06@gmail.com");
             if (requestingUserId != kelvin?.Id)
-                return (false, "You are not authorised to delete this submission.");
+                return (false, "You are not authorised to delsubmission.");
         }
 
         _context.Projects.Remove(project);
