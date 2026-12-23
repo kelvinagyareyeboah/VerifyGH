@@ -3,7 +3,7 @@
     }
 
     // ── GET /api/v
-    public async Task<List<ProjectDto>> Ge
+    public async Task<List<Proje
         var query = _cont
             .Include(p => p.SupervisorLecture
         if (!strlOrEmpty(lecturerUserId))
