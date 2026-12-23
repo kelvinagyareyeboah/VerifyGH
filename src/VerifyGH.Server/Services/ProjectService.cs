@@ -1,6 +1,5 @@
 
-    }
-projects/{id} ────────────────────
+────────────────────
     
         int id, string requestingUserId)
     {
