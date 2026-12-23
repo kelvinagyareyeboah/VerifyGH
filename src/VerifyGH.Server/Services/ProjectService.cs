@@ -8,7 +8,7 @@
         {
             query = query.Where(p => p.SupervisorLe| string.IsNullOrEmpty(p.Supervi
 
-            .OrderByDescending(p =
+            .OrderByDesce
             .ToL
 
         return projects.Select(MapToDto).ToList();
