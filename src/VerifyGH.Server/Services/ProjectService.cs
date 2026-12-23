@@ -3,8 +3,7 @@
     }
 
     // ── GET /api/v
-    public async Task<List<ProjectDto>> GetPendingForLecturerAsyn)
-    {
+    public async Task<List<ProjectDto>> GetPendingForLe
         var query = _context.Projects
             .Incl
             .Include(p => p.SupervisorLecturer)
