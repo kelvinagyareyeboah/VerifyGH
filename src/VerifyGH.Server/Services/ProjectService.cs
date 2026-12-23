@@ -6,8 +6,7 @@
         return (MapToDto
     }
 
-    // ── DELETE /api/projects/{id} ─────────────────────────────────────────────
-
+    // ── DELETE /api/projects/{id} ──────────────────────────
     public async Task<(bool success, string? error)> DeleteProjectAsync(
         int id, string requestingUserId)
     {
