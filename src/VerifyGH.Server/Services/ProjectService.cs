@@ -1,7 +1,7 @@
 
             ret
         if (!string.IsNullOrEmpty(projectUserId) && project.StudentUserId != requestin
-            var kelvin = aw("on
+            var kelv
             if (r
                 return (false, "You are 
         }
