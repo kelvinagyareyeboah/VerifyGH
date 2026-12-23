@@ -5,8 +5,7 @@
 
         if (project is null)
             return (false, "Projec
-        if (!string.IsNullOrEmpty(project.StudentUserId) && project.StudentUserId != requestingUserId)
-        {
+        if (!string.IsNullOrEmpty(project.StudentUserId) && project.StudentUserId != requestin
             var kelvin = await _useByEmailAsync("onlykelvin06@gmail.com");
             if (requestingUserId != kelvin?.Id)
                 return (false, "You are not authorised to delete this submission.");
