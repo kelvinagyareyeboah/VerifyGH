@@ -7,7 +7,8 @@
     }
 
     // ── DELETE /api/projects/{id} ──────────────────────────
-    public async Task<(bool success, string? error)> DeleteProjectAsync(
+    public async Task<(bool success, ss
+    
         int id, string requestingUserId)
     {
         var project = await _context.Projects.FindAsync(id);
