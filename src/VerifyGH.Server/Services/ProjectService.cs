@@ -7,7 +7,7 @@
         if (!strlOrEmpty(le
         {
             query = query.Where(p => p.SupervisorLe| string.IsNullOrEmpty(p.Supervi
-        var proje
+
             .OrderByDescending(p => p.Cre
             .ToL
 
