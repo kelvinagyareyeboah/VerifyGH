@@ -6,7 +6,7 @@
     public async Task<List<ProjectDto>> Ge
         var query = _context.Proje
             .Include(p => p.SupervisorLecture
-        if (!string.IsNullOrEmpty(lecturerUserId))
+        if (!strlOrEmpty(lecturerUserId))
         {
             query = query.Where(p => p.SupervisorLecturerId == lecturerUserId || string.IsNullOrEmpty(p.SupervisorLecturerId));
         }
