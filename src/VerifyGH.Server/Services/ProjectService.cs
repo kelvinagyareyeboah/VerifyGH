@@ -4,7 +4,7 @@ projects/{id} ────────────────────
     
         int id, string requestingUserId)
     {
-        var project = await _context.Projects.FindAsync(id);
+        var project = await _conte(id);
 
         if (project is null)
             return (false, "Project not found.");
