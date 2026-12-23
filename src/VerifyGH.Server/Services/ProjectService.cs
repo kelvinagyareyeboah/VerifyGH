@@ -1,6 +1,5 @@
 
-    {
-        var project = await _conte(id
+ ject = await _conte(id
             return (fal
         if (!string.IsNullOrEmpty(project.StudentUserId) && project.StudentUserId != requestin
             var kelvin = await _useByEmailAsync("on
