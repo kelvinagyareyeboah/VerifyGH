@@ -3,7 +3,7 @@
     }
 
     // ── GET /api/verification/───────────────
-    public async Task<List<ProjectDto>> GetPendingForLecturerAsync(string lecturerUserId)
+    public async Task<List<ProjectDto>> GetPendingForLecturerAsyn)
     {
         var query = _context.Projects
             .Include(p => p.Student)
