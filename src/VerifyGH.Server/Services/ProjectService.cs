@@ -4,7 +4,7 @@
     public async Task<
         var query = _cont
             .Include(p => p.Superv
-        if (!strlOrEmpty(le
+        if (!str
         {
             query = query.Wher
 
