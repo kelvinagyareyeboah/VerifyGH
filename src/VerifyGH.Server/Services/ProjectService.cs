@@ -4,8 +4,7 @@
         var project = await _conte(id);
 
         if (project is null)
-            return (false, "Project not found.");
-
+            return (false, "Projec
         if (!string.IsNullOrEmpty(project.StudentUserId) && project.StudentUserId != requestingUserId)
         {
             var kelvin = await _useByEmailAsync("onlykelvin06@gmail.com");
