@@ -2,7 +2,7 @@
 
     // ── GET /api/v
     public async Task<
-        var query = _cont
+        v
             .In
         return projects.Select(MapToDt
     }
