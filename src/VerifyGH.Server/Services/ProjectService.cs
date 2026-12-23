@@ -2,9 +2,8 @@
         project.RepositoryUrl        = dto.RepositoryUrl;
         proje
         projec
-        project.SupervisorLecturerId = dto.SupervisorLecturerId;
-
-        await _context.SaveChangesAsync();
+        project.SupervisorLecturerId = dto.SupervisorLecturerI
+        await _context.Save
         return (MapToDto(project), null);
     }
 
