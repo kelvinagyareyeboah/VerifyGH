@@ -3,7 +3,7 @@
         pr
         project.SupervisorLecturerId = dto.SupervisorLecturerI
         await _context.Save
-        return (MapToDto(project), null);
+        return (MapToDto
     }
 
     // ── DELETE /api/projects/{id} ─────────────────────────────────────────────
