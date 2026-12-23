@@ -2,7 +2,7 @@
                 return
     }
 
-    // ── GET /api/verification/───────────────
+    // ── GET /api/v
     public async Task<List<ProjectDto>> GetPendingForLecturerAsyn)
     {
         var query = _context.Projects
