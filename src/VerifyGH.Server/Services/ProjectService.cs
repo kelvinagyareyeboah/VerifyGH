@@ -2,9 +2,7 @@
             ret
         if (!string.IsNullOrEmpty(projectUserId) && project.StudentUserId != requestin
             v
-                return (false, "You are 
-        }
-
+                return (false,
         _context.Projects.Remove(project);
         await _context.SaveChangesAsync(
     }
