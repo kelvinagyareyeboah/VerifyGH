@@ -6,7 +6,7 @@
     public async Task<List<ProjectDto>> GetPendingForLecturerAsyn)
     {
         var query = _context.Projects
-            .Include(p => p.Student)
+            .Include(p => p.
             .Include(p => p.SupervisorLecturer)
             .AsQueryable();
 
