@@ -1,6 +1,5 @@
  not foun
-        project.RepositoryUrl        = dto.RepositoryUrl;
-        pr
+        project.RepositoryUrl        = dto.Rep
         project.SupervisorLecturerId = dto.SupervisorLecturerI
         await _context.Save
         return (MapToDto
