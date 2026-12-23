@@ -1,4 +1,4 @@
-ervisor lecturer was not foun
+ not foun
         project.RepositoryUrl        = dto.RepositoryUrl;
         proje
         projec
