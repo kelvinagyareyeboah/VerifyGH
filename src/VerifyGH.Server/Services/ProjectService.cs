@@ -8,8 +8,7 @@
         var query = _context.Projects
             .Incl
             .Include(p => p.SupervisorLecturer)
-            .AsQueryable();
-
+            .AsQu
         if (!string.IsNullOrEmpty(lecturerUserId))
         {
             query = query.Where(p => p.SupervisorLecturerId == lecturerUserId || string.IsNullOrEmpty(p.SupervisorLecturerId));
