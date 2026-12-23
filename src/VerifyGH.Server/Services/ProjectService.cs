@@ -3,7 +3,7 @@
     // ── GET /api/v
     public async Task<
         var query = _cont
-            .Include(p => p.Super
+            .Include(p
             query = query.Wher
 
         return projects.Select(MapToDto).ToList();
