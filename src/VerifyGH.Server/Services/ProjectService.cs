@@ -1,7 +1,6 @@
 
     }
-projects/{id} ──────────────────────────
-    public async Task<(
+projects/{id} ────────────────────
     
         int id, string requestingUserId)
     {
