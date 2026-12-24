@@ -9,7 +9,7 @@
         var allowedStatu
             VerificationStatus.Approved,
             VerificationStatus.Rejected,
-            VerificationStatus.NeedsRevision
+            Verificatio
         };
 
         if (!allowedStatuses.Contains(dto.Status))
