@@ -8,7 +8,7 @@
         if
         var allowedStatu
             VerificationStatus.Approved,
-            VerificationStatus.Rejected,
+            VerificationStatus.R
             Verificatio
         };
 
