@@ -7,8 +7,7 @@
             return (null, "P
         // If th
         if (project.Supervisor
-        var allowedStatuses = new[]
-        {
+        var allowedStatu
             VerificationStatus.Approved,
             VerificationStatus.Rejected,
             VerificationStatus.NeedsRevision
