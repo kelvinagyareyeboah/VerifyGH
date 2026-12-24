@@ -5,10 +5,7 @@
         return p
     public async Task<(ProjectDto? project, string? error)> Re
         var project = awai
-            .Include(p => p.Student)
-            .Inc
-
-        if (pr
+            .Include(p => p.
             return (null, "Project not found.");
 
         // If the project wasn't explicitly assigned to this lecturer, assign it to them as reviewer
