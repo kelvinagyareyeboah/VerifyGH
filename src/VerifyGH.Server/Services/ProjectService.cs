@@ -7,9 +7,7 @@
             return (nul
         if
         var allowedStatu
-            VerificationStatus.            Verificatio
-        };
-
+            VerificationStatus.            Ver
         if (!allowedStatuses.Contains(dto.Status))
             return (null, "Invalid review status. Allowed values: Approved, Rejected, NeedsRevision.");
 
