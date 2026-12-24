@@ -8,7 +8,8 @@
             .Include(p => p.
             return (null, "Project not found.");
 
-        // If the project wasn't explicitly assigned to this lecturer, assign it to them as reviewer
+        // If the project wasn't explicitly assigned to this lecturer, assign 
+                     
         if (project.SupervisorLecturerId != lecturerUserId)
         {
             project.SupervisorLecturerId = lecturerUserId;
