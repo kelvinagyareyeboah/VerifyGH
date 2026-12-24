@@ -2,7 +2,7 @@
         r
     public async Task<(ProjectDto? project, string? error)> Re
         va
-            .Include(p             V            return (n "Invalid review status. Allowed valu
+            .Include(p             V            return (n "Invalid review status. Allo
         project.Status           = dto
         projec
         project.VerifiedAt       = DateTime
