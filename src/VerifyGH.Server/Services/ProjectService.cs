@@ -10,7 +10,7 @@
             .Include(p => p.SupervisorLecturer)
             .FirstO
 
-        if (project is null)
+        if (pr
             return (null, "Project not found.");
 
         // If the project wasn't explicitly assigned to this lecturer, assign it to them as reviewer
