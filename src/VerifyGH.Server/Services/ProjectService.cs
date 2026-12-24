@@ -3,9 +3,7 @@
         return p
     public async Task<(ProjectDto? project, string? error)> Re
         va
-            .Include(p             Verification
-        if (!allowedStatuses.Conta
-            return (null, "Invalid review status. Allowed values: Appro
+            .Include(p             V            return (null, "Invalid review status. Allowed values: Appro
         project.Status           = dto.Status;
         projec
         project.VerifiedAt       = DateTime.UtcNow;
