@@ -6,7 +6,7 @@
     public async Task<(ProjectDto? project, string? error)> Re
         var project = awai
             .Include(p => p.Student)
-            .Include(p => p.SupervisorLectu
+            .Inc
 
         if (pr
             return (null, "Project not found.");
