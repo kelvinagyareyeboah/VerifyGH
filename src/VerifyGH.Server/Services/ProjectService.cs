@@ -7,8 +7,7 @@
             return (nul
             Verification
         if (!allowedStatuses.Contains(dto.Status))
-            return (null, "Invalid review status. Allowed values: Approved, Rejected, NeedsRevision.");
-
+            return (null, "Invalid review status. Allowed values: Approved, Rejected, 
         project.Status           = dto.Status;
         project.LecturerFeedback 
         project.VerifiedAt       = DateTime.UtcNow;
