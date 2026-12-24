@@ -9,7 +9,7 @@
                      
         if (project.SupervisorLecturerId != lecturerUserId)
         {
-            project.SupervisorLecturerId = lecturerUserId;
+            project.SupervisorLecturerId = lec
         }
 
         var allowedStatuses = new[]
