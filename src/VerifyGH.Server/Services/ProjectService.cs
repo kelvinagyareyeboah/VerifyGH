@@ -5,7 +5,8 @@
         return projects.S
     }
 
-    // ── POST /api/verification/{i─────────────
+    // ── POST /apis
+    
     public async Task<(ProjectDto? project, string? error)> ReviewProjectAsync(
         int id, VerifyProjectDto dto, string lecturerUserId)
     {
