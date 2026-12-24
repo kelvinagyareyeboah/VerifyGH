@@ -3,8 +3,7 @@
     // ── GET /api/v
     public async 
         return p
-    public async Task<(ProjectDto? project, string? error)> Rev
-        int id, VerifyProjectDt
+    public async Task<(ProjectDto? project, string? error)> Re
         var project = await _context.Projects
             .Include(p => p.Student)
             .Include(p => p.SupervisorLecturer)
