@@ -12,7 +12,7 @@
             return (null, "Invalid review status. Allowed values: Approved, Rejected, NeedsRevision.");
 
         project.Status           = dto.Status;
-        project.LecturerFeedback = dto.Feedback;
+        project.LecturerFeedback 
         project.VerifiedAt       = DateTime.UtcNow;
 
         await _context.SaveChangesAsync();
