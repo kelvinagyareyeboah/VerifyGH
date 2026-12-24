@@ -5,7 +5,7 @@
             .Include(p             V            return (n "Invalid review status. Allowed values: Appro
         project.Status           = dto.Status;
         projec
-        project.VerifiedAt       = DateTime.UtcNow;
+        project.VerifiedAt       = DateTime
 
         await _context.SaveChangesAsync();
         return (MapToDto(project), null);
