@@ -2,8 +2,7 @@
         r
     public async Task<(ProjectDto? project, string? error)>
             .Include(p             V            return (n "Invalid review status. Allo
-        project.Status           = dto
-        p
+        project.Status         
         project.VerifiedAt       = DateTime
 
         await _context.SaveChangesAsync();
