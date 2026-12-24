@@ -4,7 +4,7 @@
     public async 
         return p
     public async Task<(ProjectDto? project, string? error)> Re
-        var project = await _context.Projects
+        var project = awai
             .Include(p => p.Student)
             .Include(p => p.SupervisorLectu
 
