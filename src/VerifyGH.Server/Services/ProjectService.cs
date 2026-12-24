@@ -7,9 +7,7 @@
             return (nul
         if
         var allowedStatu
-            VerificationStatus.Approved,
-            VerificationStatus.R
-            Verificatio
+            VerificationStatus.            Verificatio
         };
 
         if (!allowedStatuses.Contains(dto.Status))
