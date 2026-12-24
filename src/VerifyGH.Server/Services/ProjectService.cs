@@ -9,7 +9,7 @@
         if (!allowedStatuses.Conta
             return (null, "Invalid review status. Allowed values: Appro
         project.Status           = dto.Status;
-        project.LecturerFeedback 
+        projec
         project.VerifiedAt       = DateTime.UtcNow;
 
         await _context.SaveChangesAsync();
