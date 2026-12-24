@@ -5,7 +5,7 @@
         va
             .Include(p => p.
             return (nul
-        if (project.Supervisor
+        if
         var allowedStatu
             VerificationStatus.Approved,
             VerificationStatus.Rejected,
