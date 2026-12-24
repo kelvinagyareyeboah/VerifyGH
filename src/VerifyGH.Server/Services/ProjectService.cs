@@ -5,7 +5,7 @@
         va
             .Include(p => p.
             return (null, "P
-        // If the project wasn't 
+        // If th
         if (project.SupervisorLectu
             projec
 
