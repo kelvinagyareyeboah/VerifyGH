@@ -12,7 +12,7 @@
         var project = await _context.Projects
             .Include(p => p.Student)
             .Include(p => p.SupervisorLecturer)
-            .FirstOrDefaultAsync(p => p.Id == id);
+            .FirstOrDefaultAsync(p
 
         if (project is null)
             return (null, "Project not found.");
