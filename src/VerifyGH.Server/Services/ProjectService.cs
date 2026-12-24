@@ -2,10 +2,7 @@
 
     // ── GET /api/v
     public async 
-        return projects.S
-    }
-    /
-    
+        return p
     public async Task<(ProjectDto? project, string? error)> Rev
         int id, VerifyProjectDto dto, string lecturerUserId)
     {
