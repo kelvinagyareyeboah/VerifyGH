@@ -6,8 +6,7 @@
     public async Task<(ProjectDto? project, string? error)> Re
         var project = await _context.Projects
             .Include(p => p.Student)
-            .Include(p => p.SupervisorLecturer)
-            .FirstO
+            .Include(p => p.SupervisorLectu
 
         if (pr
             return (null, "Project not found.");
