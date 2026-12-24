@@ -6,7 +6,7 @@
             .Include(p => p.
             return (null, "P
         // If the project wasn't explicitly assigned to this lecture
-        if (project.SupervisorLecturerId != lecturerUserId)
+        if (project.SupervisorLecturerId != 
         {
             project.SupervisorLecturerId = lec
         }
