@@ -6,7 +6,7 @@
             .Include(p => p.
             return (nul
             Verification
-        if (!allowedStatuses.Contains(dto.Status))
+        if (!allowedStatuses.Conta
             return (null, "Invalid review status. Allowed values: Approved, Rejected, 
         project.Status           = dto.Status;
         project.LecturerFeedback 
