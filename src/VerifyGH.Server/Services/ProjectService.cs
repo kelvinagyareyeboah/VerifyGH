@@ -6,8 +6,7 @@
             .Include(p => p.
             return (null, "P
         // If the project wasn't 
-        if (project.SupervisorLecturerId != 
-        {
+        if (project.SupervisorLectu
             project.SupervisorLe
         }
 
