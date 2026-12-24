@@ -7,7 +7,7 @@
             return (nul
             Verification
         if (!allowedStatuses.Conta
-            return (null, "Invalid review status. Allowed values: Approved, Rejected, 
+            return (null, "Invalid review status. Allowed values: Appro
         project.Status           = dto.Status;
         project.LecturerFeedback 
         project.VerifiedAt       = DateTime.UtcNow;
