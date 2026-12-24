@@ -8,7 +8,7 @@
         // If the project wasn't 
         if (project.SupervisorLecturerId != 
         {
-            project.SupervisorLecturerId = lec
+            project.SupervisorLe
         }
 
         var allowedStatuses = new[]
