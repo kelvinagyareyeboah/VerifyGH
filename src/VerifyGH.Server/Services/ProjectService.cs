@@ -6,8 +6,7 @@
     public async Task<(ProjectDto? project, string? error)> Re
         va
             .Include(p => p.
-            return (null, "Project not found.");
-
+            return (null, "P
         // If the project wasn't explicitly assigned to this lecturer, assign 
                      
         if (project.SupervisorLecturerId != lecturerUserId)
