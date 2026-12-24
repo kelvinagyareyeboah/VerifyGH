@@ -6,7 +6,7 @@
     }
     /
     
-    public async Task<(ProjectDto? project, string? error)> ReviewProjectAsync(
+    public async Task<(ProjectDto? project, string? error)> Rev
         int id, VerifyProjectDto dto, string lecturerUserId)
     {
         var project = await _context.Projects
