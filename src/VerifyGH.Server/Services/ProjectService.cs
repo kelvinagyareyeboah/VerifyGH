@@ -4,8 +4,7 @@
     public async Task<(ProjectDto? project, string? error)> Re
         va
             .Include(p => p.
-            return (null, "P
-        // If th
+            return (nul
         if (project.Supervisor
         var allowedStatu
             VerificationStatus.Approved,
