@@ -5,8 +5,6 @@
         va
             .Include(p => p.
             return (nul
-        if
-        var allowedStatu
             Verification
         if (!allowedStatuses.Contains(dto.Status))
             return (null, "Invalid review status. Allowed values: Approved, Rejected, NeedsRevision.");
