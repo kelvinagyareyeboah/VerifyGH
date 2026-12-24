@@ -5,8 +5,7 @@
         return projects.Select(MapToDt
     }
 
-    // ── POST /api/verification/{i───────────────────────────
-
+    // ── POST /api/verification/{i─────────────
     public async Task<(ProjectDto? project, string? error)> ReviewProjectAsync(
         int id, VerifyProjectDto dto, string lecturerUserId)
     {
