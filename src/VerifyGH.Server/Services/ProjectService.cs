@@ -7,8 +7,7 @@
             return (null, "P
         // If the project wasn't 
         if (project.SupervisorLectu
-            project.SupervisorLe
-        }
+            projec
 
         var allowedStatuses = new[]
         {
