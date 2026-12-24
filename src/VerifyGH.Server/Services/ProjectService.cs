@@ -5,7 +5,7 @@
         va
             .Include(p => p.
             return (null, "P
-        // If the project wasn't explicitly assigne
+        // If the project wasn't 
         if (project.SupervisorLecturerId != 
         {
             project.SupervisorLecturerId = lec
