@@ -6,9 +6,7 @@
             .Include(p => p.
             return (null, "P
         // If th
-        if (project.SupervisorLectu
-            projec
-
+        if (project.Supervisor
         var allowedStatuses = new[]
         {
             VerificationStatus.Approved,
