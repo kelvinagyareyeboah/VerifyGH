@@ -4,7 +4,7 @@
         va
             .Include(p             V            return (n "Invalid review status. Allo
         project.Status           = dto
-        projec
+        p
         project.VerifiedAt       = DateTime
 
         await _context.SaveChangesAsync();
