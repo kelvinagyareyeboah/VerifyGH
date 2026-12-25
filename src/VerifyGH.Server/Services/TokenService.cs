@@ -5,7 +5,7 @@ using Microsoft.AspNetCore.Identity;
 using Microsoft.IdentityModel.Tokens;
 using Verify
 
-namespace VerifyGH.Server.Services;
+namespace Verify
 
 public class 
 {
