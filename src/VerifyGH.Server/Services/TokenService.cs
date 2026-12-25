@@ -1,4 +1,4 @@
-configurat    public async Task<(string Token, DateTime Expiration)> GenerateJwtTokenAsync(Applicatio        var jwtSettings = _configuration.GetSection("JwtSettings");
+Time Expiration)> GenerateJwtTokenAsync(Applicatio        var jwtSettings = _configuration.GetSection("JwtSettings");
         var secret = jwtSettings["Secret"] ?? "VerifyGH_Default_Secret_Key_Fallback_32chars!";
         var issuer = jwtSettings["Issuer"] ?? "VerifyGHServer";
         var audience = "] ?? "VerifyGHClient";
