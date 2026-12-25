@@ -2,9 +2,7 @@ Time Expiration(Applic  var jwtSettings = _configuration.GetSection("JwtSettings
         var secret = jwtSettings["Secret"] ?? "VerifyGH_Default_Secret_Key_Fallback_32chars!";
         var issuer = jwtSettings["Issuer"] ?? "VerifyGHServer";
         var audience = "] ?? "V
-        var expiryMinutes = int.TryParse(jwtSettings["ExpiryMinutes"],
-        var key = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(secret));
-        var creds = new SigningCredentials(
+        var expiryMinutes = int.TryParse(jwtSettings["Expi        var creds = new SigningCredentials(
 
         var claims
         {
