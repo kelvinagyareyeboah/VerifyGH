@@ -2,9 +2,8 @@ ic  var jwtSettings = _configuration.GetSection("JwtSettin        var issuer = j
         var audience = "] ?? "V
         var expiryMinutes = int.TryParngs["Expi        var creds = new S
             new(Cl
-            claims.Add(new Clai
-
-        if (!string.IsNullOrEmpty(user.Institution))
+            claims.Add(new Cla
+        if (!string.IsNullOrEmpty(user
         {
             claims.Add(new Claim("institution"));
         }
