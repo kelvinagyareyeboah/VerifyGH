@@ -6,14 +6,8 @@ ic  var jwtSettings = _configuration.GetSection("JwtSettin        var issuer = j
             claims.A
         // Add ASP.NET Ide        foreach (var role
             if (!claims.Any(c => c.Ty
-                claims.Add(new Claim(Clai
-            }
-        }
-
-        var expiration = DateTime.UtcNow.AddMinutes(expiryMinutes);
-
-        var tokenDescriptor = new SecurityTokenDescriptor
-        {
+                claims.Add(new Clai
+        var expiration = DateTime.UtcNow.AddMinutes(expiryMinute        {
             Subject = new ClaimsIdentity(claims),
             Expires = expiration,
             Issuer = issuer,
