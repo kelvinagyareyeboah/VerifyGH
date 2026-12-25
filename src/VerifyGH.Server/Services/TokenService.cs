@@ -1,6 +1,4 @@
-er;
-
-    public TokenService(IConfiguration configuration, UserManager<ApplicationUser> userManager)
+ice(IConfiguration configuration, UserManager<ApplicationUser> userManager)
     {
         _configuration = configurat    public async Task<(string Token, DateTime Expiration)> GenerateJwtTokenAsync(Applicatio        var jwtSettings = _configuration.GetSection("JwtSettings");
         var secret = jwtSettings["Secret"] ?? "VerifyGH_Default_Secret_Key_Fallback_32chars!";
