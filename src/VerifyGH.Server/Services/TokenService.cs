@@ -8,7 +8,7 @@ ic  var jwtSettings = _configuration.GetSection("JwtSettin        var issuer = j
         // Add ASP.NET Ide        foreach (var role in roles)
         {
             if (!claims.Any(c => c.Type == 
-                claims.Add(new Claim(ClaimTypes.Role, role));
+                claims.Add(new Claim(Clai
             }
         }
 
