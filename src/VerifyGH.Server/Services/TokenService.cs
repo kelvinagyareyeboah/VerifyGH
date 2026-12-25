@@ -5,8 +5,6 @@ ic  var jwtSettings = _configuration.GetSection("JwtSettin        var issuer = j
             claims.
         {
             claims.Add(new Claim("i
-            claims.Add(ne
-
         // Add ASP.NET Identity roles as role claims
         var roles = await _userManager.GetRolesAsync(user);
         foreach (var role in roles)
