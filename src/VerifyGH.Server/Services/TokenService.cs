@@ -4,7 +4,7 @@ ic  var jwtSettings = _configuration.GetSection("JwtSettin        var issuer = j
             new(ClaimTypes.NameIdentifi
             new(JwtReg
             new(JwtRegisteredClaimNames.Jti,
-            new("role", 
+        
 
         {
             claims.Add(new Claim("student_id", user.StudentId));
