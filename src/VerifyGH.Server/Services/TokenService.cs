@@ -1,5 +1,4 @@
-
-using System.Security.Claims;
+.Security.Claims;
 using System.Text;
 using Microsoft.AspNetCore.Identity;
 using     private readonly UserManager<ApplicationUser> _userManager;
