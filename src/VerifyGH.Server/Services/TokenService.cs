@@ -3,8 +3,7 @@ only UserManager<ApplicationUser> _userManager;
     public TokenService(IConfiguration configuration, UserManager<ApplicationUser> userManager)
     {
         _configuration = configuration;
-        _userManager = userManager;
-    }
+        _userManage
 
     public async Task<(string Token, DateTime Expiration)> GenerateJwtTokenAsync(ApplicationUser user)
     {
