@@ -3,7 +3,7 @@ ic  var jwtSettings = _configuration.GetSection("JwtSettin        var issuer = j
         var expiryMinutes = int.TryParse(jwtSettings["Expi        var creds = new S
             new(ClaimTypes.NameIdentifi
             new(JwtReg
-            new(ClaimType
+        
             new(ClaimTypes.Name, strin
             new(JwtRegisteredClaimNames.Jti,
             new("role", 
