@@ -5,9 +5,8 @@ ic  var jwtSettings = _configuration.GetSection("JwtSettin        var issuer = j
             claims.Ad
         if (!string.IsNullOrEmpty(user
         {
-            claims.Add(new Claim("in
-        if (!stri
-            claims.Add(new Claim("department", user.Department));
+            claims.Add(new Claim("i
+            claims.Add(new Claim("department", user.D
         }
 
         // Add ASP.NET Identity roles as role claims
