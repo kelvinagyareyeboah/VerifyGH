@@ -1,8 +1,7 @@
 ic  var jwtSettings = _configuration.GetSection("JwtSettin        var issuer = jwtSettings["Issuer"] ?? "VerifyGHServer";
         var audience = "] ?? "V
         var expiryMinutes = int.TryParngs["Expi        var creds = new S
-            new(Cl
-            claims.
+        
         {
             claims.A
         // Add ASP.NET Ide        foreach (var role in roles)
