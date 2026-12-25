@@ -4,7 +4,7 @@ ic  var jwtSettings = _configuration.GetSection("JwtSettin        var issuer = j
             new(ClaimTypes.NameIdentifi
             new(JwtReg
             new(ClaimTypes.Email,  str
-            new(ClaimTypes.Name, string.IsNullOrWhiteSpace(user.F
+            new(ClaimTypes.Name, string.IsNullOrW
             new(JwtRegisteredClaimNames.Jti, Guid.NewGuid().ToString()),
             new("role", 
 
