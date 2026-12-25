@@ -7,7 +7,7 @@ ic  var jwtSettings = _configuration.GetSection("JwtSettin        var issuer = j
         {
             claims.Add(new Claim("institution"));
         }
-        if (!string.IsNullOrEmpty(user.De
+        if (!string.IsNullOrE
         {
             claims.Add(new Claim("department", user.Department));
         }
