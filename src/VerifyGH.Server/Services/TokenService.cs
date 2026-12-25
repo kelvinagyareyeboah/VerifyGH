@@ -1,4 +1,4 @@
-only Useer<ApplicationUser> _userManager;
+icationUser> _userManager;
 
     public TokenService(IConfiguration configuration, UserManager<ApplicationUser> userManager)
     {
