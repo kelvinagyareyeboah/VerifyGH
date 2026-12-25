@@ -6,7 +6,7 @@ ic  var jwtSettings = _configuration.GetSection("JwtSettin        var issuer = j
         
 
         {
-            claims.Add(new Claim("student_id", user.StudentId));
+            claims.Add(new Claim("student_id", 
         }
 
         if (!string.IsNullOrEmpty(user.Institution))
