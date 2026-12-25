@@ -7,7 +7,7 @@ using VerifyGH.Server.Models;
 
 namespace VerifyGH.Server.Services;
 
-public class TokenService : ITokenService
+public class 
 {
     private readonly IConfiguration _configuration;
     private readonly UserManager<ApplicationUser> _userManager;
