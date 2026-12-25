@@ -2,12 +2,7 @@
 using System.Security.Claims;
 using System.Text;
 using Microsoft.AspNetCore.Identity;
-using Microsoft.IdentityM
-
-namespac
-{
-    private readonly IConfiguration _configuration;
-    private readonly UserManager<ApplicationUser> _userManager;
+using     private readonly UserManager<ApplicationUser> _userManager;
 
     public TokenService(IConfiguration configuration, UserManager<ApplicationUser> userManager)
     {
