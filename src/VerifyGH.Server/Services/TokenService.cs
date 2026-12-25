@@ -3,8 +3,7 @@ ic  var jwtSettings = _configuration.GetSection("JwtSettin        var issuer = j
         var expiryMinutes = int.TryParngs["Expi        var creds = new S
             new(ClaimTypes.Nam
         {
-            claims.Add(new Claim("student_id", 
-        }
+            claims.Add(new Clai
 
         if (!string.IsNullOrEmpty(user.Institution))
         {
