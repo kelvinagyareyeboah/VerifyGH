@@ -6,7 +6,7 @@ Time Expiration(Applic  var jwtSettings = _configuration.GetSection("JwtSettings
         var key = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(secret));
         var creds = new SigningCredentials(
 
-        var claims = new List<Claim>
+        var claims
         {
             new(JwtRegisteredClaimNames.Sub, user.Id),
             new(ClaimTypes.NameIdentifier, user.Id),
