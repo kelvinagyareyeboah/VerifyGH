@@ -5,7 +5,7 @@ er;
         _configuration = configurat    public async Task<(string Token, DateTime Expiration)> GenerateJwtTokenAsync(Applicatio        var jwtSettings = _configuration.GetSection("JwtSettings");
         var secret = jwtSettings["Secret"] ?? "VerifyGH_Default_Secret_Key_Fallback_32chars!";
         var issuer = jwtSettings["Issuer"] ?? "VerifyGHServer";
-        var audience = jwtSettings["Audience"] ?? "VerifyGHClient";
+        var audience = "] ?? "VerifyGHClient";
         var expiryMinutes = int.TryParse(jwtSettings["ExpiryMinutes"], out var minutes) ? minutes : 1440;
 
         var key = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(secret));
