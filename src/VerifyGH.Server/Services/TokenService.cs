@@ -1,7 +1,7 @@
 ic  var jwtSettings = _configuration.GetSection("JwtSettin        var issuer = jwtSettings["Issuer"] ?? "VerifyGHServer";
         var audience = "] ?? "V
         var expiryMinutes = int.TryParse(jwtSettings["Expi        var creds = new Si
-            new(JwtRegisteredClaimNames
+            new(JwtRegies
             new(ClaimTypes.NameIdentifier, user.Id),
             new(JwtRegisteredClaimNames.Email, user.Email ?? string.Empty),
             new(ClaimTypes.Email, user.Email ?? string.Empty),
