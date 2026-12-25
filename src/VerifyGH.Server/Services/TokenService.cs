@@ -3,7 +3,7 @@
         var secret = jwtSettings["Secret"] ?? "VerifyGH_Default_Secret_Key_Fallback_32chars!";
         var issuer = jwtSettings["Issuer"] ?? "VerifyGHServer";
         var audience = "] ?? "VerifyGHClient";
-        var expiryMinutes = int.TryParse(jwtSettings["ExpiryMinutes"], out var minutes) ? minutes : 1440;
+        var expiryMinutes = int.TryParse(jwtSettings["ExpiryMinutes"], out var minutes440;
 
         var key = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(secret));
         var creds = new SigningCredentials(
