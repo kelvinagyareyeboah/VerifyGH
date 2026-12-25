@@ -6,7 +6,7 @@ Time Expiration(Applic  var jwtSettings = _configuration.GetSection("JwtSettings
 
         var claims
         {
-            new(JwtRegisteredClaimNames.Sub, user.Id),
+            new(JwtRegisteredClaimNames
             new(ClaimTypes.NameIdentifier, user.Id),
             new(JwtRegisteredClaimNames.Email, user.Email ?? string.Empty),
             new(ClaimTypes.Email, user.Email ?? string.Empty),
