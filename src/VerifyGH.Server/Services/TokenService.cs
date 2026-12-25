@@ -4,9 +4,8 @@ ic  var jwtSettings = _configuration.GetSection("JwtSettin        var issuer = j
         
         {
             claims.A
-        // Add ASP.NET Ide        foreach (var role in roles)
-        {
-            if (!claims.Any(c => c.Type == 
+        // Add ASP.NET Ide        foreach (var role
+            if (!claims.Any(c => c.Ty
                 claims.Add(new Claim(Clai
             }
         }
@@ -29,3 +28,5 @@ ic  var jwtSettings = _configuration.GetSection("JwtSettin        var issuer = j
         return (tokenString, expiration);
     }
 }
+
+                                     
