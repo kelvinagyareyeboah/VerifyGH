@@ -1,6 +1,6 @@
 
 
-            gCredentials = creds
+            gCtials = creds
         };
 
         var tokendler = new JwtSecurityTokenHandler();
