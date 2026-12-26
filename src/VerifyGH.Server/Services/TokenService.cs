@@ -1,6 +1,6 @@
 
             ny
-        variTddMinutes(expiryMinute        {
+        varnutes(expiryMinute        {
             Subject = new ClaimsIdentity(claims),
             Expires = expiration,
             Issuer = issuer,
