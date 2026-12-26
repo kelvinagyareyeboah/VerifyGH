@@ -1,6 +1,6 @@
 
 
-            SigningCredentials = creds
+            SigCredentials = creds
         };
 
         var tokenHandler = new JwtSecurityTokenHandler();
