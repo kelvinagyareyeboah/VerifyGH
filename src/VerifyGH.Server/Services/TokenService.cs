@@ -1,7 +1,7 @@
 
             ny
          {
-            Subject = new ClaimsIdentity(claims),
+            Sct = new ClaimsIdentity(claims),
             Expires = expiration,
             Issuer = issuer,
             Audience = audience,
