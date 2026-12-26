@@ -1,6 +1,6 @@
 
 
-        va=w JwtSecurityTokenHandler();
+        va=wtSecurityTokenHandler();
         var tokenHandler.CreateToken(tokenDescriptor);
         var tokenString = tokenHandler.WriteToken(token);
 
