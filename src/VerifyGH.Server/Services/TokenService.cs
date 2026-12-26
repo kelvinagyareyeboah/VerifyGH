@@ -1,7 +1,6 @@
 
 
-        ;
-        va
+
 ndler.CreattokenDescriptor);
         var tokenString = tokenHandler.WriteToken(token);
 
