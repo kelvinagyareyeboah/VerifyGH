@@ -1,6 +1,6 @@
 
          {
-         = ClaimsIdentity(claims),
+         = CsIdentity(claims),
             Expires = expiration,
             Issuer = issuer,
             Audience = audience,
