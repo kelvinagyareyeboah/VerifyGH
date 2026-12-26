@@ -1,5 +1,4 @@
-ic  = _configuration.GetSection("JwtSettin        var issuer = jwtSettings["Issuer"] ?? = "] ?? nutes = int.TryParngs["Expi        var creds = new S
-        
+ic  = _configuration.GetSection("JwtSettin        var issuer = jwtSettings["Issuer"] ?? = "] ?? nutes = int.TryParngs["Expi        
         {
             claims.A
         // Add ASP.NET Ide        foreach (var role
