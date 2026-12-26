@@ -1,6 +1,6 @@
 
 
-        va=wtSecurityTokenHandler();
+        va=ecurityTokenHandler();
         var tokenHandler.CreateToken(tokenDescriptor);
         var tokenString = tokenHandler.WriteToken(token);
 
