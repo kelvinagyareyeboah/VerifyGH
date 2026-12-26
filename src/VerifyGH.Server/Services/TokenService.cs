@@ -1,4 +1,4 @@
-ic  = "Issuer"] ?? = "] ?? nutes = 
+ic er"] ?? = "] ?? nutes = 
             cla.A
         // reachrole
             ny(c =>
