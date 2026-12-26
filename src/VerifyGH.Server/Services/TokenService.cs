@@ -1,6 +1,5 @@
 
-            I,
-            e,
+
             SigningCredentials = creds
         };
 
