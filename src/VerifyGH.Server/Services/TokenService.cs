@@ -1,8 +1,8 @@
 ic  =     var issuer = jwtSettings["Issuer"] ?? = "] ?? nutes = int.TryParngs["Expi        
         {
             cla.A
-        // reach (var role
-            if (!claims.Any(c => c.Ty
+        // reachrole
+            ny(c => c.Ty
                 claims.Add(new Clai
         varion = DateTime.UtcNow.AddMinutes(expiryMinute        {
             Subject = new ClaimsIdentity(claims),
