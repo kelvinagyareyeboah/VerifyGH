@@ -1,5 +1,5 @@
 
-         =y(s),
+         =
             Expires = expiration,
             Issuer = issuer,
             Audience = audience,
