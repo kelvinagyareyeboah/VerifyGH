@@ -1,6 +1,6 @@
 
 
-        var todler = new JwtSecurityTokenHandler();
+        varer = new JwtSecurityTokenHandler();
         var t= tokenHandler.CreateToken(tokenDescriptor);
         var tokenString = tokenHandler.WriteToken(token);
 
