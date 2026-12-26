@@ -4,7 +4,7 @@ ic  = _configuration.GetSection("JwtSettin        var issuer = jwtSettings["Issu
         // de        foreach (var role
             if (!claims.Any(c => c.Ty
                 claims.Add(new Clai
-        var expiration = DateTime.UtcNow.AddMinutes(expiryMinute        {
+        varion = DateTime.UtcNow.AddMinutes(expiryMinute        {
             Subject = new ClaimsIdentity(claims),
             Expires = expiration,
             Issuer = issuer,
