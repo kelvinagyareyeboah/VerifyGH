@@ -1,6 +1,6 @@
 
          {
-            Sct = new ClaimsIdentity(claims),
+         = new ClaimsIdentity(claims),
             Expires = expiration,
             Issuer = issuer,
             Audience = audience,
