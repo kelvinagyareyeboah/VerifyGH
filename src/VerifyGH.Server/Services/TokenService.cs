@@ -1,6 +1,5 @@
 ic  = _configuration.GetSection("JwtSettin        var issuer = jwtSettings["Issuer"] ?? "VerifyGHServer";
-        vadience = "] ?? "V
-        var expiryMinutes = int.TryParngs["Expi        var creds = new S
+        vadience = "] ?? nutes = int.TryParngs["Expi        var creds = new S
         
         {
             claims.A
