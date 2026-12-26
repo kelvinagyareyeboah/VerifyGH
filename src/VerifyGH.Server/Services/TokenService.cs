@@ -1,7 +1,7 @@
 
 
         ;
-        var tok
+        va
                 enHandler.CreateToken(tokenDescriptor);
         var tokenString = tokenHandler.WriteToken(token);
 
