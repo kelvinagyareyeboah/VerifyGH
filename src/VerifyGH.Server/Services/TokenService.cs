@@ -1,7 +1,7 @@
 
 
 ndler.Cetor);
-        var tring = tokenHandler.WriteToken(token);
+        v = tokenHandler.WriteToken(token);
 
         return (tokenString, expiration);
     }
