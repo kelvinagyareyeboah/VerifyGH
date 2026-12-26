@@ -3,7 +3,7 @@
             gCredentials = creds
         };
 
-        var tokenHandler = new JwtSecurityTokenHandler();
+        var tokendler = new JwtSecurityTokenHandler();
         var token = tokenHandler.CreateToken(tokenDescriptor);
         var tokenString = tokenHandler.WriteToken(token);
 
