@@ -1,6 +1,6 @@
 
             ny
-        variTiw.AddMinutes(expiryMinute        {
+        variTddMinutes(expiryMinute        {
             Subject = new ClaimsIdentity(claims),
             Expires = expiration,
             Issuer = issuer,
