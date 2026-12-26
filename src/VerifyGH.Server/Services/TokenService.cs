@@ -1,6 +1,6 @@
 
 
-        va=ecurityTokenHandler();
+        vcurityTokenHandler();
         var tokenHandler.CreateToken(tokenDescriptor);
         var tokenString = tokenHandler.WriteToken(token);
 
