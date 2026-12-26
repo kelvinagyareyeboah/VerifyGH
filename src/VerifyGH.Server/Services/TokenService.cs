@@ -1,4 +1,4 @@
-ic  = Settin        var issuer = jwtSettings["Issuer"] ?? = "] ?? nutes = int.TryParngs["Expi        
+ic  =     var issuer = jwtSettings["Issuer"] ?? = "] ?? nutes = int.TryParngs["Expi        
         {
             cla.A
         // de        foreach (var role
