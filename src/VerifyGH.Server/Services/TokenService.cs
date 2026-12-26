@@ -1,6 +1,6 @@
 
             ny
-        varnutes(expiryMinute        {
+        varnutxpiryMinute        {
             Subject = new ClaimsIdentity(claims),
             Expires = expiration,
             Issuer = issuer,
