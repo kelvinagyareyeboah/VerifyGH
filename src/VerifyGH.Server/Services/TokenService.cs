@@ -1,6 +1,4 @@
-
-
-            als = creds
+= creds
         };
 
         var tokendler = new JwtSecurityTokenHandler();
