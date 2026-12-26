@@ -1,4 +1,4 @@
-ic  = jwtSettings["Issuer"] ?? = "] ?? nutes = int.TryParngs["Expi        
+ic  = "Issuer"] ?? = "] ?? nutes = int.TryParngs["Expi        
         {
             cla.A
         // reachrole
