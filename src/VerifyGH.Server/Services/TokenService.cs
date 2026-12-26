@@ -1,7 +1,7 @@
 ic  = _configuration.GetSection("JwtSettin        var issuer = jwtSettings["Issuer"] ?? = "] ?? nutes = int.TryParngs["Expi        
         {
-            claims.A
-        // Add ASP.NET Ide        foreach (var role
+            cla.A
+        // de        foreach (var role
             if (!claims.Any(c => c.Ty
                 claims.Add(new Clai
         var expiration = DateTime.UtcNow.AddMinutes(expiryMinute        {
