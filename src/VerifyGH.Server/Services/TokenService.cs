@@ -1,6 +1,5 @@
 
-         =
-            es = expiration,
+         = expiration,
             Issuer = issuer,
             Audience = audience,
             SigningCredentials = creds
