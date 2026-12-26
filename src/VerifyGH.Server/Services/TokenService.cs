@@ -1,6 +1,6 @@
 
             ny
-        varre        {
+         {
             Subject = new ClaimsIdentity(claims),
             Expires = expiration,
             Issuer = issuer,
