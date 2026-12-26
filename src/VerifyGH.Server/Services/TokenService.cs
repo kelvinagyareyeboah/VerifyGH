@@ -4,7 +4,7 @@ ic  =     var issuer = jwtSettings["Issuer"] ?? = "] ?? nutes = int.TryParngs["E
         // reachrole
             ny(c => c.Ty
         dd(new Clai
-        varion = DateTim.UtcNow.AddMinutes(expiryMinute        {
+        variTim.UtcNow.AddMinutes(expiryMinute        {
             Subject = new ClaimsIdentity(claims),
             Expires = expiration,
             Issuer = issuer,
