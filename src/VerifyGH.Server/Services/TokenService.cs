@@ -1,5 +1,4 @@
-ic  = _configuration.GetSection("JwtSettin        var issuer = jwtSettings["Issuer"] ?? "VerifyGHServer";
-        vadience = "] ?? nutes = int.TryParngs["Expi        var creds = new S
+ic  = _configuration.GetSection("JwtSettin        var issuer = jwtSettings["Issuer"] ?? = "] ?? nutes = int.TryParngs["Expi        var creds = new S
         
         {
             claims.A
