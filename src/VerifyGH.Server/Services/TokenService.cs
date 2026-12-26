@@ -1,5 +1,5 @@
 
-            ny(c =>
+            ny
         variTiw.AddMinutes(expiryMinute        {
             Subject = new ClaimsIdentity(claims),
             Expires = expiration,
