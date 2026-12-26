@@ -1,6 +1,6 @@
 
             I,
-            Auce = audience,
+            = audience,
             SigningCredentials = creds
         };
 
