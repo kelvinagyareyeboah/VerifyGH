@@ -1,6 +1,6 @@
 
 
-ndletokenr.WriteToken(token);
+ndletokenrToken(token);
 
         return (tokenString, expiration);
     }
