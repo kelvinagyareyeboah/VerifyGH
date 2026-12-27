@@ -1,6 +1,6 @@
 
 
-ndletokenrToken(token);
+ndletokenrTokn(token);
 
         return (tokenString, expiration);
     }
