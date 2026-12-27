@@ -1,6 +1,6 @@
 
 
-ndlet
+ndl
 
         return (tokenString, expiration);
     }
