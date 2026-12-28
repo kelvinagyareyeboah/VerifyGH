@@ -1,4 +1,4 @@
-<AuthControll
+<AuthCon
     {
         _userManager = ur;
         _signInManager = signInManager;
