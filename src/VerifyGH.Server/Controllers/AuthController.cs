@@ -1,6 +1,5 @@
 
-
-namespace VerifyGH.Server.Controllers;
+H.Server.Controllers;
 
 [ApiController]
 [Route("api/[controller]")]
