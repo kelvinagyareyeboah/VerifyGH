@@ -1,6 +1,6 @@
 
     [AllowAnonymous]
-    [ProType(typeof(AuthResponseDto), StatusCodes.Status200OK)]
+    [ProType(typeof(Dto), StatusCodes.Status200OK)]
     [ProducesResponseAuthResponseDto), StatusCodes.Status400BadRequest)]
     public async Task<IAsister([FromBody] RegisterRequestDto model)
     {
