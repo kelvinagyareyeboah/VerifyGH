@@ -1,5 +1,4 @@
-
-    private readonly > _signInManager;
+ly > _signInManager;
     private readonly ITokenService _tokenService;
     private readonly ILogger<AuthController> _logger;
 
