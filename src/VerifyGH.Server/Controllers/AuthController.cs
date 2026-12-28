@@ -1,6 +1,4 @@
 
-
-[ApiController]
 [Route("api/[controller]")]
 public class AuthController : ControllerBase
 {
