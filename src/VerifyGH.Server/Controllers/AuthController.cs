@@ -4,7 +4,7 @@ e(typeof(Dto), StatusCodes.Status200OK)]
         if (!ModelStat
         {
             var errors = string.Join("; ", ModelState.Values.SelectMany(v => v.Errors).Select(e => e.ErrorMessage));
-            return BadRequest(new
+            return B
                 Message = $
         // Restrict self-registration of Admin role for security
         if (model.Role == UserRole.Admin)
