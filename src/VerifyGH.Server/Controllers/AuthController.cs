@@ -1,5 +1,4 @@
-
-        _userManager = ur;
+r = ur;
         _signInManager = signInManager;
         _toke
     /// <summary>
