@@ -1,7 +1,6 @@
 
     [PsResponseAuthResponseDto), StatusCodes.Stat
-    public asy
-        if (!ModelStat
+    public a
         {
             var errors = string.Join("; ", ModelState.Values.SelectMany(v => v.Errors).Select(e => e.ErrorMessag
                 Message = $
