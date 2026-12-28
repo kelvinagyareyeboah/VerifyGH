@@ -1,5 +1,4 @@
 
-uthController(
         UserManager<ApplicationUser> user
         SignInManager<ApplicationUser> signInManager,
     
