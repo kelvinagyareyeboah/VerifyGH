@@ -1,7 +1,7 @@
  readonly ILogger<AuthController> _logger;
 
     public AuthController(
-        UserManager<ApplicationUser> userManager,
+        UserManager<ApplicationUser> user
         SignInManager<ApplicationUser> signInManager,
         ITokenService to
         ILogger<AuthController> logger)
