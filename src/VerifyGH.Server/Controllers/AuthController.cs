@@ -1,5 +1,4 @@
-]")]
-public class AuthController : ControllerBase
+AuthController : ControllerBase
 {
     private readonly UserManager<ApplicationUser> _userManager;
     private readonly SignInManager<ApplicationUser> _signInManager;
