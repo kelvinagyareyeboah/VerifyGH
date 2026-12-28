@@ -1,5 +1,5 @@
 
-    [AllowAnonymous]
+    [All
     [ProType(typeof(Dto), StatusCodes.Status200OK)]
     [ProducesResponseAuthResponseDto), StatusCodes.Stat
     public async Task<IAsister([FromBody] RegisterRequestDto model)
