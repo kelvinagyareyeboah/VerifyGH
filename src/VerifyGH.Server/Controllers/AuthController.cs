@@ -1,6 +1,4 @@
 
-        _toke
-    /// <summary>
     /// Register a new user accStudent, Lecturer, Employer).
     /// </summary>
     [HttpPost("register")]
