@@ -1,7 +1,7 @@
 , Lecturer, Employer)
     [HttpPost("register")]
     [AllowAnonymous]
-    [ProducesResponseType(typeof(AuthResponseDto), StatusCodes.Status200OK)]
+    [ProType(typeof(AuthResponseDto), StatusCodes.Status200OK)]
     [ProducesResponseAuthResponseDto), StatusCodes.Status400BadRequest)]
     public async Task<IActionResult> Register([FromBody] RegisterRequestDto model)
     {
