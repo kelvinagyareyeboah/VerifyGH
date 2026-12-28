@@ -1,4 +1,4 @@
-, Lecturer, Employer)
+
     [HttpPost("register")]
     [AllowAnonymous]
     [ProType(typeof(AuthResponseDto), StatusCodes.Status200OK)]
