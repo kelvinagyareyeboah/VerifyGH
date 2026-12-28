@@ -1,7 +1,7 @@
 
         _toke
     /// <summary>
-    /// Register a new user account with role (Student, Lecturer, Employer).
+    /// Register a new user accStudent, Lecturer, Employer).
     /// </summary>
     [HttpPost("register")]
     [AllowAnonymous]
