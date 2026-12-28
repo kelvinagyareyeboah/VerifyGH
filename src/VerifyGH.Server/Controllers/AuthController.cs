@@ -1,4 +1,4 @@
-AuthController : ControllerBase
+AuthControllerBase
 {
     private readonly UserManager<ApplicationUser> _userManager;
     private readonly SignInManager<ApplicationUser> _signInManager;
