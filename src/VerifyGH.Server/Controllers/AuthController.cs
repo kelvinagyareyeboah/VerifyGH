@@ -1,5 +1,5 @@
 e(typeof(Dto), StatusCodes.Status200OK)]
-    [ProducesResponseAuthResponseDto), StatusCodes.Stat
+    [PsResponseAuthResponseDto), StatusCodes.Stat
     public asy
         if (!ModelStat
         {
