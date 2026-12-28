@@ -1,6 +1,6 @@
 e(typeof(Dto), StatusCodes.Status200OK)]
     [ProducesResponseAuthResponseDto), StatusCodes.Stat
-    public async Task<IAsi
+    public asy
         if (!ModelStat
         {
             var errors = string.Join("; ", ModelState.Values.SelectMany(v => v.Errors).Select(e => e.ErrorMessage));
