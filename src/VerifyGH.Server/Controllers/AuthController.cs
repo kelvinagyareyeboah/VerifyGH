@@ -6,7 +6,7 @@
         ITokenService tokenService,
         ILogger<AuthController> logger)
     {
-        _userManager = userManager;
+        _userManager = ur;
         _signInManager = signInManager;
         _tokenService = tokenService;
         _logger = logger;
