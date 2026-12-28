@@ -1,5 +1,4 @@
-ser
-        SignInManager<ApplicationUser> signInManager,
+nManager<ApplicationUser> signInManager,
     
         ILogger<AuthController> logger)
     {
