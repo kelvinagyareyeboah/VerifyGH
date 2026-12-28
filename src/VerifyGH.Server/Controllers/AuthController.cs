@@ -1,4 +1,4 @@
-w user accStudent, Lecturer, Employer)
+, Lecturer, Employer)
     [HttpPost("register")]
     [AllowAnonymous]
     [ProducesResponseType(typeof(AuthResponseDto), StatusCodes.Status200OK)]
