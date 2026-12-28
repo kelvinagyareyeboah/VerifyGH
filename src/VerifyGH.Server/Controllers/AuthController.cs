@@ -1,5 +1,4 @@
 
-H.Server.Controllers;
 
 [ApiController]
 [Route("api/[controller]")]
