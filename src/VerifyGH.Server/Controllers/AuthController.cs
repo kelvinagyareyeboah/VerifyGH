@@ -1,4 +1,4 @@
- signInManager;
+
         _toke
     /// <summary>
     /// Register a new user account with role (Student, Lecturer, Employer).
