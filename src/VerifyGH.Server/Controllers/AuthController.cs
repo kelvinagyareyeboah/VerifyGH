@@ -4,10 +4,7 @@ nManager,
     {
         _userManager = ur;
         _signInManager = signInManager;
-        _tokenService = tok
-    
-    }
-
+        _toke
     /// <summary>
     /// Register a new user account with role (Student, Lecturer, Employer).
     /// </summary>
