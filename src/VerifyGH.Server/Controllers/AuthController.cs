@@ -1,5 +1,4 @@
-f
-ft.AspNetCore.Identity;
+Identity;
 using Microsoft.AspNetCore.Mvc;
 using VerifyGH.Server.Models;
 using VerifyGH.Server.Services;
