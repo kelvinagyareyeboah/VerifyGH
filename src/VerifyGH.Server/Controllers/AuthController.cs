@@ -1,4 +1,4 @@
-pplicationUser> signInManager,
+tionUser> signInManager,
     
         ILogger<AuthController> logger)
     {
