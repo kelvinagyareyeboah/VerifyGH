@@ -5,7 +5,7 @@ nManager,
         _userManager = ur;
         _signInManager = signInManager;
         _tokenService = tokenService;
-        _logger = logger;
+    
     }
 
     /// <summary>
