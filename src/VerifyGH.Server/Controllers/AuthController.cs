@@ -1,5 +1,4 @@
-hared.DTOs;
-using VerifyGH.Shared.Enums;
+haH.Shared.Enums;
 
 namespace VerifyGH.Server.Controllers;
 
