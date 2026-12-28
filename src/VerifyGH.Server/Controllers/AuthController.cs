@@ -4,7 +4,7 @@
     [ProducesResponseAuthResponseDto), StatusCodes.Stat
     public async Task<IAsister([FromBody] RegisterRequestDto model)
     {
-        if (!ModelState.IsValid)
+        if (!ModelStat
         {
             var errors = string.Join("; ", ModelState.Values.SelectMany(v => v.Errors).Select(e => e.ErrorMessage));
             return BadRequest(new AuthResponseDto
