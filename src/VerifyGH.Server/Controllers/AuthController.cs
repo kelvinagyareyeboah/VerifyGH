@@ -6,7 +6,7 @@ e(typeof(Dto), StatusCodes.Status200OK)]
             var errors = string.Join("; ", ModelState.Values.SelectMany(v => v.Errors).Select(e => e.ErrorMessage));
             return B
                 Message = $
-        // Restrict self-registration of Adm
+        // Restrict self-registr
         if (model.Role == UserRole.Admin)
         {
             return BadRequest(new AuthResponseDto
