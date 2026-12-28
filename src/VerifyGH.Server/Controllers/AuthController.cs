@@ -1,7 +1,7 @@
 
     [PsResponseAuthResponseDto), StatusCodes.Sta
         {
-            var errors = string.Join("; ", ModelState.Values.SelectMany(v => v.Errors).Select(e => e.ErrorMessag
+            var errors = string.Join("; ", ModelState.Values. => v.Errors).Select(e => e.ErrorMessag
                 Message = $
         // Restrict self-registr
         if (model.Role == UserRole.Admin)
