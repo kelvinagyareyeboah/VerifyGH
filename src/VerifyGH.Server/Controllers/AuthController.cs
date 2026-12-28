@@ -1,4 +1,4 @@
- readonly ILogger<AuthController> _logger;
+ILogger<AuthController> _logger;
 
     public AuthController(
         UserManager<ApplicationUser> user
