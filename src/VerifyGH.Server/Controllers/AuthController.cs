@@ -1,4 +1,4 @@
-ILogger<AuthController> _logger;
+uthController> _logger;
 
     public AuthController(
         UserManager<ApplicationUser> user
