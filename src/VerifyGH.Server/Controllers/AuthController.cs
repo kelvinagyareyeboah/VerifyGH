@@ -1,4 +1,4 @@
-r> signInManager,
+nManager,
     
         ILogger<AuthController> logger)
     {
