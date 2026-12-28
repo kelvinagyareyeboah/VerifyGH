@@ -1,7 +1,7 @@
 
     [AllowAnonymous]
     [ProType(typeof(Dto), StatusCodes.Status200OK)]
-    [ProducesResponseAuthResponseDto), StatusCodes.Status400BadRequest)]
+    [ProducesResponseAuthResponseDto), StatusCodes.Stat
     public async Task<IAsister([FromBody] RegisterRequestDto model)
     {
         if (!ModelState.IsValid)
