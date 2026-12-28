@@ -1,6 +1,4 @@
-er;
-    private readonly ITokenService _tokenService;
-    private readonly ILogger<AuthController> _logger;
+ readonly ILogger<AuthController> _logger;
 
     public AuthController(
         UserManager<ApplicationUser> userManager,
