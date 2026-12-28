@@ -1,6 +1,4 @@
-
-    [All
-    [ProType(typeof(Dto), StatusCodes.Status200OK)]
+e(typeof(Dto), StatusCodes.Status200OK)]
     [ProducesResponseAuthResponseDto), StatusCodes.Stat
     public async Task<IAsi
         if (!ModelStat
