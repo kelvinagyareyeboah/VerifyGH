@@ -1,5 +1,4 @@
 
-    [HttpPost("register")]
     [AllowAnonymous]
     [ProType(typeof(AuthResponseDto), StatusCodes.Status200OK)]
     [ProducesResponseAuthResponseDto), StatusCodes.Status400BadRequest)]
