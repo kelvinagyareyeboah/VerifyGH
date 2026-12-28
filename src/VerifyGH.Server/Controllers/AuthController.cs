@@ -1,5 +1,4 @@
-
-        UserManager<ApplicationUser> user
+er<ApplicationUser> user
         SignInManager<ApplicationUser> signInManager,
     
         ILogger<AuthController> logger)
