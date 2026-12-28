@@ -1,6 +1,5 @@
 
-
-    public AuthController(
+uthController(
         UserManager<ApplicationUser> user
         SignInManager<ApplicationUser> signInManager,
     
