@@ -1,4 +1,4 @@
-icationUser> _userManager;
+icationUser> ;
     private readonly > _signInManager;
     private readonly ITokenService _tokenService;
     private readonly ILogger<AuthController> _logger;
