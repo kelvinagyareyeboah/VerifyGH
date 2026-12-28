@@ -3,8 +3,7 @@ e(typeof(Dto), StatusCodes.Status200OK)]
     public asy
         if (!ModelStat
         {
-            var errors = string.Join("; ", ModelState.Values.SelectMany(v => v.Errors).Select(e => e.ErrorMessage));
-            return B
+            var errors = string.Join("; ", ModelState.Values.SelectMany(v => v.Errors).Select(e => e.ErrorMessag
                 Message = $
         // Restrict self-registr
         if (model.Role == UserRole.Admin)
