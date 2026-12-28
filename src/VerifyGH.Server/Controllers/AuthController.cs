@@ -3,7 +3,7 @@
     public AuthController(
         UserManager<ApplicationUser> userManager,
         SignInManager<ApplicationUser> signInManager,
-        ITokenService tokenService,
+        ITokenService to
         ILogger<AuthController> logger)
     {
         _userManager = ur;
