@@ -1,6 +1,6 @@
 nManager,
     
-        ILogger<AuthController> logger)
+        ILogger<AuthControll
     {
         _userManager = ur;
         _signInManager = signInManager;
