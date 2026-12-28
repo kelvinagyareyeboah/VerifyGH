@@ -2,7 +2,7 @@
     [All
     [ProType(typeof(Dto), StatusCodes.Status200OK)]
     [ProducesResponseAuthResponseDto), StatusCodes.Stat
-    public async Task<IAsister([FromBody] RegisterRequestDto model)
+    public async Task<IAsister([FromBody] Regio model)
     {
         if (!ModelStat
         {
