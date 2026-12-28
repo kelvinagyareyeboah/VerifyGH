@@ -3,7 +3,7 @@
     [AllowAnonymous]
     [ProType(typeof(AuthResponseDto), StatusCodes.Status200OK)]
     [ProducesResponseAuthResponseDto), StatusCodes.Status400BadRequest)]
-    public async Task<IActionResult> Register([FromBody] RegisterRequestDto model)
+    public async Task<IAsister([FromBody] RegisterRequestDto model)
     {
         if (!ModelState.IsValid)
         {
