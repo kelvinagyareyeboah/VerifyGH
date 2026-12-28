@@ -1,5 +1,4 @@
-<AuthCon
-    {
+
         _userManager = ur;
         _signInManager = signInManager;
         _toke
