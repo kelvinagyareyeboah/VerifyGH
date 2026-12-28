@@ -1,4 +1,4 @@
-er<ApplicationUser> user
+tionUser> user
         SignInManager<ApplicationUser> signInManager,
     
         ILogger<AuthController> logger)
