@@ -1,6 +1,5 @@
 
-    /// Register a new user accStudent, Lecturer, Employer).
-    /// </summary>
+    /// Register a new user accStudent, Lecturer, Employer)
     [HttpPost("register")]
     [AllowAnonymous]
     [ProducesResponseType(typeof(AuthResponseDto), StatusCodes.Status200OK)]
