@@ -1,4 +1,4 @@
- UserManager<ApplicationUser> _userManager;
+icationUser> _userManager;
     private readonly SignInManager<ApplicationUser> _signInManager;
     private readonly ITokenService _tokenService;
     private readonly ILogger<AuthController> _logger;
