@@ -4,7 +4,7 @@ nManager,
     {
         _userManager = ur;
         _signInManager = signInManager;
-        _tokenService = tokenService;
+        _tokenService = tok
     
     }
 
