@@ -4,9 +4,8 @@ e(typeof(Dto), StatusCodes.Status200OK)]
         if (!ModelStat
         {
             var errors = string.Join("; ", ModelState.Values.SelectMany(v => v.Errors).Select(e => e.ErrorMessage));
-            return BadRequest(new AuthResponseDto
-            {
-                Success = false,
+            return BadRequest(new AuthR
+                Succes
                 Message = $"Validation failed: {errors}"
             });
         }
