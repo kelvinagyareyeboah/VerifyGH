@@ -1,4 +1,4 @@
-nManager,
+
     
         ILogger<AuthControll
     {
