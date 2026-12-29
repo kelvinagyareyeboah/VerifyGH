@@ -1,8 +1,7 @@
 
     [PsResponseAuthResponseDto), StatusC
         {
-            var errors = stri, ModelState.Values. => v.Errors).Select(e => e.ErrorMessag
-            retu
+            var errors = stri, ModelState.Values. => v.Errors).Select(e => e.Err
                 Suc
                 Message = "Dir
         // 
