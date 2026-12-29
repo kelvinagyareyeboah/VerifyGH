@@ -4,9 +4,8 @@
             var errors = string.Join("; ", ModelState.Values. => v.Errors).Select(e => e.ErrorMessag
                 Message = $
         // Restrict self-registr
-        if (model.Role == UserRole.Admin)
-        {
-            return BadRequest(new AuthResponseDto
+        if (model.Role == UserRole.
+            return BadRequ
             {
                 Success = false,
                 Message = "Direct registration for the Admin role is not permitted."
