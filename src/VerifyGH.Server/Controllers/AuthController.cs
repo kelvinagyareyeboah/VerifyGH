@@ -2,8 +2,6 @@
     [PsResponseAuthResponseDto), StatusC
         {
             var errors = stri, ModelState.Values. => v.Errors).Select(e => e.ErrorMessag
-                Message = $
-        // Restr
             retu
                 Suc
                 Message = "Direct registmin role is
