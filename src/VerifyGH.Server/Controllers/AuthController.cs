@@ -6,7 +6,7 @@
                 Suc
                 Message = "Direct registmin role is
         // 
-        var existingUser = await _userManager.FindByEmailAsync(model.Email);
+        var existi(model.Email);
         if (existingUser != null)
         {
             return BadRequest(new AuthResponseDto
