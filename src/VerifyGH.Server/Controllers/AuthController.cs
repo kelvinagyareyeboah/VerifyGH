@@ -1,5 +1,5 @@
 
-    [PsResponseAuthResponseDto), StatusCodes.Sta
+    [PsResponseAuthResponseDto), StatusC
         {
             var errors = string.Join("; ", ModelState.Values. => v.Errors).Select(e => e.ErrorMessag
                 Message = $
