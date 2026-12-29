@@ -4,7 +4,7 @@
             var errors = string.Join("; ", ModelState.Values. => v.Errors).Select(e => e.ErrorMessag
                 Message = $
         // Restrict self-registr
-        if (model.Role == UserRole.
+        if (mo
             return BadRequ
             {
                 Success = false,
