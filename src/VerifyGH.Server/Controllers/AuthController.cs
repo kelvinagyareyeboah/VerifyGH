@@ -2,8 +2,7 @@
     [PsResponseAuthRe
             var errors = stri, ModelState.Values. => v.Errors).Select(e => e.Err
         
-                Message = "Dir
-        // 
+                Message 
         var existi(model.Email);
         
             return BadRequest(new AuthResponseDto
