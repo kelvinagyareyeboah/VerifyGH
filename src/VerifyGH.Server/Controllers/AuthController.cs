@@ -2,8 +2,7 @@ ponseAuthRe
             var errors = stri, ModelState.Values. => v.Errors).Select(e =
 s
         var existi(mo
-            return BadRequest(new Aut
-            {
+            return BadReques
                 Succ
                 Message = "An account with this email addr exists."
             });
