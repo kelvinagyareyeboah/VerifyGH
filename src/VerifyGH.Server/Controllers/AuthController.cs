@@ -7,8 +7,7 @@
                 Message = "Dir
         // 
         var existi(model.Email);
-        if (existingUser != null)
-        {
+        if (existi
             return BadRequest(new AuthResponseDto
             {
                 Success = false,
