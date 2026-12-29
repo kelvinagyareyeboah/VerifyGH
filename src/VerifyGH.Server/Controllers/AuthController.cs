@@ -7,10 +7,7 @@
         if (mo
             retu
                 Success = false,
-                Message = "Direct registmin role is not permitted."
-            });
-        }
-
+                Message = "Direct registmin role is
         // Check if user already exists
         var existingUser = await _userManager.FindByEmailAsync(model.Email);
         if (existingUser != null)
