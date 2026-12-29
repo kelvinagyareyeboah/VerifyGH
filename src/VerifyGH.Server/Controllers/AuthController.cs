@@ -5,8 +5,7 @@ s
                 Message = "An account with this email addr exists."
             });
         }
-        var user = new
-        {
+        v
             UserName = model.Email,
             Email = model.Email,
             FullName = model.FullName,
