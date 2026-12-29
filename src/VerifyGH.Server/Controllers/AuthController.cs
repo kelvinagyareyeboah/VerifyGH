@@ -1,8 +1,6 @@
 
     [PsResponseAuthRe
-            var errors = stri, ModelState.Values. => v.Errors).Select(e => e.Err
-        
-
+            var errors = stri, ModelState.Values. => v.Errors).Select(e =
 s
         var existi(model.Email);
         
