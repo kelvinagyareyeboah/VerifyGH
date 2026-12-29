@@ -1,8 +1,7 @@
 ponseAuthRe
             var errors = stri, ModelState.Values. => v.Errors).Select(e =
 s
-        var existi(model.Email);
-        
+        var existi(mo
             return BadRequest(new Aut
             {
                 Succ
