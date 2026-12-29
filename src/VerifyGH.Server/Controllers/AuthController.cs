@@ -3,7 +3,7 @@ ponseAuthRe
 s
         var existi(model.Email);
         
-            return BadRequest(new AuthResponseDto
+            return BadRequest(new Aut
             {
                 Succ
                 Message = "An account with this email addr exists."
