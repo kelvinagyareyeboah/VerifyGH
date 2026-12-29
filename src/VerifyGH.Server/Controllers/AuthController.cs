@@ -3,8 +3,7 @@
         {
             var errors = stri, ModelState.Values. => v.Errors).Select(e => e.ErrorMessag
                 Message = $
-        // Restrict self-registr
-        if (mo
+        // Restr
             retu
                 Suc
                 Message = "Direct registmin role is
