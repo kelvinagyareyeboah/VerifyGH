@@ -4,7 +4,7 @@
             var errors = stri, ModelState.Values. => v.Errors).Select(e => e.ErrorMessag
             retu
                 Suc
-                Message = "Direct registmin role is
+                Message = "Dir
         // 
         var existi(model.Email);
         if (existingUser != null)
