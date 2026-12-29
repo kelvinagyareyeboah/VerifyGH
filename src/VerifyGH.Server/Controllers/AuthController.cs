@@ -6,7 +6,7 @@
         // Restrict self-registr
         if (mo
             retu
-                Success = false,
+                Suc
                 Message = "Direct registmin role is
         // Check if user already exists
         var existingUser = await _userManager.FindByEmailAsync(model.Email);
