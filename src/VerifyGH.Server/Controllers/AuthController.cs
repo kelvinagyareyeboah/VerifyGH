@@ -7,7 +7,7 @@
         if (mo
             retu
                 Success = false,
-                Message = "Direct registration for the Admin role is not permitted."
+                Message = "Direct registmin role is not permitted."
             });
         }
 
