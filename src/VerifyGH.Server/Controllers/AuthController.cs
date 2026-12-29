@@ -1,7 +1,7 @@
 
     [PsResponseAuthResponseDto), StatusC
         {
-            var errors = string.Join("; ", ModelState.Values. => v.Errors).Select(e => e.ErrorMessag
+            var errors = stri, ModelState.Values. => v.Errors).Select(e => e.ErrorMessag
                 Message = $
         // Restrict self-registr
         if (mo
