@@ -2,10 +2,7 @@ ponseAuthRe
             var errors = stri, ModelState.Values. => v.Errors).Select(e =
 s
         
-                Message = "An account with this email addr exists."
-            });
-        }
-        v
+                Message = "An account with this email addr exist
             UserName = model.Email,
             Email = model.Email,
             FullName = model.FullName,
