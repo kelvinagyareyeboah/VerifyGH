@@ -5,8 +5,7 @@
                 Message = $
         // Restrict self-registr
         if (mo
-            return BadRequ
-            {
+            retu
                 Success = false,
                 Message = "Direct registration for the Admin role is not permitted."
             });
