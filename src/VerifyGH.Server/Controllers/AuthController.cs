@@ -6,7 +6,7 @@ s
             return BadRequest(new AuthResponseDto
             {
                 Success = false,
-                Message = "An account with this email address already exists."
+                Message = "An account with this email addr exists."
             });
         }
 
