@@ -1,8 +1,6 @@
 
 s
-        
-
-        var res
+       
         var role
 
                 roleNamail, string.Join(", ", ro
