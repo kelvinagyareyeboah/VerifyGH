@@ -4,8 +4,7 @@ s
 
         var result = await _userManager.CreateAsyndel.Pa
             var errors = string.
-        var roleNa
-        var roleResu
+        var role
             _logg to assign role {Role} to u
                 roleName, user.Email, string.Join(", ", roleResult.Erroe.D
 
