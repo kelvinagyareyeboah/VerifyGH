@@ -6,7 +6,7 @@ s
             var errors = string.Join("; ", r
             return BadRequ
                 M
-        // Assign Identity Role
+        // Assig
         var roleName = model.Role.ToString();
         var roleResult = await _userManager.AddToRoleAsync(user, roleName);
         if (!roleResult.Succeeded)
