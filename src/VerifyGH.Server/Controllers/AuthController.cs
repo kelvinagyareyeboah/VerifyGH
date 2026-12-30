@@ -5,9 +5,7 @@ s
         var result = await _userManager.CreateAsyndel.Pa
             var errors = string.Join("; ", r
             return BadRequ
-                Message = $"Regist
-        }
-
+                M
         // Assign Identity Role
         var roleName = model.Role.ToString();
         var roleResult = await _userManager.AddToRoleAsync(user, roleName);
