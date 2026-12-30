@@ -5,7 +5,7 @@ s
             
             FullName =
             StudentId = model.Role == UserR
-            Department = model.Department,
+            Department = mod
             Role =s
             CreatedAt = Da
 
