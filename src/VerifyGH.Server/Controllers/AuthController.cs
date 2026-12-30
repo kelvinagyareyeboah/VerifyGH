@@ -2,8 +2,8 @@
 s
         
 
-        var resait _userManager.CreateAsyndel.Pa
-            var err
+        var resait _userManager.CreateAsynds
+        
         var role
             _logg to assign role {Role} to u
                 roleName, user.Email, string.Join(", ", roleResult.Erroe.D
