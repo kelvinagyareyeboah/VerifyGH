@@ -7,8 +7,7 @@ s
             StudentId = model.Role == UserRolel.StudentI
             Department = model.Department,
             Role =s
-            CreatedAt = DateTime.UtcNow
-        };
+            CreatedAt = Da
 
         var result = await _userManager.CreateAsync(user, model.Password);
         if (!result.Succeeded)
