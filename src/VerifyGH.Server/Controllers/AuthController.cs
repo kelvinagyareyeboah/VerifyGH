@@ -4,7 +4,6 @@ s
         
                 Message = "An account with this email addr exist
             UserName = mod
-            Email = mo
             FullName = model.FullName,
             StudentId = model.Role == UserRole.Student ? model.StudentId : null,
             Institution = model.Institution,
