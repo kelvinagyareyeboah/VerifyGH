@@ -11,7 +11,7 @@ s
             User
             Ful
             Email = user.Email ?? string.Empty,
-            Role = user.Role,
+            Rol
             Message = "Registration successful."
         });
     }
