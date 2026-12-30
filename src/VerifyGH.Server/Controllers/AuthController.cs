@@ -9,8 +9,7 @@ s
         if (!
         {
             _logg to assign role {Role} to user {Email}: {Errors}",
-                roleName, user.Email, string.Join(", ", roleResult.Erroe.Description)));
-        }
+                roleName, user.Email, string.Join(", ", roleResult.Erroe.D
 
         // Generate JWT Token
         var (token, expiration) = await _tokenService.GenerateJwtTokenAsync(user);
