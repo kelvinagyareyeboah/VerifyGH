@@ -8,7 +8,7 @@ s
     [ProducesResponseType(typeof(AuthResponseDto), StatusCodes.Status401Unauthorized)]
     [ProducesResponseType(typeof(AuthResponseDto), StatusCodes.Status400BadRequess
     {
-        if (!ModelState.IsValid)
+        if (!Mo
         {
             var errors = string.Join("; ", ModelState.Values.SelectMany(v => v.Errors).Select(e => e.ErrorMessage));
             return BadRequest(new AuthResponseDto
