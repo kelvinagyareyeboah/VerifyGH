@@ -2,8 +2,7 @@
 s
         
 
-        var resait _userM
-        
+        var res
         var role
             _logg to assign role {Role} to u
                 roleName, user.Email, string.Join(", ", ro
