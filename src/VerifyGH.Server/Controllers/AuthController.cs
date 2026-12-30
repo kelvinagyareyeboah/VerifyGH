@@ -5,8 +5,7 @@ s
             
             FullName =
             StudentId = model.Role == UserR
-            Department = mod
-            Role =s
+            Departme
             CreatedAt = Da
 
         var result = await _userManager.CreateAsync(user, model.Password);
