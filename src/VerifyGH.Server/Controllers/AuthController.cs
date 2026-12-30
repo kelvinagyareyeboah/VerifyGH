@@ -6,7 +6,7 @@ s
         var role
 
                 roleName, user.Email, string.Join(", ", ro
-        var (token, expiration) = await _tokenService.GenerateJwtTokenAsyn
+        var (token, expiration) = await _tok
             Expiration 
             User
             Ful
