@@ -6,7 +6,7 @@ s
             var errors = string.
         var roleNa
         var roleResu
-            _logg to assign role {Role} to user {Email}: {Errors}",
+            _logg to assign role {Role} to u
                 roleName, user.Email, string.Join(", ", roleResult.Erroe.D
 
         // Generate JWT Token
