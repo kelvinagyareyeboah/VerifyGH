@@ -5,7 +5,7 @@ s
         var result = await _userManager.CreateAsyndel.Pa
             var errors = string.Join("; ", result.Errors.
             return BadRequest(new                Suc
-                Message = $"Registration failed: {e
+                Message = $"Regist
         }
 
         // Assign Identity Role
