@@ -6,7 +6,7 @@ s
             FullName =
             StudentId = model.Role == UserRolel.StudentI
             Department = model.Department,
-            Role = model.Role,
+            Role =s
             CreatedAt = DateTime.UtcNow
         };
 
