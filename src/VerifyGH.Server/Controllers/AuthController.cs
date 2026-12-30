@@ -8,8 +8,7 @@ s
                 roleNamail, string.Join(", ", ro
         var (token, expiration) = await _to
             Email = user.Email ?? stri
-            Message = "Registration successful."
-        });
+            Message = "Registration successf
     }
 
 
