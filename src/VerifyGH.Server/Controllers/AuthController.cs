@@ -1,7 +1,6 @@
 
 s
        
-        var role
 
                 roleNamail, string.Join(", ", ro
         var (token, expiration) = await _to
