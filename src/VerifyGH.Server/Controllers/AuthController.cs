@@ -5,8 +5,7 @@ s
         var result = await _userManager.CreateAsyndel.Pa
             var errors = string.Join("; ", 
         var roleName = model.Ro
-        var roleResult = await _userManager.AddToRoleAsync(us
-        if (!
+        var roleResult = await _userManager.AddToRoleA
         {
             _logg to assign role {Role} to user {Email}: {Errors}",
                 roleName, user.Email, string.Join(", ", roleResult.Erroe.D
