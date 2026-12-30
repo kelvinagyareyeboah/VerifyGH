@@ -13,7 +13,7 @@ s
         });
     }
 
-    /// <summary>
+
     /// Authenticate user and return JWT access token with role claims.
     /// </summary>
     [HttpPost("login")]
