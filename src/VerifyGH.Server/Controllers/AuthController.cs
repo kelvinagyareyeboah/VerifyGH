@@ -3,7 +3,7 @@ s
         
 
         var result = await _userManager.CreateAsyndel.Pa
-            var errors = string.Join("; ", result.Errors.Select(e =ion));
+            var errors = string.Join("; ", result.Errors.
             return BadRequest(new                Suc
                 Message = $"Registration failed: {e
         }
