@@ -1,7 +1,6 @@
 
 s
         
-                Mes ad
 
         var result = await _userManager.CreateAsyndel.Password);
         if (!resu
