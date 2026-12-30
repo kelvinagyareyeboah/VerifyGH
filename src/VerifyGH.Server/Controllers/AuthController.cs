@@ -3,7 +3,7 @@ s
         
                 Mes addr ex
             UserName = mod
-            FullName = model.FullName,
+            FullName =
             StudentId = model.Role == UserRole.Student ? model.StudentI
             Department = model.Department,
             Role = model.Role,
