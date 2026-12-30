@@ -4,9 +4,7 @@ s
 
                 roleNamail, string.Join(", ", ro
         var (token, expiration) = await _t
-            Message = "Registration successf
-    }
-
+            Message = "Registra
 
     /// Authentica JWT access token with role claims.
     /// </summary>
