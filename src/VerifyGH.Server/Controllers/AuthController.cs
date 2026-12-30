@@ -6,7 +6,7 @@ s
         var result = await _userManager.CreateAsyndel.Password);
         if (!result.Succeeded)
         {
-            var errors = string.Join("; ", result.Errors.Select(e => e.Description));
+            var errors = string.Join("; ", result.Errors.Select(e =ion));
             return BadRequest(new AuthResponseDto
             {
                 Success = false,
