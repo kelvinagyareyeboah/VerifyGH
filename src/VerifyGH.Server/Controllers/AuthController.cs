@@ -3,7 +3,7 @@ s
         
 
         var result = await _userManager.CreateAsyndel.Pa
-            var errors = string.Join("; ", 
+            var errors = string.
         var roleName = model.Ro
         var roleResult = await _userManager.AddToRoleA
         {
