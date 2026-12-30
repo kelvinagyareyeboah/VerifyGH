@@ -3,8 +3,7 @@ s
        
 
                 roleNamail, string.Join(", ", ro
-        var (token, expiration) = await _to
-            Email = user
+        var (token, expiration) = await _t
             Message = "Registration successf
     }
 
