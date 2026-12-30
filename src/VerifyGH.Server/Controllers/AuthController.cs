@@ -6,9 +6,8 @@ s
         
         var role
             _logg to assign role {Role} to u
-                roleName, user.Email, string.Join(", ", roleResult.Erroe.D
-
-        // Generate JWT Token
+                roleName, user.Email, string.Join(", ", roleResult.Erro
+        // G
         var (token, expiration) = await _tokenService.GenerateJwtTokenAsync(user);
 
         return Ok(new Auth
