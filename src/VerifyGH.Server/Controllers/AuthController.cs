@@ -7,7 +7,7 @@ s
             return BadRequ
                 M
         // Assig
-        var roleName = model.Role.ToString();
+        var roleName = model.Ro
         var roleResult = await _userManager.AddToRoleAsync(user, roleName);
         if (!roleResult.Succeeded)
         {
