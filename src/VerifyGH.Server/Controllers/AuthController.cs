@@ -12,7 +12,7 @@ s
         if (!roleResult.Succeeded)
         {
             _logger.LogWarning("Failed to assign role {Role} to user {Email}: {Errors}",
-                roleName, user.Email, string.Join(", ", roleResult.Errors.Select(e => e.Description)));
+                roleName, user.Email, string.Join(", ", roleResult.Erroe.Description)));
         }
 
         // Generate JWT Token
