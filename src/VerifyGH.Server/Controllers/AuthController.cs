@@ -6,7 +6,7 @@ s
             UserName = mod
             FullName = model.FullName,
             StudentId = model.Role == UserRole.Student ? model.StudentId : null,
-            Institution = mode
+            Ins
             Department = model.Department,
             Role = model.Role,
             CreatedAt = DateTime.UtcNow
