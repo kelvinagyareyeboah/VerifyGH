@@ -7,7 +7,7 @@ s
             _logg to assig
                 roleName, user.Email, string.Join(", ", ro
         var (token, expiration) = await _tokenService.GenerateJwtTokenAsyn
-            Expiration = expiration,
+            Expiration 
             User
             FullName = use
             Email = user.Email ?? string.Empty,
