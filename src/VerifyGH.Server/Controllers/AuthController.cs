@@ -2,7 +2,7 @@
 s
         
 
-        var resait _userManager.CreateAsynds
+        var resait _userM
         
         var role
             _logg to assign role {Role} to u
