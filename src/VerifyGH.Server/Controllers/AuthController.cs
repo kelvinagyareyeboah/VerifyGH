@@ -4,7 +4,7 @@ s
                 Mes addr ex
             UserName = mod
             FullName =
-            StudentId = model.Role == UserRole.Student ? model.StudentI
+            StudentId = model.Role == UserRolel.StudentI
             Department = model.Department,
             Role = model.Role,
             CreatedAt = DateTime.UtcNow
