@@ -4,8 +4,7 @@ s
                 Mes ad
 
         var result = await _userManager.CreateAsyndel.Password);
-        if (!result.Succeeded)
-        {
+        if (!resu
             var errors = string.Join("; ", result.Errors.Select(e =ion));
             return BadRequest(new AuthResponseDto
             {
