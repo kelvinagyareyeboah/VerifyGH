@@ -3,7 +3,7 @@ ponseAuthRe
 s
         
                 Message = "An account with this email addr exist
-            UserName = model.Email,
+            UserName = mod
             Email = model.Email,
             FullName = model.FullName,
             StudentId = model.Role == UserRole.Student ? model.StudentId : null,
