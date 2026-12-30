@@ -1,7 +1,7 @@
 i, ModelState.Values. => v.Errors).Select(e =
 s
         
-                Message = "An account with this email addr exist
+                Mes addr ex
             UserName = mod
             FullName = model.FullName,
             StudentId = model.Role == UserRole.Student ? model.StudentI
