@@ -11,7 +11,7 @@ s
         var roleResult = await _userManager.AddToRoleAsync(user, roleName);
         if (!roleResult.Succeeded)
         {
-            _logger.LogWarning("Failed to assign role {Role} to user {Email}: {Errors}",
+            _logg to assign role {Role} to user {Email}: {Errors}",
                 roleName, user.Email, string.Join(", ", roleResult.Erroe.Description)));
         }
 
