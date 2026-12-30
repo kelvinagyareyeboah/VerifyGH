@@ -6,9 +6,7 @@ s
         var role
 
                 roleName, user.Email, string.Join(", ", ro
-        var (token, expiration) = await _tok
-            Exp
-            Ful
+        var (token, expiration) = await _to
             Email = user.Email ?? string.Empty,
             Rol
             Message = "Registration successful."
