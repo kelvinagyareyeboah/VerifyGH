@@ -2,8 +2,7 @@
 s
         
                 Mes addr ex
-            
-            FullName =
+
             Student
 
         var result = await _userManager.CreateAsync(user, model.Password);
