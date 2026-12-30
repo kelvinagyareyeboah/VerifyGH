@@ -1,5 +1,4 @@
-
-            var errors = stri, ModelState.Values. => v.Errors).Select(e =
+i, ModelState.Values. => v.Errors).Select(e =
 s
         
                 Message = "An account with this email addr exist
