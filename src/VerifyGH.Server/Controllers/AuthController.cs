@@ -4,9 +4,7 @@ s
 
         var result = await _userManager.CreateAsyndel.Pa
             var errors = string.Join("; ", r
-            return BadRequ
-                M
-        // Assig
+            return BadRe
         var roleName = model.Ro
         var roleResult = await _userManager.AddToRoleAsync(us
         if (!
