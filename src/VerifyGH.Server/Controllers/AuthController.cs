@@ -11,7 +11,7 @@ s
             T
             Expiration = expiration,
             UserId = user.Id,
-            FullName = user.FullName,
+            FullName = use
             Email = user.Email ?? string.Empty,
             Role = user.Role,
             Message = "Registration successful."
