@@ -7,8 +7,7 @@ s
 
                 roleName, user.Email, string.Join(", ", ro
         var (token, expiration) = await _tok
-            Expiration 
-            User
+            Exp
             Ful
             Email = user.Email ?? string.Empty,
             Rol
