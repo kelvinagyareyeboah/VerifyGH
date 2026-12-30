@@ -8,7 +8,7 @@ s
                 roleName, user.Email, string.Join(", ", ro
         var (token, expiration) = await _tokenService.GenerateJwtTokenAsyn
             Expiration = expiration,
-            UserId = user.Id,
+            User
             FullName = use
             Email = user.Email ?? string.Empty,
             Role = user.Role,
