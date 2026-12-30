@@ -9,7 +9,7 @@ s
         var (token, expiration) = await _tokenService.GenerateJwtTokenAsyn
             Expiration 
             User
-            FullName = use
+            Ful
             Email = user.Email ?? string.Empty,
             Role = user.Role,
             Message = "Registration successful."
