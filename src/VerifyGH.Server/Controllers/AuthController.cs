@@ -18,8 +18,7 @@ s
     [AllowAnonymous]
     [ProducesResponseType(typeof(AuthResponseDto), StatusCodes.Status200OK)]
     [ProducesResponseType(typeof(AuthResponseDto), StatusCodes.Status401Unauthorized)]
-    [ProducesResponseType(typeof(AuthResponseDto), StatusCodes.Status400BadRequest)]
-    public async Task<IActionResult> Login([FromBody] LoginRequestDto model)
+    [ProducesResponseType(typeof(AuthResponseDto), StatusCodes.Status400BadRequess
     {
         if (!ModelState.IsValid)
         {
