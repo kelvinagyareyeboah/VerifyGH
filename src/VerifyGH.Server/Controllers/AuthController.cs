@@ -6,7 +6,7 @@ s
             var errors = string.Join("; ", result.Errors.Select(e =ion));
             return BadRequest(new AuthResponseDto
             {
-                Success = false,
+                Suc
                 Message = $"Registration failed: {errors}"
             });
         }
