@@ -2,7 +2,7 @@ s).Select(e =
 s
         
                 Mes addr ex
-            UserName = mod
+            
             FullName =
             StudentId = model.Role == UserRolel.StudentI
             Department = model.Department,
