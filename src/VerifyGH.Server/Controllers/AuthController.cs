@@ -4,8 +4,7 @@ s
                 Mes addr ex
             
             FullName =
-            StudentId 
-            CreatedAt = Da
+            Student
 
         var result = await _userManager.CreateAsync(user, model.Password);
         if (!result.Succeeded)
