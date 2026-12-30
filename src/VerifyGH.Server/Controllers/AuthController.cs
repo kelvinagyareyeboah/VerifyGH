@@ -7,8 +7,7 @@ s
             return BadRequest(new AuthResponseDto
             {
                 Suc
-                Message = $"Registration failed: {errors}"
-            });
+                Message = $"Registration failed: {e
         }
 
         // Assign Identity Role
