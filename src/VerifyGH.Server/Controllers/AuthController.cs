@@ -4,7 +4,7 @@ s
                 Mes addr ex
             
             FullName =
-            StudentId = model.Role == UserR
+            StudentId = model.
             Departme
             CreatedAt = Da
 
