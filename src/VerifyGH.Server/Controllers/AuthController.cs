@@ -9,7 +9,7 @@ s
         // Assig
         var roleName = model.Ro
         var roleResult = await _userManager.AddToRoleAsync(us
-        if (!roleResult.Succeeded)
+        if (!
         {
             _logg to assign role {Role} to user {Email}: {Errors}",
                 roleName, user.Email, string.Join(", ", roleResult.Erroe.Description)));
