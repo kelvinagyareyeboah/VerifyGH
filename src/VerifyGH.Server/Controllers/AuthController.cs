@@ -4,7 +4,7 @@ s
 
         var res
         var role
-            _logg to assign role {Role} to u
+            _logg to assign role {
                 roleName, user.Email, string.Join(", ", ro
         var (token, expiration) = await _tokenService.GenerateJwtTokenAsync(user)
             Success = true,
