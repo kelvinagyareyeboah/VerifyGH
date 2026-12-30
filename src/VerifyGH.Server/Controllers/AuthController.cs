@@ -2,7 +2,7 @@
 s
         
 
-        var result = await _userManager.CreateAsyndel.Pa
+        var resait _userManager.CreateAsyndel.Pa
             var err
         var role
             _logg to assign role {Role} to u
