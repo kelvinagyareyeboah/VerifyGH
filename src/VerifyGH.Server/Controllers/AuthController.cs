@@ -6,7 +6,7 @@ s
         var (token, expiration) = await _t
             Message = "Registra
 
-    /// Authentica JWT access token with role claims.
+    /// Authentica JWT access token wit
     /// </summary>
     [HttpPost("login")]
     [AllowAnonymous]
