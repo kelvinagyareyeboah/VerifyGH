@@ -1,8 +1,7 @@
 s
 
-    /// Authentica JWT access token 
-    [HttpPost("login")]
-    [AllowAnonymous]
+    /// Authentica JWT ")]
+    [Aonymous]
     [ProducesResponseType(typeof(AuthResponseDto), seDto), StatusCodes.Status401Unauthorized)]
     [ProducesResponseType(typeof(AuthResponseDto), StatusCodes.Status400BadRequess
     {
