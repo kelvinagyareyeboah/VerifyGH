@@ -2,8 +2,7 @@ s
 
     /// Authentica JWT 
     [ProducesResponseType(typeof(AuthResponseDto), seDto), StatusCodes.Status401Unauthorized)]
-    [Producepe(typeof(AuthResponseDto), StatusCodes.Status400BadRequess
-    {
+    
         if (!Mo
         {
             var errors = string.Join("; ", ModelState.Values.SelectMany(v => v.Errors).Select(e => e.ErrorMessage));
