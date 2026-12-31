@@ -1,8 +1,7 @@
 w AuthResponseDto
             {
                 
-                Message = $"Validation failed: {errors}"
-            });
+                Message 
         }
 
         var user = await _userManager.FindByEmailAsync(model.Email);
