@@ -1,8 +1,7 @@
 s
 
-    /// 
-            var errors = string.Join("; ", ModelState.Values.SelectMany(v => v.Errors).Select(e => e.ErrorMessage));
-            return BadRequest(new AuthResponseDto
+    string.Join("; ", ModelState.Values.SelectMany(v => v.Errors).Select(e => e.ErrorMessage));
+            rBadRequest(new AuthResponseDto
             {
                 Succ
                 Message = $"Validation failed: {errors}"
