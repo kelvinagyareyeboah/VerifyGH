@@ -1,7 +1,6 @@
 s
 
-    /// Authentica JWT access token wit
-    /// </summary>
+    /// Authentica JWT access token 
     [HttpPost("login")]
     [AllowAnonymous]
     [ProducesResponseType(typeof(AuthResponseDto), StatusCodes.Status200OK)]
