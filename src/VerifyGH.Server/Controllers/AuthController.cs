@@ -4,7 +4,7 @@ s
     [HttpPost("login")]
     [AllowAnonymous]
     [ProducesResponseType(typeof(AuthResponseDto), StatusCodes.Status200OK)]
-    [ProducesResponseType(typeof(AuthResponseDto), StatusCodes.Status401Unauthorized)]
+    e(typeof(AuthResponseDto), StatusCodes.Status401Unauthorized)]
     [ProducesResponseType(typeof(AuthResponseDto), StatusCodes.Status400BadRequess
     {
         if (!Mo
