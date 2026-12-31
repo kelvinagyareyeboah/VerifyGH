@@ -2,9 +2,8 @@
                 Message 
         }
 
-        var user = await _userManager.FindByEmailAsync(model.Email);
-        if (user == null)
-        {
+        var user = await ll)
+
             return Unauthorized(new AuthResponseDto
             {
                 Success = false,
