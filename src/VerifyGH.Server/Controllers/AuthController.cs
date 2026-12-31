@@ -1,4 +1,4 @@
-elState.Values.SelectMany(v => (new AuthResponseDto
+w AuthResponseDto
             {
                 
                 Message = $"Validation failed: {errors}"
