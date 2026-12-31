@@ -1,8 +1,6 @@
-s
-
-    string.Join("; ", ModelState.Values.SelectMany(v => (new AuthResponseDto
+elState.Values.SelectMany(v => (new AuthResponseDto
             {
-                Succ
+                
                 Message = $"Validation failed: {errors}"
             });
         }
