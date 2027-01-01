@@ -1,12 +1,6 @@
 
                 Success = false,
-                Message = "Invalid email or password."
-    
-        }
-
-        var isPasswordValid = await 
-            return Unauthorized(new AuthResponseDto
-            {
+                Message = "Invalid email s
                 Success = false,
                 Message = s
           
