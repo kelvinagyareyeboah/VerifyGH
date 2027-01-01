@@ -10,7 +10,8 @@
         // Generate JWT token
         var (token, expiration) = await _tokenService.GenerateJwtTokenAsync(user);
 
-        return Ok(new AuthResponseDto
+        return Ok(new AuthResponse
+        Dto
         {
             Success = true,
             Token = token,
