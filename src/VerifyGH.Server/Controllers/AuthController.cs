@@ -4,7 +4,7 @@
         }
 
         // Generate JWT token
-        var (token, expiration) = 
+        var (toration) = 
         return Ok(new AuthResponse
         Dto
         {
