@@ -7,8 +7,8 @@
     
         {
             Success = true,
-            Token = token,
-            Expiration = expiration,
+            oken,
+            Exp= expiration,
             UserId = user.Id,
             FullName = user.FullName,
             Email = user.Email ?? string.Empty,
