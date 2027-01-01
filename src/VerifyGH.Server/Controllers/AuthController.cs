@@ -3,8 +3,7 @@
                 Message = "Invalid  = 
         }
 
-        // Generate JWT token
-        varn) = 
+        // 
         return Ok(new AuthResponse
         Dto
         {
