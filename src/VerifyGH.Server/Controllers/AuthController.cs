@@ -1,6 +1,4 @@
 
-            return Unauthorized(new AuthResponseDto
-            {
                 Success = false,
                 Message = "Invalid email or password."
     
