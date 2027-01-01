@@ -1,10 +1,7 @@
 
                 Success = false,
                 Message = "Invalid email s
-                Success = false,
-                Message = s
-          
-            });
+                Success = 
         }
 
         // Generate JWT token
