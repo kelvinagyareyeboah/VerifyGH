@@ -1,14 +1,9 @@
 
-                Message 
-        }
-
-        
-
             return Unauthorized(new AuthResponseDto
             {
                 Success = false,
                 Message = "Invalid email or password."
-            });
+    
         }
 
         var isPasswordValid = await _userManager.CheckPasswordAsync(user, model.Password);
