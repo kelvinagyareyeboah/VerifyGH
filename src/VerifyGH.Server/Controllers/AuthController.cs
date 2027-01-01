@@ -4,9 +4,7 @@
     
         }
 
-        var isPasswordValid = await _userManager.CheckPasswordAsync(user, model.Password);
-        if (!isPasswordValid)
-        {
+        var isPasswordValid = await 
             return Unauthorized(new AuthResponseDto
             {
                 Success = false,
